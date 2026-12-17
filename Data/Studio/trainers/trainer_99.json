@@ -1,0 +1,143 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 99,
+  "dbSymbol": "trainer_99",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "darumaka",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 14
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "inner_focus"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "incinerate",
+            "bite",
+            "flame_charge",
+            "__remove__"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "chimchar",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 14
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "blaze"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "ember",
+            "scratch",
+            "power_up_punch",
+            "__remove__"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Sprite_Crache-Feu_HGSS",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "HGSS 222 Trainers_ Eyes Meet (Suspicious Figure 2).ogg",
+      "victory": "",
+      "defeat": "",
+      "bgm": "ORAS 017 Battle! (Trainer Battle).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "firebreather"
+}

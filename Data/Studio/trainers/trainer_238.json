@@ -1,0 +1,280 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 238,
+  "dbSymbol": "trainer_238",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [
+    {
+      "dbSymbol": "super_potion",
+      "amount": 1
+    }
+  ],
+  "battleId": 0,
+  "ai": 6,
+  "party": [
+    {
+      "specie": "golduck",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 33
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 20,
+            "atk": 40,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 40,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 15,
+            "atk": 15,
+            "dfe": 15,
+            "spd": 15,
+            "ats": 15,
+            "dfs": 15
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "water_pulse",
+            "zen_headbutt",
+            "hypnosis",
+            "rain_dance"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Ondine"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "damp"
+        },
+        {
+          "type": "itemHeld",
+          "value": "oran_berry"
+        }
+      ]
+    },
+    {
+      "specie": "starmie",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 33
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 40,
+            "ats": 40,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 15,
+            "atk": 15,
+            "dfe": 15,
+            "spd": 15,
+            "ats": 15,
+            "dfs": 15
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "rapid_spin",
+            "confuse_ray",
+            "confusion",
+            "water_pulse"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Ondine"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "seadra",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 33
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 40,
+            "ats": 40,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 15,
+            "atk": 15,
+            "dfe": 15,
+            "spd": 15,
+            "ats": 15,
+            "dfs": 15
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "water_pulse",
+            "dragon_breath",
+            "icy_wind",
+            "__remove__"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Ondine"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "oran_berry"
+        }
+      ]
+    },
+    {
+      "specie": "quagsire",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 33
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 20,
+            "atk": 40,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 40,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 15,
+            "atk": 15,
+            "dfe": 15,
+            "spd": 15,
+            "ats": 15,
+            "dfs": 15
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "water_pulse",
+            "earthquake",
+            "yawn",
+            "slam"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Ondine"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "healer"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Champion_Ondine",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "BW 146 Victory! (Gym Leader).ogg",
+      "bgm": "HGSS 204 Battle! (Gym Leader Kanto).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "gym_leader"
+}

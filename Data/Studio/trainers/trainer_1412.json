@@ -1,0 +1,307 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 1412,
+  "dbSymbol": "trainer_1412",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "glaceon",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 42
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "ice_body"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 0,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "freeze_dry",
+            "shadow_ball",
+            "wish",
+            "protect"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "bold"
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Maxence"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "leftovers"
+        }
+      ]
+    },
+    {
+      "specie": "dewgong",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "thick_fat"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "fake_out",
+            "ice_beam",
+            "surf",
+            "encore"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "calm"
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Maxence"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "sitrus_berry"
+        }
+      ]
+    },
+    {
+      "specie": "bergmite",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 40
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "sturdy"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "avalanche",
+            "crunch",
+            "recover",
+            "rapid_spin"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "impish"
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Maxence"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "eviolite"
+        }
+      ]
+    },
+    {
+      "specie": "vaporeon",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "water_absorb"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 0,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "scald",
+            "ice_beam",
+            "hyper_voice",
+            "shadow_ball"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "modest"
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Maxence"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "assault_vest"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "dp_54",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "DPPT 076 Trainers_ Eyes Meet (Ace Trainer).ogg",
+      "victory": "",
+      "defeat": "",
+      "bgm": "DPPT 023 Battle! (Trainer Battle).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "ace_trainer_1"
+}

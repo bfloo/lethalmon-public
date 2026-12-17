@@ -1,0 +1,245 @@
+{
+  "klass": "Map",
+  "id": 40,
+  "dbSymbol": "map040",
+  "stepsAverage": 30,
+  "bgm": {
+    "name": "",
+    "volume": 100,
+    "pitch": 100
+  },
+  "bgs": {
+    "name": "",
+    "volume": 100,
+    "pitch": 100
+  },
+  "tiledFilename": "040 Dossier-Arene",
+  "mtime": 1786401431300,
+  "sha1": "ceefb62a929150f472ebac2d1a9dc7436f5cbd54",
+  "tileMetadata": {
+    "width": 14,
+    "height": 5,
+    "tilesets": [
+      {
+        "firstGlobalId": 1,
+        "source": "../Tilesets/TECH-borders.tsx"
+      },
+      {
+        "firstGlobalId": 361,
+        "source": "../Tilesets/TECH-Assets.tsx"
+      },
+      {
+        "firstGlobalId": 8041,
+        "source": "../Tilesets/systemtags.tsx"
+      },
+      {
+        "firstGlobalId": 8169,
+        "source": "../Tilesets/TECH-Nature.tsx"
+      },
+      {
+        "firstGlobalId": 18522,
+        "source": "../Tilesets/passages.tsx"
+      },
+      {
+        "firstGlobalId": 18666,
+        "source": "../Tilesets/TECH-Buildings.tsx"
+      },
+      {
+        "firstGlobalId": 43242,
+        "source": "../Tilesets/TECH-Mounts.tsx"
+      },
+      {
+        "firstGlobalId": 54282,
+        "source": "../Tilesets/Ponton.tsx"
+      }
+    ],
+    "tileByTileId": [
+      [
+        {
+          "globalId": 54350,
+          "transformId": 0
+        },
+        {
+          "passage": 0
+        }
+      ],
+      [
+        {
+          "priority": 2
+        },
+        {
+          "globalId": 54350,
+          "transformId": 0
+        }
+      ]
+    ],
+    "layerData": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [],
+      [],
+      [],
+      [
+        0,
+        1
+      ]
+    ]
+  }
+}

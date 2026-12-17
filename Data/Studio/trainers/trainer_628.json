@@ -1,0 +1,307 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 628,
+  "dbSymbol": "trainer_628",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "machamp",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "dynamic_punch",
+            "rock_slide",
+            "bullet_punch",
+            "knock_off"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Victor"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "no_guard"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "assault_vest"
+        }
+      ]
+    },
+    {
+      "specie": "hitmontop",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "fake_out",
+            "triple_axel",
+            "brutal_swing",
+            "mach_punch"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Victor"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "technician"
+        },
+        {
+          "type": "nature",
+          "value": "jolly"
+        },
+        {
+          "type": "itemHeld",
+          "value": "king_s_rock"
+        }
+      ]
+    },
+    {
+      "specie": "sirfetchd",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "leek"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "first_impression",
+            "knock_off",
+            "meteor_assault",
+            "leaf_blade"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Victor"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "scrappy"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        }
+      ]
+    },
+    {
+      "specie": "infernape",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 40
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 170,
+            "ats": 85,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 0,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "shuca_berry"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "calm_mind",
+            "flamethrower",
+            "focus_blast",
+            "vacuum_wave"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Victor"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "blaze"
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Black_Belt01",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "DPPT 086 Trainers_ Eyes Meet (Black Belt).ogg",
+      "victory": "",
+      "defeat": "",
+      "bgm": "HGSS 118 Battle! (Trainer Battle Johto).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "black_belt"
+}

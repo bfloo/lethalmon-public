@@ -1,0 +1,315 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 650,
+  "dbSymbol": "trainer_650",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "hatterene",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 42
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 0,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "trick_room",
+            "psychic",
+            "dazzling_gleam",
+            "mystical_fire"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Dolores"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "sitrus_berry"
+        },
+        {
+          "type": "ability",
+          "value": "magic_bounce"
+        },
+        {
+          "type": "nature",
+          "value": "quiet"
+        }
+      ]
+    },
+    {
+      "specie": "beheeyem",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 43
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 0,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "calm_mind",
+            "psychic",
+            "flash_cannon",
+            "meteor_beam"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Dolores"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "gender",
+          "value": 2
+        },
+        {
+          "type": "itemHeld",
+          "value": "power_herb"
+        },
+        {
+          "type": "ability",
+          "value": "analytic"
+        },
+        {
+          "type": "nature",
+          "value": "quiet"
+        }
+      ]
+    },
+    {
+      "specie": "bronzong",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "curse",
+            "gyro_ball",
+            "zen_headbutt",
+            "rock_slide"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Idriss"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "gender",
+          "value": 1
+        },
+        {
+          "type": "ability",
+          "value": "levitate"
+        },
+        {
+          "type": "nature",
+          "value": "brave"
+        },
+        {
+          "type": "itemHeld",
+          "value": "leftovers"
+        }
+      ]
+    },
+    {
+      "specie": "musharna",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "life_orb"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "calm_mind",
+            "psychic",
+            "energy_ball",
+            "dazzling_gleam"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Idriss"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "synchronize"
+        },
+        {
+          "type": "nature",
+          "value": "quiet"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "dp_50",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "",
+      "bgm": "ORAS 017 Battle! (Trainer Battle).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "psychic_1"
+}

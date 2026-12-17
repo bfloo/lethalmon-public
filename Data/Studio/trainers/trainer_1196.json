@@ -1,0 +1,386 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 1196,
+  "dbSymbol": "trainer_1196",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [
+    {
+      "dbSymbol": "hyper_potion",
+      "amount": 1
+    },
+    {
+      "dbSymbol": "mega_ring",
+      "amount": 1
+    }
+  ],
+  "battleId": 0,
+  "ai": 6,
+  "party": [
+    {
+      "specie": "claydol",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 44
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 0,
+            "dfe": 20,
+            "spd": 0,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "light_clay"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "trick_room",
+            "psychic",
+            "earth_power",
+            "light_screen"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Paulie"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "levitate"
+        },
+        {
+          "type": "nature",
+          "value": "quiet"
+        }
+      ]
+    },
+    {
+      "specie": "mudsdale",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 45
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 85,
+            "dfe": 170,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 0,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "rock_tomb",
+            "high_horsepower",
+            "body_press",
+            "lash_out"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Paulie"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "assault_vest"
+        },
+        {
+          "type": "ability",
+          "value": "stamina"
+        },
+        {
+          "type": "nature",
+          "value": "brave"
+        }
+      ]
+    },
+    {
+      "specie": "camerupt",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 46
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 0,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "eruption",
+            "flamethrower",
+            "earth_power",
+            "flash_cannon"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Paulie"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "solid_rock"
+        },
+        {
+          "type": "nature",
+          "value": "quiet"
+        },
+        {
+          "type": "itemHeld",
+          "value": "cameruptite"
+        }
+      ]
+    },
+    {
+      "specie": "golurk",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 44
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 0,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "phantom_force",
+            "earthquake",
+            "rock_slide",
+            "heavy_slam"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Paulie"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "no_guard"
+        },
+        {
+          "type": "nature",
+          "value": "brave"
+        },
+        {
+          "type": "itemHeld",
+          "value": "passho_berry"
+        }
+      ]
+    },
+    {
+      "specie": "quagsire",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 45
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 0,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "scald",
+            "recover",
+            "ancient_power",
+            "icy_wind"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Paulie"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "unaware"
+        },
+        {
+          "type": "nature",
+          "value": "modest"
+        },
+        {
+          "type": "itemHeld",
+          "value": "leftovers"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Champion_Paulie",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "BW 146 Victory! (Gym Leader).ogg",
+      "bgm": "SM 150 Battle! (Elite Four).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "gym_leader_1"
+}

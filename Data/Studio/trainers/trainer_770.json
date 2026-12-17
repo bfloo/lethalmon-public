@@ -1,0 +1,381 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 770,
+  "dbSymbol": "trainer_770",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "ninetales",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 50
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "solar_beam",
+            "hypnosis",
+            "hex",
+            "flamethrower"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Clément"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "sitrus_berry"
+        },
+        {
+          "type": "ability",
+          "value": "drought"
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        }
+      ]
+    },
+    {
+      "specie": "cinderace",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 49
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 85,
+            "dfe": 85,
+            "spd": 170,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "protect",
+            "acrobatics",
+            "pyro_ball",
+            "u_turn"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Clément"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "liechi_berry"
+        },
+        {
+          "type": "ability",
+          "value": "blaze"
+        },
+        {
+          "type": "nature",
+          "value": "jolly"
+        }
+      ]
+    },
+    {
+      "specie": "pyroar",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 51
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 170,
+            "ats": 85,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "work_up",
+            "hyper_voice",
+            "flamethrower",
+            "solar_beam"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Clément"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "rivalry"
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        },
+        {
+          "type": "gender",
+          "value": 1
+        },
+        {
+          "type": "itemHeld",
+          "value": "shuca_berry"
+        }
+      ]
+    },
+    {
+      "specie": "emboar",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 50
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "assault_vest"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "flare_blitz",
+            "head_smash",
+            "earthquake",
+            "return"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Clément"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "reckless"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        }
+      ]
+    },
+    {
+      "specie": "chandelure",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 50
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "life_orb"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "flamethrower",
+            "shadow_ball",
+            "energy_ball",
+            "psychic"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Clément"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "infiltrator"
+        },
+        {
+          "type": "nature",
+          "value": "modest"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "CafeMaster",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "SwSh 075 Trainers_ Eyes Meet! (Weird Trainer).ogg",
+      "victory": "",
+      "defeat": "",
+      "bgm": "SwSh 024 Battle! (Trainer).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "cafe_master"
+}

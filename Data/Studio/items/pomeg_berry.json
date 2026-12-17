@@ -1,0 +1,39 @@
+{
+  "stat": "HP",
+  "count": -10,
+  "loyaltyMalus": -2,
+  "klass": "EVBoostItem",
+  "id": 169,
+  "dbSymbol": "pomeg_berry",
+  "icon": "169",
+  "price": 20,
+  "socket": 4,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "isBerry": true,
+  "flingPower": 10,
+  "berryData": {
+    "size": 13.5,
+    "firmness": "very_hard",
+    "minYield": 1,
+    "maxYield": 5,
+    "growth": 32,
+    "drainRate": 13,
+    "naturalGiftPower": 90,
+    "naturalGiftType": "ice"
+  },
+  "cookingData": {
+    "pokeblockColor": "red",
+    "betterPokeblockChance": 25,
+    "smoothness": 20,
+    "spicyFlavor": 10,
+    "dryFlavor": 0,
+    "sweetFlavor": 10,
+    "bitterFlavor": 10,
+    "sourFlavor": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": 966,
+  "dbSymbol": "tr06",
+  "icon": "glace_dt",
+  "price": 9000,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "blizzard"
+}

@@ -1,0 +1,428 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 907,
+  "dbSymbol": "trainer_907",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 100,
+  "bagEntries": [
+    {
+      "dbSymbol": "mega_bracelet",
+      "amount": 1
+    }
+  ],
+  "battleId": 45,
+  "ai": 7,
+  "party": [
+    {
+      "specie": "necrozma",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 65
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "prism_armor"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 252,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "stealth_rock",
+            "photon_geyser",
+            "dark_pulse",
+            "calm_mind"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "modest"
+        },
+        {
+          "type": "itemHeld",
+          "value": "leftovers"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "umbreon",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 68
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "inner_focus"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 0,
+            "dfe": 4,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 252
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "toxic",
+            "protect",
+            "wish",
+            "foul_play"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "calm"
+        },
+        {
+          "type": "itemHeld",
+          "value": "lum_berry"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "banette",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 68
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "frisk"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "will_o_wisp",
+            "phantom_force",
+            "gunk_shot",
+            "knock_off"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "banettite"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "corviknight",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 68
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "pressure"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 4,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 252
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "roost",
+            "iron_defense",
+            "body_press",
+            "iron_head"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "careful"
+        },
+        {
+          "type": "itemHeld",
+          "value": "leftovers"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "blaziken",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 67
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "speed_boost"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 252,
+            "ats": 0,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "swords_dance",
+            "brick_break",
+            "flare_blitz",
+            "protect"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "life_orb"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "primarina",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 68
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "liquid_voice"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 0,
+            "dfe": 6,
+            "spd": 0,
+            "ats": 252,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "hyper_voice",
+            "moonblast",
+            "ice_beam",
+            "dazzling_gleam"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "modest"
+        },
+        {
+          "type": "itemHeld",
+          "value": "throat_spray"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "2_3",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "BW 146 Victory! (Gym Leader).ogg",
+      "bgm": "Elite Overdrive - 0xStou - from 0xStou.mp3"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "elite_4"
+}

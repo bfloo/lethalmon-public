@@ -1,0 +1,78 @@
+fr,en,it,de,es,ko,kana,br,nl,zh
+On dirait qu'on peut pêcher depuis cet endroit.,It seems like we can fish from here.,Sembra che si possa pescare da questo punto.,,,여기는 낚시를 할 수 있을 것 같다.,,,,看来这里可以钓鱼。
+Sortir la canne à pêche ?,Use the fishing rod ?,Tirare fuori la canne da pesca?,,,낚싯대를 사용할까?,,,,要使用钓竿吗？
+Un Pokémon a mordu à l'hameçon ![WAIT 60],A Pokémon took the bait ![WAIT 60],Un Pokémon ha abboccato all'amo![WAIT 60],,,포켓몬이 미끼를 물었다![WAIT 60],,,,有宝可梦上钩了！[WAIT 60]
+Prise parfaite !,Perfect catch!,Presa perfetta!,,,완벽한 낚시!,,,,完美钓获！
+Atelier de pêche,Fishing workshop,Laboratorio di pesca,,,낚시 공방,,,,钓具工坊
+Choisir,Select,Scegli,,,선택,,,,选择
+Retour,Back,Indietro,,,뒤로,,,,返回
+Quitter,Quit,Esci,,,나가기,,,,退出
+Équipé,Equipped,Equipaggiato,,,장착 중,,,,已装备
+Acheté,Owned,Acquistato,,,보유 중,,,,已拥有
+Verrouillé,Locked,Bloccato,,,잠겨 있음,,,,未解锁
+%<money>s $,$%<money>s,%<money>s $,,,%<money>s원,,,,$%<money>s
+Acheter %<name>s pour %<price>s $ ?,Buy %<name>s for $%<price>s?,Comprare %<name>s per %<price>s $?,,,%<name>s[VAR 1900(0002)] %<price>s원에 살까?,,,,要以$%<price>s购买%<name>s吗？
+Tu n'as pas assez d'argent !,You don't have enough money!,Non hai abbastanza soldi!,,,돈이 부족하다!,,,,你的钱不够！
+Il faut d'abord acheter %<name>s.,You must buy %<name>s first.,Devi prima comprare %<name>s.,,,%<name>s[VAR 1900(0002)] 먼저 사야 한다.,,,,你需要先购买%<name>s。
+%<name>s est maintenant équipé !,%<name>s is now equipped!,%<name>s è ora equipaggiato!,,,%<name>s[VAR 1900(0002)] 장착했다!,,,,%<name>s已装备！
+Moulinet,Reel,Mulinello,,,릴,,,,卷线器
+Appât,Bait,Esca,,,미끼,,,,鱼饵
+Moulinet léger,Light reel,Mulinello leggero,,,가벼운 릴,,,,轻量卷线器
+Moulinet renforcé,Sturdy reel,Mulinello rinforzato,,,튼튼한 릴,,,,结实卷线器
+Moulinet de maître,Master reel,Mulinello da maestro,,,장인의 릴,,,,大师卷线器
+Agrandit un peu la zone de la ligne.,Slightly widens the line zone.,Allarga un po' la zona della lenza.,,,낚시 구역이 조금 넓어진다.,,,,稍微扩大鱼线区域。
+Agrandit la zone de la ligne.,Widens the line zone.,Allarga la zona della lenza.,,,낚시 구역이 넓어진다.,,,,扩大鱼线区域。
+Agrandit beaucoup la zone de la ligne.,Greatly widens the line zone.,Allarga molto la zona della lenza.,,,낚시 구역이 크게 넓어진다.,,,,大幅扩大鱼线区域。
+Appât simple,Simple bait,Esca semplice,,,기본 미끼,,,,简单鱼饵
+Appât parfumé,Scented bait,Esca profumata,,,향이 나는 미끼,,,,香味鱼饵
+Appât de luxe,Deluxe bait,Esca di lusso,,,고급 미끼,,,,豪华鱼饵
+Attire un peu plus les Pokémon rares.,Attracts rare Pokémon a bit more.,Attira un po' di più i Pokémon rari.,,,희귀한 포켓몬이 조금 더 잘 낚인다.,,,,稍微更容易吸引稀有宝可梦。
+Attire davantage les Pokémon rares.,Attracts rare Pokémon more.,Attira di più i Pokémon rari.,,,희귀한 포켓몬이 더 잘 낚인다.,,,,更容易吸引稀有宝可梦。
+Attire énormément les Pokémon rares.,Greatly attracts rare Pokémon.,Attira moltissimo i Pokémon rari.,,,희귀한 포켓몬이 훨씬 더 잘 낚인다.,,,,大幅提升稀有宝可梦的吸引力。
+Aucune amélioration,No upgrade,Nessun potenziamento,,,개량 없음,,,,无升级
+Fil,Line,Lenza,,,낚싯줄,,,,鱼线
+Poignée,Grip,Impugnatura,,,손잡이,,,,握把
+Fil tressé,Braided line,Lenza intrecciata,,,합사 낚싯줄,,,,编织鱼线
+Fil renforcé,Reinforced line,Lenza rinforzata,,,강화 낚싯줄,,,,强化鱼线
+Fil de titane,Titanium line,Lenza in titanio,,,티타늄 낚싯줄,,,,钛金钓线
+La jauge baisse un peu moins vite hors de la zone.,The gauge drops a bit slower outside the zone.,La barra scende un po' più lentamente fuori dalla zona.,,,구역 밖에서 게이지가 조금 더 천천히 줄어든다.,,,,区域外，进度槽下降得稍慢一些。
+La jauge baisse moins vite hors de la zone.,The gauge drops slower outside the zone.,La barra scende più lentamente fuori dalla zona.,,,구역 밖에서 게이지가 더 천천히 줄어든다.,,,,区域外，进度槽下降得更慢。
+La jauge baisse beaucoup moins vite hors de la zone.,The gauge drops much slower outside the zone.,La barra scende molto più lentamente fuori dalla zona.,,,구역 밖에서 게이지가 훨씬 더 천천히 줄어든다.,,,,区域外，进度槽下降得非常慢。
+Poignée en liège,Cork grip,Impugnatura in sughero,,,코르크 손잡이,,,,软木握把
+Poignée ergonomique,Ergonomic grip,Impugnatura ergonomica,,,인체공학 손잡이,,,,人体工学握把
+Poignée de légende,Legendary grip,Impugnatura leggendaria,,,전설의 손잡이,,,,传说级握把
+Pêcher coûte un peu moins de pas.,Fishing costs a few less steps.,Pescare costa qualche passo in meno.,,,낚시에 드는 걸음 수가 조금 줄어든다.,,,,钓鱼消耗的步数略微减少。
+Pêcher coûte moins de pas.,Fishing costs fewer steps.,Pescare costa meno passi.,,,낚시에 드는 걸음 수가 줄어든다.,,,,钓鱼消耗的步数减少。
+Pêcher coûte beaucoup moins de pas.,Fishing costs far fewer steps.,Pescare costa molti meno passi.,,,낚시에 드는 걸음 수가 크게 줄어든다.,,,,钓鱼消耗的步数大幅减少。
+Sortir la canne à pêche ? (%<steps>d pas),Use the fishing rod? (%<steps>d steps),Tirare fuori la canna da pesca? (%<steps>d passi),,,낚싯대를 사용할까? (%<steps>d걸음),,,,要使用钓竿吗？（消耗 %<steps>d 步）
+Les Pokémon du coin se sont enfuis... Il vaut mieux revenir pêcher ici plus tard.,The Pokémon around here fled... Better come back and fish here later.,I Pokémon della zona sono fuggiti... Meglio tornare a pescare qui più tardi.,,,이 근처 포켓몬은 달아났다… 나중에 다시 와서 낚시하는 게 좋겠다.,,,,附近的宝可梦都逃走了……还是稍后再来这里钓吧。
+Sortir la canne à pêche ? (%<time>s d'exploration),Use the fishing rod? (%<time>s of exploration),Tirare fuori la canna da pesca? (%<time>s di esplorazione),,,낚싯대를 사용할까? (탐사 시간 %<time>s 소모),,,,要使用钓竿吗？（消耗 %<time>s 探索时间）
+Spiritomb a consommé %<count>d flammes étranges !,Spiritomb consumed %<count>d strange flames!,Spiritomb ha consumato %<count>d fiamme strane!,,,화강돌이 도깨비불을 %<count>d개 삼켰다!,,,,花岩怪吸收了 %<count>d 团奇异火焰！
+Matin,Morning,Mattina,,,아침,,,,早晨
+Jour,Day,Giorno,,,낮,,,,白天
+Crépuscule,Dusk,Crepuscolo,,,해 질 무렵,,,,黄昏
+Nuit,Night,Notte,,,밤,,,,夜晚
+"Une inscription est gravée sur l'autel : ""Je m'éveille avec la rosée du matin.""","An inscription is carved into the altar: ""I awaken with the morning dew.""","Sull'altare è incisa un'iscrizione: ""Mi risveglio con la rugiada del mattino.""",,,"제단에 글이 새겨져 있다. ""아침 이슬과 함께 눈을 뜬다.""",,,,祭坛上刻着一段铭文：「我在晨露中苏醒。」
+"Une inscription est gravée sur l'autel : ""Je danse dans la pleine lumière du jour.""","An inscription is carved into the altar: ""I dance in the full light of day.""","Sull'altare è incisa un'iscrizione: ""Danzo nella piena luce del giorno.""",,,"제단에 글이 새겨져 있다. ""대낮의 햇살 속에서 춤춘다.""",,,,祭坛上刻着一段铭文：「我在白昼的光芒中起舞。」
+"Une inscription est gravée sur l'autel : ""Je m'endors dans les lueurs du crépuscule.""","An inscription is carved into the altar: ""I fall asleep in the glow of dusk.""","Sull'altare è incisa un'iscrizione: ""Mi addormento nei bagliori del crepuscolo.""",,,"제단에 글이 새겨져 있다. ""황혼의 빛 속에서 잠든다.""",,,,祭坛上刻着一段铭文：「我在黄昏的余晖中睡去。」
+"Une inscription est gravée sur l'autel : ""Je rêve sous les étoiles de la nuit.""","An inscription is carved into the altar: ""I dream under the night stars.""","Sull'altare è incisa un'iscrizione: ""Sogno sotto le stelle della notte.""",,,"제단에 글이 새겨져 있다. ""밤하늘의 별 아래 꿈꾼다.""",,,,祭坛上刻着一段铭文：「我在夜空的星光下做梦。」
+L'autel s'illumine !,The altar lights up!,L'altare si illumina!,,,제단에 빛이 들어왔다!,,,,祭坛亮了起来！
+L'autel brille d'une douce lueur.,The altar shines with a soft glow.,L'altare brilla di una luce soffusa.,,,제단에서 은은한 빛이 난다.,,,,祭坛散发着柔和的光芒。
+"Les quatre autels brillent à l'unisson ! Vous sentez une présence, quelque part...",The four altars shine in unison! You sense a presence somewhere...,"I quattro altari brillano all'unisono! Avverti una presenza, da qualche parte...",,,네 제단이 한꺼번에 빛난다! 어딘가에서 기척이 느껴진다…,,,,四座祭坛同时闪耀！\nl你感觉到某处有某种存在……
+"Un grand autel millénaire. On peut y lire : ""Du matin à la nuit, éveille les quatre autels, et le gardien du temps se montrera.""","A great altar, ancient beyond memory. It reads: ""From morning to night, awaken the four altars, and the guardian of time shall appear.""","Un grande altare millenario. Vi si legge: ""Dal mattino alla notte, risveglia i quattro altari e il guardiano del tempo si mostrerà.""",,,"아득한 옛날부터 있던 큼직한 제단이다. ""아침부터 밤까지 네 제단을 깨우면 시간의 수호자가 나타나리라.""",,,,一座古老得无法追溯的祭坛。\nl上面刻着：「自早晨至夜晚，\nl唤醒四座祭坛，\nl时间守护者便会现身。」
+"Celebi vous observe... Il ne restera pas éternellement : faites vite, avant la fin du compte à rebours !","Celebi is watching you... It won't stay forever: hurry, before time runs out!","Celebi ti osserva... Non resterà per sempre: sbrigati, prima che scada il tempo!",,,세레비가 너를 지켜보고 있다… 오래 머무르지 않을 것이다. 시간이 다하기 전에 서두르자!,,,,时拉比正在注视着你……\nl它不会永远停留：快，趁时间耗尽之前！
+Trop tard... Celebi disparaît dans le flot du temps !,Too late... Celebi vanishes into the flow of time!,Troppo tardi... Celebi svanisce nel flusso del tempo!,,,늦었다… 세레비가 시간의 흐름 속으로 사라졌다!,,,,太迟了……时拉比消失在时间的洪流中！
+Les autels se sont éteints...,The altars have gone dark...,Gli altari si sono spenti...,,,제단의 빛이 꺼졌다…,,,,祭坛们黯淡了下去……
+"Dans un éclat de lumière, Celebi laisse derrière lui un orbe scintillant...","In a flash of light, Celebi leaves a sparkling orb behind...","In un lampo di luce, Celebi lascia dietro di sé una sfera scintillante...",,,빛이 번쩍하더니 세레비가 반짝이는 구슬을 남기고 사라졌다…,,,,在一道闪光中，\nl时拉比留下了一颗闪闪发光的光球……
+"Les autels vibrent d'une énergie nouvelle : en les touchant, vous pourrez désormais changer le moment de la journée.",The altars hum with new energy: touching them will now change the time of day.,"Gli altari vibrano di una nuova energia: toccandoli, ora potrai cambiare il momento della giornata.",,,제단들이 새로운 힘을 머금고 울린다. 이제 제단에 손대면 시간대를 바꿀 수 있다.,,,,祭坛涌动着新的能量：\nl现在触碰它们，就能改变一天的时刻。
+L'autel répond à votre présence. Passer au matin ?,The altar responds to your presence. Make it morning?,L'altare risponde alla tua presenza. Far sorgere il mattino?,,,제단이 반응한다. 아침으로 바꿀까?,,,,祭坛回应了你的存在。要变成早晨吗？
+C'est déjà le matin.,It's already morning.,È già mattina.,,,이미 아침이다.,,,,现在已经是早晨了。
+Quelqu'un veille sur cet autel.,Someone watches over this altar.,Qualcuno veglia su questo altare.,,,누군가 이 제단을 지켜보고 있다.,,,,有谁守护着这座祭坛。
+L'autel répond à votre présence. Passer au jour ?,The altar responds to your presence. Make it daytime?,L'altare risponde alla tua presenza. Far splendere il giorno?,,,제단이 반응한다. 낮으로 바꿀까?,,,,祭坛回应了你的存在。要变成白天吗？
+L'autel répond à votre présence. Passer au crépuscule ?,The altar responds to your presence. Make it dusk?,L'altare risponde alla tua presenza. Far calare il crepuscolo?,,,제단이 반응한다. 해 질 무렵으로 바꿀까?,,,,祭坛回应了你的存在。要变成黄昏吗？
+L'autel répond à votre présence. Passer à la nuit ?,The altar responds to your presence. Make it night?,L'altare risponde alla tua presenza. Far scendere la notte?,,,제단이 반응한다. 밤으로 바꿀까?,,,,祭坛回应了你的存在。要变成夜晚吗？
+Il fait déjà jour.,It's already daytime.,È già giorno.,,,이미 낮이다.,,,,现在已经是白天了。
+C'est déjà le crépuscule.,It's already dusk.,È già il crepuscolo.,,,이미 해가 지고 있다.,,,,现在已经是黄昏了。
+Il fait déjà nuit.,It's already night.,È già notte.,,,이미 밤이다.,,,,现在已经是夜晚了。
+Les flammes étranges que vous avez récoltées semblent avoir attiré un esprit malveillant...,The wisps you have collected seem to have attracted a malevolent spirit...,Le fiammelle raccolte sembrano aver attirato uno spirito maligno...,,,모아 둔 도깨비불에 이끌려 사악한 영혼이 나타난 것 같다…,,,,你收集的奇异火焰似乎引来了一个邪恶的幽灵……
+,,,,,,,,,

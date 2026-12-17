@@ -1,0 +1,16 @@
+en,fr,it,de,es,ko,kana,br,nl,zh
+You cannot craft this item.,Vous ne pouvez pas fabriquer cet objet.,Non puoi fabbricare questo oggetto.,,,이 도구는 만들 수 없습니다.,,,,无法制作这个道具。
+How many %{item} do you want to make?,Combien de %{item} voulez-vous fabriquer ?,Quanti %{item} vuoi fabbricare?,,,%{item}[VAR 1900(0002)] 몇 개 만들까요?,,,,要制作多少个%{item}？
+You crafted %{quantity} %{item}!,Vous avez fabriqué %{quantity} %{item} !,Hai fabbricato %{quantity} %{item}!,,,%{item} %{quantity}개를 만들었다!,,,,制作了%{quantity}个%{item}！
+All,Tous,Tutti,,,전체,,,,全部
+Apricorn Balls,Noigrume Balls,Apricorn Ball,,,규토리 볼,,,,球果球
+Gem-Stone,Méga-Gemme,Gem-Stone,,,보석과 돌,,,,宝石
+,,,,,,,,,
+Berries,Baies,Bacche,,,나무열매,,,,树果
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+: info,: info,: info,,,: 정보,,,,：信息
+: craft,: fabriquer,: crea,,,: 제작,,,,：制作
+: quit,: quitter,: esci,,,: 종료,,,,：退出
+Crafting,Artisanat,Crafting,,,제작,,,,制作

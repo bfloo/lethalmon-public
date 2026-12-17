@@ -1,0 +1,307 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 648,
+  "dbSymbol": "trainer_648",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "slowking",
+      "form": 1,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 85,
+            "dfs": 170
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "thunder_wave",
+            "eerie_spell",
+            "future_sight",
+            "light_screen"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Dolores"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "leftovers"
+        },
+        {
+          "type": "ability",
+          "value": "regenerator"
+        },
+        {
+          "type": "nature",
+          "value": "bold"
+        }
+      ]
+    },
+    {
+      "specie": "delphox",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 40
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "calm_mind",
+            "flamethrower",
+            "psyshock",
+            "dazzling_gleam"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Dolores"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "blaze"
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        },
+        {
+          "type": "itemHeld",
+          "value": "charcoal"
+        }
+      ]
+    },
+    {
+      "specie": "gardevoir",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "destiny_bond",
+            "mystical_fire",
+            "charge_beam",
+            "moonblast"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Dolores"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "bright_powder"
+        },
+        {
+          "type": "ability",
+          "value": "trace"
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        }
+      ]
+    },
+    {
+      "specie": "rapidash",
+      "form": 1,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "focus_band"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "swords_dance",
+            "play_rough",
+            "high_horsepower",
+            "psycho_cut"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Dolores"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "pastel_veil"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "dp_51",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "",
+      "bgm": "ORAS 017 Battle! (Trainer Battle).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "psychic_1"
+}

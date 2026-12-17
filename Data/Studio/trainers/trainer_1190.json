@@ -1,0 +1,307 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 1190,
+  "dbSymbol": "trainer_1190",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "camerupt",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 0,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "ancient_power",
+            "flamethrower",
+            "earth_power",
+            "will_o_wisp"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Aurélien"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "solid_rock"
+        },
+        {
+          "type": "nature",
+          "value": "modest"
+        },
+        {
+          "type": "itemHeld",
+          "value": "quick_claw"
+        }
+      ]
+    },
+    {
+      "specie": "donphan",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "knock_off",
+            "endeavor",
+            "high_horsepower",
+            "ice_shard"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Aurélien"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "sturdy"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "earth_plate"
+        }
+      ]
+    },
+    {
+      "specie": "whiscash",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "rindo_berry"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "dragon_dance",
+            "waterfall",
+            "zen_headbutt",
+            "facade"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Aurélien"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "oblivious"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        }
+      ]
+    },
+    {
+      "specie": "golem",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 42
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 6,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 252,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "explosion",
+            "__undef__",
+            "__undef__",
+            "__undef__"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Aurélien"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "sturdy"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "choice_band"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Worker",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "BW 152 Trainers_ Eyes Meet (Clerk).ogg",
+      "victory": "",
+      "defeat": "",
+      "bgm": "BW 126 Battle! (Trainer Battle).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "worker_1"
+}

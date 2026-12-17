@@ -1,0 +1,307 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 704,
+  "dbSymbol": "trainer_704",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "sudowoodo",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 43
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "counter",
+            "explosion",
+            "earthquake",
+            "foul_play"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Steve"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "sturdy"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "custap_berry"
+        }
+      ]
+    },
+    {
+      "specie": "rhydon",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 42
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "power_up_punch",
+            "earthquake",
+            "poison_jab",
+            "ice_punch"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Hugo"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "eviolite"
+        },
+        {
+          "type": "ability",
+          "value": "reckless"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        }
+      ]
+    },
+    {
+      "specie": "lycanroc",
+      "form": 2,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "accelerock",
+            "rock_slide",
+            "crunch",
+            "iron_head"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Hugo"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "tough_claws"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "rocky_helmet"
+        }
+      ]
+    },
+    {
+      "specie": "solrock",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 43
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 85,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 85,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "assault_vest"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "flare_blitz",
+            "ancient_power",
+            "earthquake",
+            "stored_power"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Steve"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "levitate"
+        },
+        {
+          "type": "nature",
+          "value": "lonely"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "dp_60",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "",
+      "bgm": "DPPT 023 Battle! (Trainer Battle).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "worker"
+}

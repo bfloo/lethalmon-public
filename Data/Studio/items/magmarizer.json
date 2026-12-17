@@ -1,0 +1,16 @@
+{
+  "id": 323,
+  "dbSymbol": "magmarizer",
+  "icon": "323",
+  "price": 4000,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "flingPower": 80,
+  "isBerry": false,
+  "klass": "StoneItem"
+}

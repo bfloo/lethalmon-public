@@ -1,0 +1,16 @@
+{
+  "id": 1103,
+  "dbSymbol": "cellule_zygarde",
+  "icon": "zygarde_cell",
+  "price": 0,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "Item"
+}

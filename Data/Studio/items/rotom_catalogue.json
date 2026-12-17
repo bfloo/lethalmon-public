@@ -1,0 +1,17 @@
+{
+  "eventId": 74,
+  "klass": "EventItem",
+  "id": 1125,
+  "dbSymbol": "rotom_catalogue",
+  "icon": "ROTOMCATALOGUE",
+  "price": 0,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": false,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "isBerry": false,
+  "flingPower": 30
+}

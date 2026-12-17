@@ -1,0 +1,17 @@
+{
+  "id": 899,
+  "dbSymbol": "talus_jumper",
+  "icon": "958",
+  "price": 0,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": false,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "klass": "EventItem",
+  "eventId": 55,
+  "isBerry": false
+}

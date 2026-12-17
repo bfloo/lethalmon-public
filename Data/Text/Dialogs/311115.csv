@@ -1,0 +1,22 @@
+en,fr,it,de,es,ko,kana,br,nl,zh
+Max,Max,Max,,,최대,,,,最大
+Min,Min,Min,,,최소,,,,最小
+Validate,Valider,Convalida,,,확인,,,,确定
+Quit,Quitter,Esci,,,나가기,,,,退出
+All unsaved changes will be lost. Quit?,Les changements non sauvegardés seront perdus. Quitter ?,Tutte le modifiche non salvate andranno perse. Vuoi uscire?,,,저장하지 않은 변경 사항이 모두 사라집니다. 종료할까요?,,,,所有未保存的更改都会丢失。要退出吗？
+Apply all changes?,Appliquer tous les changements ?,Applicare tutte le modifiche?,,,변경 사항을 모두 적용할까요?,,,,要应用全部更改吗？
+EV Manager,Gestionnaire d'EV,Gestione EV,,,노력치 관리,,,,努力值管理
+EVs,EVs,EV,,,노력치,,,,努力值
+Lv. %d,Nv. %d,Lv. %d,,,Lv. %d,,,,等级 %d
+No changes were made.,Aucun changement n'a été effectué.,Nessuna modifica effettuata.,,,변경된 사항이 없습니다.,,,,没有做出任何更改。
+Cost,Coût,Costo,,,비용,,,,费用
+Not enough money!,Pas assez d'argent !,Soldi insufficienti!,,,돈이 부족합니다!,,,,钱不够！
+Apply changes for %<cost>s $?,Appliquer les changements pour %<cost>s $ ?,Applicare le modifiche per %<cost>s $?,,,%<cost>s원을 내고 변경할까요?,,,,要花费%<cost>s元应用更改吗？
+HP,PV,PS,,,HP,,,,HP
+ATK,ATQ,ATT,,,공격,,,,攻击
+DEF,DEF,DIF,,,방어,,,,防御
+SPA,ATS,ATS,,,특공,,,,西文
+SPD,DFS,DIS,,,특방,,,,特攻
+SPE,VIT,VEL,,,스피드,,,,速度
+IV Manager,Gestionnaire d'IV,Gestione IV,,,개체값 관리,,,,个体值管理
+IVs,IVs,IV,,,개체값,,,,个体值

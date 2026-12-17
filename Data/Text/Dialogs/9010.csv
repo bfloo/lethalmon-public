@@ -1,0 +1,13 @@
+en,fr,zh,ko
+An error occured while contacting the server. Please try again later.,Une erreur s'est produite lors de la communication avec le serveur. Veuillez réessayer plus tard.,连接服务器时发生错误，\nl请稍后再试。,서버에 접속하는 동안 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.
+Invalid code. Please check the code and try again.,Code invalide. Veuillez vérifier le code et réessayer.,兑换码无效。请检查后重试。,코드가 잘못되었습니다. 확인한 뒤 다시 시도해 주세요.
+Gift(s) found, Cadeau(x) trouvé(s),发现礼物,받을 수 있는 선물이 있습니다.
+"No gift available at the moment, please try again later.","Pas de cadeau disponible pour le moment, veuillez réessayer plus tard.",目前没有可领取的礼物，\nl请稍后再试。,현재 받을 수 있는 선물이 없습니다. 잠시 후 다시 시도해 주세요.
+An error occured while claiming the gift. Error: ,Une erreur s'est produite lors de la réclamation du cadeau. Erreur : ,领取礼物时发生错误。错误：,선물을 받는 중 오류가 발생했습니다. 오류:
+Enter the code to claim your gift,Entrez le code pour réclamer votre cadeau,请输入兑换码领取礼物,선물을 받을 코드를 입력해 주세요.
+You have received the gift [GIFT]!, Vous avez reçu le cadeau [GIFT] !,你收到了礼物 [GIFT]！,선물로 [GIFT][VAR 1900(0002)] 받았다!
+This gift has reached its claim limit.,Ce cadeau a atteint son nombre maximum de réclamations.,该礼物已达到领取上限。,이 선물은 받을 수 있는 횟수를 모두 채웠습니다.
+You are not eligible for this gift.,Vous n'êtes pas éligible à ce cadeau.,你不符合领取该礼物的条件。,이 선물을 받을 조건을 충족하지 않습니다.
+An unexpected error occurred. Please try again later.,Une erreur inattendue s'est produite. Veuillez réessayer plus tard.,发生意外错误，请稍后再试。,예기치 않은 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.
+No response from the server. Please check your connection and try again later.,Le serveur ne répond pas. Vérifiez votre connexion et réessayez plus tard.,服务器无响应。\nl请检查网络连接后重试。,서버가 응답하지 않습니다. 연결을 확인하고 잠시 후 다시 시도해 주세요.
+"Receiving the gift, please wait.","Réception du cadeau, veuillez patienter.",正在领取礼物，请稍候。,선물을 받는 중입니다. 잠시만 기다려 주세요.

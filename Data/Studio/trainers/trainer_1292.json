@@ -1,0 +1,456 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 1292,
+  "dbSymbol": "trainer_1292",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 400,
+  "bagEntries": [
+    {
+      "dbSymbol": "mega_bracelet",
+      "amount": 1
+    }
+  ],
+  "battleId": 46,
+  "ai": 7,
+  "party": [
+    {
+      "specie": "lunala",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 100
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "shadow_shield"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 4,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 252,
+            "ats": 252,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "meteor_beam",
+            "psychic",
+            "moonlight",
+            "moongeist_beam"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        },
+        {
+          "type": "itemHeld",
+          "value": "power_herb"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 18,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "caughtWith",
+          "value": "safari_ball"
+        }
+      ]
+    },
+    {
+      "specie": "xurkitree",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 100
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "beast_boost"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 4,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 252,
+            "ats": 252,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "tail_glow",
+            "rising_voltage",
+            "energy_ball",
+            "dazzling_gleam"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        },
+        {
+          "type": "itemHeld",
+          "value": "magnet"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 18,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "caughtWith",
+          "value": "safari_ball"
+        }
+      ]
+    },
+    {
+      "specie": "hawlucha",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 100
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "unburden"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 4,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 252,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "swords_dance",
+            "acrobatics",
+            "close_combat",
+            "poison_jab"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "misty_seed"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "caughtWith",
+          "value": "safari_ball"
+        }
+      ]
+    },
+    {
+      "specie": "charizard",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 100
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "blaze"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 4,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 252,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "dragon_dance",
+            "flare_blitz",
+            "dragon_claw",
+            "thunder_punch"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "charizardite_x"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "caughtWith",
+          "value": "safari_ball"
+        }
+      ]
+    },
+    {
+      "specie": "basculegion",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 100
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "swift_swim"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 4,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 252,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "gender",
+          "value": 1
+        },
+        {
+          "type": "moves",
+          "value": [
+            "waterfall",
+            "phantom_force",
+            "psychic_fangs",
+            "crunch"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "mystic_water"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "caughtWith",
+          "value": "safari_ball"
+        }
+      ]
+    },
+    {
+      "specie": "landorus",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 100
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "sheer_force"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 4,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 252,
+            "ats": 252,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "earth_power",
+            "sludge_wave",
+            "focus_blast",
+            "psychic"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        },
+        {
+          "type": "itemHeld",
+          "value": "life_orb"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "caughtWith",
+          "value": "safari_ball"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "1",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "BW 146 Victory! (Gym Leader).ogg",
+      "bgm": "Elite Overdrive - 0xStou - from 0xStou.mp3"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "elite_4"
+}

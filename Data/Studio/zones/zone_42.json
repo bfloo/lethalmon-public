@@ -1,0 +1,47 @@
+{
+  "klass": "Zone",
+  "id": 42,
+  "dbSymbol": "zone_42",
+  "maps": [
+    75
+  ],
+  "worldmaps": [],
+  "panelId": 9,
+  "warp": {
+    "x": null,
+    "y": null
+  },
+  "position": {
+    "x": null,
+    "y": null
+  },
+  "isFlyAllowed": true,
+  "isWarpDisallowed": false,
+  "forcedWeather": null,
+  "wildGroups": [
+    "group_343",
+    "group_344",
+    "group_345",
+    "group_346",
+    "group_347",
+    "group_348",
+    "group_349",
+    "group_350",
+    "group_351",
+    "group_352",
+    "group_353",
+    "group_354",
+    "group_497",
+    "group_498",
+    "group_499",
+    "group_500",
+    "group_878",
+    "group_879",
+    "group_880",
+    "group_881",
+    "group_882",
+    "group_883",
+    "group_884",
+    "group_885"
+  ]
+}

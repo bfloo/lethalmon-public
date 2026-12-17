@@ -1,0 +1,386 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 632,
+  "dbSymbol": "trainer_632",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [
+    {
+      "dbSymbol": "hyper_potion",
+      "amount": 2
+    },
+    {
+      "dbSymbol": "mega_ring",
+      "amount": 1
+    }
+  ],
+  "battleId": 0,
+  "ai": 6,
+  "party": [
+    {
+      "specie": "hitmontop",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 42
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 6,
+            "atk": 85,
+            "dfe": 82,
+            "spd": 252,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "fake_out",
+            "brick_break",
+            "brutal_swing",
+            "triple_axel"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Chuck"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "intimidate"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "eject_button"
+        }
+      ]
+    },
+    {
+      "specie": "conkeldurr",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 42
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 88,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "protect",
+            "facade",
+            "brick_break",
+            "thunder_punch"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Chuck"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "guts"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "flame_orb"
+        }
+      ]
+    },
+    {
+      "specie": "hawlucha",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 6,
+            "atk": 82,
+            "dfe": 85,
+            "spd": 252,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "tailwind",
+            "aerial_ace",
+            "brick_break",
+            "throat_chop"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Chuck"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "mold_breaker"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "flying_gem"
+        }
+      ]
+    },
+    {
+      "specie": "infernape",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 43
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 6,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 252,
+            "ats": 82,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "calm_mind",
+            "flamethrower",
+            "vacuum_wave",
+            "focus_blast"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Chuck"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "blaze"
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        },
+        {
+          "type": "itemHeld",
+          "value": "charcoal"
+        }
+      ]
+    },
+    {
+      "specie": "heracross",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 46
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 6,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 252,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "heracronite"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "rock_blast",
+            "bullet_seed",
+            "pin_missile",
+            "arm_thrust"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Chuck"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "moxie"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Champion_Chuck",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "BW 146 Victory! (Gym Leader).ogg",
+      "bgm": "HGSS 143 Battle! (Gym Leader Johto).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "gym_leader"
+}

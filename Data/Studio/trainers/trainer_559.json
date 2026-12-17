@@ -1,0 +1,295 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 559,
+  "dbSymbol": "trainer_559",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "ferrothorn",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "iron_barbs"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 85,
+            "dfe": 170,
+            "spd": 85,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "stealth_rock",
+            "gyro_ball",
+            "power_whip",
+            "knock_off"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "nature",
+          "value": "impish"
+        },
+        {
+          "type": "itemHeld",
+          "value": "leftovers"
+        }
+      ]
+    },
+    {
+      "specie": "lilligant",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "chlorophyll"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "quiver_dance",
+            "giga_drain",
+            "pollen_puff",
+            "sleep_powder"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        }
+      ]
+    },
+    {
+      "specie": "rillaboom",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 15,
+            "atk": 15,
+            "dfe": 15,
+            "spd": 15,
+            "ats": 15,
+            "dfs": 15
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "miracle_seed"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "fake_out",
+            "grassy_glide",
+            "high_horsepower",
+            "darkest_lariat"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Laurent"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "overgrow"
+        },
+        {
+          "type": "nature",
+          "value": "jolly"
+        }
+      ]
+    },
+    {
+      "specie": "ludicolo",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 15,
+            "atk": 15,
+            "dfe": 15,
+            "spd": 15,
+            "ats": 15,
+            "dfs": 15
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "splash_plate"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "rain_dance",
+            "surf",
+            "energy_ball",
+            "icy_wind"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Laurent"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "swift_swim"
+        },
+        {
+          "type": "nature",
+          "value": "modest"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Sprite_Serveur_NB",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "BW 152 Trainers_ Eyes Meet (Clerk).ogg",
+      "victory": "",
+      "defeat": "",
+      "bgm": "BW 126 Battle! (Trainer Battle).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "waiter"
+}

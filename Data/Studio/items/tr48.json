@@ -1,0 +1,18 @@
+{
+  "id": 1008,
+  "dbSymbol": "tr48",
+  "icon": "combat_dt",
+  "price": 2500,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "bulk_up"
+}

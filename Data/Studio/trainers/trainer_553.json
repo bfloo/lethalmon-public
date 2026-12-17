@@ -1,0 +1,295 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 553,
+  "dbSymbol": "trainer_553",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "wormadam",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "overcoat"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 85,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "quiver_dance",
+            "signal_beam",
+            "giga_drain",
+            "shadow_ball"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 10,
+            "dfe": 10,
+            "spd": 10,
+            "ats": 20,
+            "dfs": 10
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "focus_band"
+        },
+        {
+          "type": "nature",
+          "value": "modest"
+        }
+      ]
+    },
+    {
+      "specie": "cacturne",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "water_absorb"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 85,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "spiky_shield",
+            "needle_arm",
+            "foul_play",
+            "poison_jab"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 10,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 10,
+            "ats": 10,
+            "dfs": 10
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "meadow_plate"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        }
+      ]
+    },
+    {
+      "specie": "roserade",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "technician"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 85,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "weather_ball",
+            "venoshock",
+            "toxic",
+            "giga_drain"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 10,
+            "atk": 10,
+            "dfe": 10,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 10
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        },
+        {
+          "type": "itemHeld",
+          "value": "big_root"
+        }
+      ]
+    },
+    {
+      "specie": "exeggutor",
+      "form": 1,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 85,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 10,
+            "atk": 20,
+            "dfe": 10,
+            "spd": 0,
+            "ats": 10,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "yache_berry"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "trick_room",
+            "dragon_hammer",
+            "wood_hammer",
+            "iron_head"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Julie"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "harvest"
+        },
+        {
+          "type": "nature",
+          "value": "brave"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "dp_04",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "DPPT 022 Trainers_ Eyes Meet (Lass).ogg",
+      "victory": "",
+      "defeat": "",
+      "bgm": "DPPT 023 Battle! (Trainer Battle).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "lass_2"
+}

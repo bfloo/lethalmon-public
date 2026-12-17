@@ -1,0 +1,18 @@
+{
+  "id": 995,
+  "dbSymbol": "tr35",
+  "icon": "normal_dt",
+  "price": 4000,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "uproar"
+}

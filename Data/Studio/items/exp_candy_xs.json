@@ -1,0 +1,18 @@
+{
+  "id": 1066,
+  "dbSymbol": "exp_candy_xs",
+  "icon": "exp_candy_xs",
+  "price": 350,
+  "socket": 6,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "ExpGiveItem",
+  "loyaltyMalus": 0,
+  "expCount": 100
+}

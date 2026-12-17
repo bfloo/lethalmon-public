@@ -1,0 +1,377 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 1272,
+  "dbSymbol": "trainer_1272",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "dragonite",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 50
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 85,
+            "dfe": 85,
+            "spd": 170,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 0
+        },
+        {
+          "type": "moves",
+          "value": [
+            "dragon_claw",
+            "extreme_speed",
+            "light_screen",
+            "dragon_dance"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Sean"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "multiscale"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "itemHeld",
+          "value": "light_clay"
+        }
+      ]
+    },
+    {
+      "specie": "kingdra",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 51
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 170,
+            "ats": 85,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "focus_energy",
+            "draco_meteor",
+            "surf",
+            "flash_cannon"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Sean"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "sniper"
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        },
+        {
+          "type": "itemHeld",
+          "value": "scope_lens"
+        }
+      ]
+    },
+    {
+      "specie": "salamence",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 50
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 0,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "dragon_fang"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "dragon_pulse",
+            "flamethrower",
+            "hyper_voice",
+            "air_slash"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Sean"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "intimidate"
+        },
+        {
+          "type": "nature",
+          "value": "modest"
+        }
+      ]
+    },
+    {
+      "specie": "duraludon",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 51
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "assault_vest"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "body_press",
+            "heavy_slam",
+            "dragon_claw",
+            "stomping_tantrum"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Sean"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "heavy_metal"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        }
+      ]
+    },
+    {
+      "specie": "flygon",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 51
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 170,
+            "ats": 85,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 0,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "throat_spray"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "boomburst",
+            "dragon_pulse",
+            "earth_power",
+            "heat_wave"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Sean"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "levitate"
+        },
+        {
+          "type": "nature",
+          "value": "modest"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Sprite_Topdresseur_HGSS-M",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "HGSS 222 Trainers_ Eyes Meet (Suspicious Figure 2).ogg",
+      "victory": "",
+      "defeat": "",
+      "bgm": "HGSS 118 Battle! (Trainer Battle Johto).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "ace_trainer_1"
+}

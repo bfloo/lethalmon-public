@@ -1,0 +1,1131 @@
+{
+  "categories": [
+    {
+      "all": 3
+    },
+    {
+      "ball": 4
+    },
+    {
+      "medical": 5
+    },
+    {
+      "berries": 7
+    }
+  ],
+  "data": {
+    "level_ball": {
+      "ingredients": {
+        "poke_ball": 5
+      },
+      "result": "level_ball",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 458
+          },
+          {
+            "type": "switch",
+            "id": 451
+          }
+        ]
+      }
+    },
+    "lure_ball": {
+      "ingredients": {
+        "poke_ball": 1
+      },
+      "result": "lure_ball",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 458
+          },
+          {
+            "type": "switch",
+            "id": 452
+          }
+        ]
+      }
+    },
+    "moon_ball": {
+      "ingredients": {
+        "poke_ball": 1
+      },
+      "result": "moon_ball",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 458
+          },
+          {
+            "type": "switch",
+            "id": 453
+          }
+        ]
+      }
+    },
+    "friend_ball": {
+      "ingredients": {
+        "poke_ball": 1
+      },
+      "result": "friend_ball",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 458
+          },
+          {
+            "type": "switch",
+            "id": 454
+          }
+        ]
+      }
+    },
+    "love_ball": {
+      "ingredients": {
+        "poke_ball": 5
+      },
+      "result": "love_ball",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 458
+          },
+          {
+            "type": "switch",
+            "id": 455
+          }
+        ]
+      }
+    },
+    "fast_ball": {
+      "ingredients": {
+        "poke_ball": 1
+      },
+      "result": "fast_ball",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 458
+          },
+          {
+            "type": "switch",
+            "id": 456
+          }
+        ]
+      }
+    },
+    "heavy_ball": {
+      "ingredients": {
+        "poke_ball": 2
+      },
+      "result": "heavy_ball",
+      "quantity": 1,
+      "category": "ball",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 458
+          },
+          {
+            "type": "switch",
+            "id": 457
+          }
+        ]
+      }
+    },
+    "absolite": {
+      "ingredients": {
+        "mega_stone_fragment": 5
+      },
+      "result": "absolite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "slowbronite": {
+      "ingredients": {
+        "mega_stone_fragment": 5
+      },
+      "result": "slowbronite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "cameruptite": {
+      "ingredients": {
+        "mega_stone_fragment": 6
+      },
+      "result": "cameruptite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "venusaurite": {
+      "ingredients": {
+        "mega_stone_fragment": 10
+      },
+      "result": "venusaurite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "charizardite_x": {
+      "ingredients": {
+        "mega_stone_fragment": 12
+      },
+      "result": "charizardite_x",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "charizardite_y": {
+      "ingredients": {
+        "mega_stone_fragment": 12
+      },
+      "result": "charizardite_y",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "blastoisinite": {
+      "ingredients": {
+        "mega_stone_fragment": 12
+      },
+      "result": "blastoisinite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "beedrillite": {
+      "ingredients": {
+        "mega_stone_fragment": 10
+      },
+      "result": "beedrillite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "pidgeotite": {
+      "ingredients": {
+        "mega_stone_fragment": 8
+      },
+      "result": "pidgeotite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "alakazite": {
+      "ingredients": {
+        "mega_stone_fragment": 15
+      },
+      "result": "alakazite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "gengarite": {
+      "ingredients": {
+        "mega_stone_fragment": 15
+      },
+      "result": "gengarite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "kangaskhanite": {
+      "ingredients": {
+        "mega_stone_fragment": 15
+      },
+      "result": "kangaskhanite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "pinsirite": {
+      "ingredients": {
+        "mega_stone_fragment": 8
+      },
+      "result": "pinsirite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "gyaradosite": {
+      "ingredients": {
+        "mega_stone_fragment": 8
+      },
+      "result": "gyaradosite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "aerodactylite": {
+      "ingredients": {
+        "mega_stone_fragment": 10
+      },
+      "result": "aerodactylite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "mewtwonite_x": {
+      "ingredients": {
+        "mega_stone_fragment": 25
+      },
+      "result": "mewtwonite_x",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "mewtwonite_y": {
+      "ingredients": {
+        "mega_stone_fragment": 25
+      },
+      "result": "mewtwonite_y",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "ampharosite": {
+      "ingredients": {
+        "mega_stone_fragment": 4
+      },
+      "result": "ampharosite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "steelixite": {
+      "ingredients": {
+        "mega_stone_fragment": 4
+      },
+      "result": "steelixite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "scizorite": {
+      "ingredients": {
+        "mega_stone_fragment": 10
+      },
+      "result": "scizorite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "heracronite": {
+      "ingredients": {
+        "mega_stone_fragment": 8
+      },
+      "result": "heracronite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "houndoominite": {
+      "ingredients": {
+        "mega_stone_fragment": 5
+      },
+      "result": "houndoominite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "tyranitarite": {
+      "ingredients": {
+        "mega_stone_fragment": 10
+      },
+      "result": "tyranitarite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "sceptilite": {
+      "ingredients": {
+        "mega_stone_fragment": 8
+      },
+      "result": "sceptilite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "blazikenite": {
+      "ingredients": {
+        "mega_stone_fragment": 12
+      },
+      "result": "blazikenite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "swampertite": {
+      "ingredients": {
+        "mega_stone_fragment": 10
+      },
+      "result": "swampertite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "gardevoirite": {
+      "ingredients": {
+        "mega_stone_fragment": 10
+      },
+      "result": "gardevoirite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "sablenite": {
+      "ingredients": {
+        "mega_stone_fragment": 10
+      },
+      "result": "sablenite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "mawilite": {
+      "ingredients": {
+        "mega_stone_fragment": 15
+      },
+      "result": "mawilite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "aggronite": {
+      "ingredients": {
+        "mega_stone_fragment": 4
+      },
+      "result": "aggronite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "medichamite": {
+      "ingredients": {
+        "mega_stone_fragment": 15
+      },
+      "result": "medichamite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "manectite": {
+      "ingredients": {
+        "mega_stone_fragment": 10
+      },
+      "result": "manectite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "sharpedonite": {
+      "ingredients": {
+        "mega_stone_fragment": 8
+      },
+      "result": "sharpedonite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "altarianite": {
+      "ingredients": {
+        "mega_stone_fragment": 8
+      },
+      "result": "altarianite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "banettite": {
+      "ingredients": {
+        "mega_stone_fragment": 4
+      },
+      "result": "banettite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "glalitite": {
+      "ingredients": {
+        "mega_stone_fragment": 2
+      },
+      "result": "glalitite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "salamencite": {
+      "ingredients": {
+        "mega_stone_fragment": 15
+      },
+      "result": "salamencite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "metagrossite": {
+      "ingredients": {
+        "mega_stone_fragment": 15
+      },
+      "result": "metagrossite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "lopunnite": {
+      "ingredients": {
+        "mega_stone_fragment": 12
+      },
+      "result": "lopunnite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "garchompite": {
+      "ingredients": {
+        "mega_stone_fragment": 10
+      },
+      "result": "garchompite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "lucarionite": {
+      "ingredients": {
+        "mega_stone_fragment": 15
+      },
+      "result": "lucarionite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "abomasite": {
+      "ingredients": {
+        "mega_stone_fragment": 2
+      },
+      "result": "abomasite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "galladite": {
+      "ingredients": {
+        "mega_stone_fragment": 8
+      },
+      "result": "galladite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "audinite": {
+      "ingredients": {
+        "mega_stone_fragment": 2
+      },
+      "result": "audinite",
+      "quantity": 1,
+      "category": "medical",
+      "unlock_condition": {
+        "operator": "and",
+        "conditions": [
+          {
+            "type": "switch",
+            "id": 460
+          },
+          {
+            "type": "switch",
+            "id": 459
+          }
+        ]
+      }
+    },
+    "graine_mepo": {
+      "ingredients": {
+        "aspear_berry": 3,
+        "oran_berry": 3,
+        "cheri_berry": 3
+      },
+      "result": "graine_mepo",
+      "quantity": 1,
+      "category": "berries",
+      "unlock_condition": {
+        "type": "switch",
+        "id": 461
+      }
+    },
+    "graine_sitrus": {
+      "ingredients": {
+        "oran_berry": 3,
+        "chesto_berry": 3,
+        "rawst_berry": 3
+      },
+      "result": "graine_sitrus",
+      "quantity": 1,
+      "category": "berries",
+      "unlock_condition": {
+        "type": "switch",
+        "id": 461
+      }
+    },
+    "graine_prine": {
+      "ingredients": {
+        "cheri_berry": 3,
+        "rawst_berry": 3,
+        "pecha_berry": 3
+      },
+      "result": "graine_prine",
+      "quantity": 1,
+      "category": "berries",
+      "unlock_condition": {
+        "type": "switch",
+        "id": 461
+      }
+    }
+  }
+}

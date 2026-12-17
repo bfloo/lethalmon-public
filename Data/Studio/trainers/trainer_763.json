@@ -1,0 +1,440 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 763,
+  "dbSymbol": "trainer_763",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [
+    {
+      "dbSymbol": "hyper_potion",
+      "amount": 2
+    },
+    {
+      "dbSymbol": "mega_ring",
+      "amount": 1
+    }
+  ],
+  "battleId": 0,
+  "ai": 6,
+  "party": [
+    {
+      "specie": "torkoal",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 53
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "drought"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 88,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "stealth_rock",
+            "rapid_spin",
+            "explosion",
+            "flamethrower"
+          ]
+        },
+        {
+          "type": "itemHeld",
+          "value": "heat_rock"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "nature",
+          "value": "brave"
+        }
+      ]
+    },
+    {
+      "specie": "talonflame",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 53
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "gale_wings"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 6,
+            "atk": 82,
+            "dfe": 85,
+            "spd": 252,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "tailwind",
+            "flame_charge",
+            "steel_wing",
+            "acrobatics"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "nature",
+          "value": "jolly"
+        },
+        {
+          "type": "itemHeld",
+          "value": "flying_gem"
+        }
+      ]
+    },
+    {
+      "specie": "incineroar",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 54
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "intimidate"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 82,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "fake_out",
+            "flare_blitz",
+            "knock_off",
+            "parting_shot"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "sitrus_berry"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        }
+      ]
+    },
+    {
+      "specie": "salazzle",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 53
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "corrosion"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 4,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 82,
+            "ats": 252,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "sludge_bomb",
+            "flamethrower",
+            "nasty_plot",
+            "dragon_pulse"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        },
+        {
+          "type": "itemHeld",
+          "value": "focus_sash"
+        }
+      ]
+    },
+    {
+      "specie": "charizard",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 55
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 6,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 252,
+            "ats": 252,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "charizardite_y"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "weather_ball",
+            "air_slash",
+            "dragon_pulse",
+            "scorching_sands"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Adriane"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "solar_power"
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        }
+      ]
+    },
+    {
+      "specie": "marowak",
+      "form": 1,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 54
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 6
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 0,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "thick_club"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "swords_dance",
+            "flare_blitz",
+            "wild_charge",
+            "poltergeist"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Adriane"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "rock_head"
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Champion_Adriane",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "BW 146 Victory! (Gym Leader).ogg",
+      "bgm": "ORAS 048 Battle! (Gym Leader).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "gym_leader"
+}

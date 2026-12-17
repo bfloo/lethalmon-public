@@ -1,0 +1,45 @@
+fr,en,it,de,es,ko,kana,br,nl,zh
+Oui,Yes,Si,,,예,,Sim,,是
+Non,No,No,,,아니요,,Não,,否
+Payer,Pay,Paga,,,지불한다,,Pagar,,付钱
+Combattre,Fight,Combatti,,,싸우기,,Lutar,,战斗
+Annuler,Cancel,Annulla,,,취소,,Cancelar,,取消
+Utiliser le Passe Éclate-Roc,Use Rock Smash Pass?,Vuoi usare il Pass Spaccaroccia?,,,바위깨기 패스를 사용할까?,,Usar Passe de Quebra-Pedras?,,使用碎岩通行证？
+Utiliser le Passe Coupe,Use Cut Pass?,Vuoi usare il Pass Taglio?,,,풀베기 패스를 사용할까?,,Usar Passe de Corte?,,使用居合斩通行证？
+Retour,Go back,Torna indietro,,,돌아가기,,Voltar,,返回
+Appuyer ?,Press?,Premere?,,,누를까?,,Apertar?,,按下？
+Demander à [POKE] de la brûler,Ask [POKE] to burn it ,Chiedi a [POKE] di bruciarlo,,,[POKE]에게 태워 달라고 한다,,Pedir a [POKE] pra queimar,,让[POKE]把它烧掉
+Stop ! [WAIT 15]On en a fini pour aujourd'hui.[WAIT 90],Stop! [WAIT 15]We're done for the day. [WAIT 90],Stop! [WAIT 15]Abbiamo finito per oggi. [WAIT 90],,,그만! [WAIT 15]오늘은 여기까지야. [WAIT 90],,Pare! [WAIT 15]Seu turno diário termina aqui.,,停！[WAIT 15]今天就到此为止了。[WAIT 90]
+Vos Pokémon ont gagné de l'expérience ![WAIT 90],Your Pokémon gained EXP.!,I tuoi Pokémon hanno guadagnato EXP.!,,,포켓몬이 경험치를 얻었다!,,Seus Pokémon ganharam EXP!,,你的宝可梦获得了经验值！
+Un talus se trouve face à vous.  Souhaitez-vous le remonter ?,A ledge is right in front of you. Do you wish to climb it back?,Una sporgenza è proprio di fronte a te. Desideri risalirla?,,,바로 앞에 턱이 있다. 다시 올라갈까?,,"Há uma elevação na sua frente, gostaria de escalar?",,你面前有一道矮崖，要爬回去吗？
+Le Pokémon détourne la Pokéball !,The Pokémon blocked the Pokéball!,Il Pokémon ha bloccato la Pokéball!,,,포켓몬이 몬스터볼을 쳐냈다!,,O Pokémon bloqueou a PokéBola!,,宝可梦挡住了精灵球！
+Le [POKEMON] sauvage semble surpuissant ! Toutes ses stats sont boostéés !,The wild [POKEMON] seems powerful! All his stats are boosted!,Il [POKEMON] selvatico sembra potente! Tutte le sue statistiche sono potenziate!,,,야생 [POKEMON][VAR 1900(0003)] 강해 보인다! 모든 능력치가 올라갔다!,,O Pokémon selvagem é poderoso! todos seus status foram aumentados!,,野生的[POKEMON]看起来很强！它的所有能力都提升了！
+\gMerci !,\gThanks!,\gGrazie!,,,\g고마워요!,,\gObrigado!,,\g谢谢！
+\gA bientôt !,\gSee you soon !,\gA presto!,,,\g다음에 또 봐요!,,\gTe vejo em breve!,,\g回头见！
+Vous ne pouvez pas quitter une Arène sans avoir tenté votre chance contre le Champion !,You cannot leave a gym without challenging the Gym Leader!,Non puoi lasciare una palestra senza sfidare il Capopalestra!,,,체육관 관장과 승부하기 전에는 체육관에서 나갈 수 없다!,,Você não pode sair do ginásio sem desafiar seu líder antes!,,未挑战道馆馆主，就不能离开道馆！
+Choix Manuel,Manual choice,Scelta manuale,,,직접 선택,,Opção manual.,,手动选择
+Choix Automatique,Automatic choice,Scelta automatica,,,자동 선택,,Opção automática.,,自动选择
+Équipe / Boîte,Team / Box,Squadra / Box,,,지닌 포켓몬 / 박스,,Time / Box,,队伍／箱子
+Permet de choisir si vous voulez envoyer un Pokémon attrapé vers une Boîte PC lorsque votre équipe est pleine.,Allows you to send a caught Pokémon to the Box when your team is full. ,Ti permette di mandare un Pokémon catturato nel Box quando la tua squadra è piena.,,,지닌 포켓몬이 꽉 찼을 때 잡은 포켓몬을 박스로 보낼 수 있습니다.,,Permite enviar um Pokémon capturado pra a Box caso seu time estiver cheio.,,队伍已满时，可将捕获的宝可梦送入箱子。
+Renommer Poké.,Rename Pokémon,Rinomina i Pokémon,,,포켓몬 별명 짓기,,Renomear Pokémon,,宝可梦改名
+Activé,ON,ON,,,켜기,,ATIVADO,,开启
+Désactivé,OFF,OFF,,,끄기,,DESATIVADO,,关闭
+Permet de donner un surnom au Pokémon à la capture.,Allows you to nickname a newly caught Pokémon.,Ti permette di dare un soprannome a un Pokémon appena catturato.,,,새로 잡은 포켓몬에게 별명을 붙일 수 있습니다.,,Permite nomear um Pokémon que acabou de ser capturado.,,可为新捕获的宝可梦起昵称。
+Téléportation impossible.,Impossible to teleport.,Impossibile teletrasportarsi.,,,순간이동할 수 없다.,,Teletransporte impossível.,,无法瞬间移动。
+\c[18]Génération holographique de l’Arène en cours[WAIT 10].[WAIT 10].[WAIT 10].[WAIT 10] Veuillez patienter.,\c[18]Gym holographic generation in progress[WAIT 10].[WAIT 10].[WAIT 10].[WAIT 10] Please wait.,\c[18]Generazione olografica della palestra in corso[WAIT 10].[WAIT 10].[WAIT 10].[WAIT 10] Attendere prego.,,,\c[18]체육관 홀로그램 생성 중[WAIT 10].[WAIT 10].[WAIT 10].[WAIT 10] 잠시만 기다려 주세요.,,\c[18]Geração de ginásio holográfico.[WAIT 10].[WAIT 10].[WAIT 10].[WAIT 10] Por favor aguarde.,,\c[18]道馆全息影像生成中[WAIT 10]。[WAIT 10]。[WAIT 10]。[WAIT 10]请稍候。
+\c[18]Génération terminée. Mise en place des décors de l’Arène en cours...,\c[18]Generation complete. Gym decorations in progress...,\c[18]Generazione completata. Decorazioni palestra in corso...,,,\c[18]생성 완료. 체육관 장식 중…,,\c[18]Geração completa. Decoração de ginásio processando...,,\c[18]生成完成。道馆装饰布置中……
+Acheter,Buy,Compra,,,산다,,Comprar,,购买
+Votre équipe a été soignée !,Your team has been healed!,La tua squadra è stata guarita!,,,지닌 포켓몬이 모두 회복되었다!,,Seu time foi curado!,,你的队伍已恢复健康！
+Barre de PV,HP bar,Barra PS,,,HP 게이지,,Barra de PS,,血量条
+"Couleurs de la barre de PV en combat. Hors Classique, PV critiques hachurés.","Colors of the battle HP bar. Except Classic, critical HP is striped.","Colori della barra PS in lotta. Tranne Classico, PS critici a righe.",,,배틀 중 HP 게이지의 색을 바꿉니다. 기본 외의 설정에서는 HP가 얼마 남지 않았을 때 줄무늬가 표시됩니다.,,"Cores da barra de PS em batalha. Exceto Clássico, PS crítico listrado.",,对战血量条的颜色。除经典外，濒危血量会显示斜纹。
+Classique,Classic,Classico,,,클래식,,Clássico,,经典
+Menthe,Mint,Menta,,,민트색,,Menta,,薄荷绿
+Cyan,Cyan,Ciano,,,청록색,,Ciano,,青色
+Blanc,White,Bianco,,,흰색,,Branco,,白色
+Marqueurs stats,Stat markers,Indicatori stat.,,,능력치 변화 표시,,Marcadores,,能力标记
+Couleurs et formes des hausses et baisses de stats en combat.,Colors and shapes of stat boosts and drops in battle.,Colori e forme di aumenti e cali delle statistiche in lotta.,,,배틀 중 능력치가 오르거나 내릴 때 표시되는 색과 모양을 바꿉니다.,,Cores e formas de aumentos e quedas de atributos em batalha.,,对战中能力提升与下降的颜色和形状。
+Bleu / Orange,Blue / Orange,Blu / Arancio,,,파랑 / 주황,,Azul / Laranja,,蓝色／橙色
+Classique + formes,Classic + shapes,Classico + forme,,,기본 + 도형,,Clássico + formas,,经典＋形状
+Monochrome,Monochrome,Monocromo,,,흑백,,Monocromático,,单色
+Lavande,Lavender,Lavanda,,,연보라색,,Lavanda,,淡紫色
+Gris clair,Light gray,Grigio chiaro,,,밝은 회색,,Cinza claro,,浅灰色

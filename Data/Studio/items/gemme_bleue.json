@@ -1,0 +1,16 @@
+{
+  "id": 1080,
+  "dbSymbol": "gemme_bleue",
+  "icon": "gemme_bleue",
+  "price": 2000,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": false,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "klass": "Item",
+  "isBerry": false
+}

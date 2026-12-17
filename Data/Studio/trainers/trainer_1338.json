@@ -1,0 +1,311 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 1338,
+  "dbSymbol": "trainer_1338",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "mandibuzz",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 42
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "overcoat"
+        },
+        {
+          "type": "gender",
+          "value": 2
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "foul_play",
+            "roost",
+            "knock_off",
+            "brave_bird"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "impish"
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Lou"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "leftovers"
+        }
+      ]
+    },
+    {
+      "specie": "spiritomb",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "infiltrator"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 0,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "will_o_wisp",
+            "hex",
+            "dark_pulse",
+            "psychic"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "calm"
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Lou"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "sitrus_berry"
+        }
+      ]
+    },
+    {
+      "specie": "skuntank",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "aftermath"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 170,
+            "atk": 170,
+            "dfe": 85,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "poison_jab",
+            "sucker_punch",
+            "crunch",
+            "flamethrower"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Lou"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "black_sludge"
+        }
+      ]
+    },
+    {
+      "specie": "zoroark",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 40
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "illusion"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 170,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 0,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "nasty_plot",
+            "dark_pulse",
+            "flamethrower",
+            "sludge_bomb"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Lou"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "life_orb"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Schoolkid03",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "Spotted - Youngster.ogg",
+      "victory": "",
+      "defeat": "",
+      "bgm": "SM 025 Battle! (Trainer).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "schoolkid_1"
+}

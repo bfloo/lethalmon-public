@@ -1,0 +1,24 @@
+fr,en,it,de,es,ko,kana,br,nl,zh
+Bien le bonjour ! Que souhaites-tu faire ?,Hello there! What would you like to do?,Buongiorno! Cosa desideri fare?,,,안녕하세요! 무엇을 하시겠어요?,,,,你好啊！想做些什么呢？
+Acheter graines de baie,Buy berry seeds,Acquista semi di bacche,,,나무열매 씨앗 사기,,,,购买树果种子
+Accéder à la serre,Access greenhouse,Accedi alla serra,,,온실 들어가기,,,,进入温室
+Explications,Explanations,Spiegazioni,,,설명 듣기,,,,说明
+Je peux te vendre des graines de certaines baies que tu peux faire pousser toi même dans la serre.,I can sell you seeds of certain berries that you can grow yourself in the greenhouse.,Posso venderti i semi di alcune bacche che potrai far crescere tu stesso nella serra.,,,온실에서 직접 기를 수 있는 나무열매 씨앗을 팔아요.,,,,我可以卖给你一些树果的种子，你可以在温室里自己种。
+Tu as aussi accès à un établi dans la serre pour fabriquer des graines de baie que je ne vends pas.,You also have access to a workbench in the greenhouse to craft berry seeds that I don't sell.,Avrai anche accesso a un banco da lavoro nella serra per fabbricare semi di bacche che io non vendo.,,,온실의 작업대에서는 제가 팔지 않는 열매의 씨앗도 만들 수 있어요.,,,,温室里还有一张工作台，可以制作我不出售的树果种子。
+Tu peux accélérer la croissance des arbustes à baie en les arrosant.,You can speed up the growth of berry trees by watering them.,Puoi accelerare la crescita delle piante di bacche annaffiandole.,,,나무에 물을 주면 열매가 더 빨리 자라요.,,,,给树果树浇水，就能加快它们的生长。
+"Inutile d'arroser plus d'une fois, cela n'aura aucun effet supplémentaire sur leur croissance.","You don't need to water them more than once, it won't have any additional effect on their growth.","Inutile annaffiare più di una volta, non avrà alcun effetto aggiuntivo sulla loro crescita.",,,물은 한 번만 주면 돼요. 여러 번 줘도 더 빨리 자라지는 않아요.,,,,不用浇第二次，多浇对生长没有任何额外效果。
+"Si tu souhaites les arroser, je te demanderais de me prêter un Pokémon de type Eau qui se chargera de l'arrosage.","If you want to water them, I would ask you to lend me a Water-type Pokémon to handle the watering.","Se desideri annaffiarle, ti chiederò di prestarmi un Pokémon di tipo Acqua che si occuperà dell'irrigazione.",,,물을 주고 싶으시면 물타입 포켓몬을 한 마리 빌려주세요. 그 포켓몬이 물을 줄 거예요.,,,,如果你想浇水，得借我一只水属性的宝可梦来负责。
+Les arbustes à baie prennent du temps à pousser.,Berry trees take time to grow.,Le piante di bacche impiegano del tempo per crescere.,,,나무열매가 자라는 데는 시간이 걸려요.,,,,树果树需要时间生长。
+"En attendant qu'ils poussent, je te conseille de partir en exploration ! Reviens de temps en temps voir leur état pour savoir si c'est le moment de les récolter ou non.","In the meantime, I recommend going on an exploration! Come back from time to time to check their status and see if it's time to harvest them or not.","Mentre aspetti che crescano, ti consiglio di partire in esplorazione! Torna di tanto in tanto a controllare il loro stato per sapere se è il momento di raccoglierle o meno.",,,"기다리는 동안 탐사에 다녀오세요! 가끔 들러서 얼마나 자랐는지, 열매를 딸 때가 됐는지 확인해 보시면 돼요.",,,,趁这段时间，我建议你去远征！偶尔回来看看它们的状态，确认是否该收获了。
+Arrosage des arbustes,Watering berry trees,Irrigazione delle piante,,,물 주기,,,,树果树的浇水
+Croissance des arbustes,Growth of berry trees,Crescita delle piante,,,나무열매 성장,,,,树果树的生长
+Que souhaites-tu faire ?,What would you like to do?,Cosa desideri fare?,,,무엇을 하시겠어요?,,,,你想做些什么呢？
+Donner un Pokémon,Give a Pokémon,Affida un Pokémon,,,포켓몬 맡기기,,,,交出一只宝可梦
+Où est l'établi ?,Where is the workbench?,Dov'è il banco da lavoro?,,,작업대는 어디에 있나요?,,,,工作台在哪里？
+"Il est juste ici, regarde !","It's right here, look!","È proprio qui, guarda!",,,바로 여기 있어요. 보세요!,,,,就在这儿，你看！
+"Si tu veux le récupérer, tu n'as qu'à me demander !","If you want it back, just ask me!","Se vuoi riprenderlo, non hai che da chiedermelo!",,,다시 데려가고 싶으면 저한테 말씀하세요!,,,,想要拿回去，跟我说一声就行！
+Récupérer Pokémon,Retrieve Pokémon,Ritira Pokémon,,,포켓몬 데려가기,,,,取回宝可梦
+[POKE] n'est pas de type Eau !,[POKE] is not a Water-type Pokémon!,[POKE] non è di tipo Acqua!,,,[POKE][VAR 1900(0001)] 물타입 포켓몬이 아니다!,,,,[POKE]不是水属性的宝可梦！
+Récupérer [POKE] ?,Retrieve [POKE] ?,Ritirare [POKE]?,,,[POKE][VAR 1900(0002)] 데려올까?,,,,要取回[POKE]吗？
+Vous devez planter une graine de baie.,You must plant a berry seed.,Devi piantare un seme di bacca.,,,나무열매 씨앗을 심어야 한다.,,,,你必须先种下一颗树果种子。
+Tu n'as qu'un seul Pokémon dans ton équipe !,You only have one Pokémon in your party!,Hai solo un Pokémon nella tua squadra!,,,지닌 포켓몬이 한 마리뿐이다!,,,,你的队伍里只有一只宝可梦！

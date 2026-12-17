@@ -1,0 +1,370 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 582,
+  "dbSymbol": "trainer_582",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [
+    {
+      "dbSymbol": "hyper_potion",
+      "amount": 2
+    },
+    {
+      "dbSymbol": "mega_ring",
+      "amount": 1
+    }
+  ],
+  "battleId": 0,
+  "ai": 6,
+  "party": [
+    {
+      "specie": "rotom",
+      "form": 1,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 42
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "levitate"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 0,
+            "dfe": 100,
+            "spd": 0,
+            "ats": 50,
+            "dfs": 106
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "reflect",
+            "light_screen",
+            "volt_switch",
+            "overheat"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "nature",
+          "value": "bold"
+        },
+        {
+          "type": "itemHeld",
+          "value": "light_clay"
+        }
+      ]
+    },
+    {
+      "specie": "chandelure",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 42
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "infiltrator"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 6,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 82,
+            "ats": 252,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "fire_blast",
+            "hex",
+            "clear_smog",
+            "psychic"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "nature",
+          "value": "modest"
+        },
+        {
+          "type": "itemHeld",
+          "value": "choice_specs"
+        }
+      ]
+    },
+    {
+      "specie": "ninetales",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 44
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "drought"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 6,
+            "atk": 0,
+            "dfe": 85,
+            "spd": 252,
+            "ats": 85,
+            "dfs": 82
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "will_o_wisp",
+            "weather_ball",
+            "hex",
+            "extrasensory"
+          ]
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "heat_rock"
+        },
+        {
+          "type": "nature",
+          "value": "timid"
+        }
+      ]
+    },
+    {
+      "specie": "coalossal",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 45
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "steam_engine"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 85,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 88,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "flare_blitz",
+            "gyro_ball",
+            "ancient_power",
+            "explosion"
+          ]
+        },
+        {
+          "type": "itemHeld",
+          "value": "weakness_policy"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "nature",
+          "value": "adamant"
+        }
+      ]
+    },
+    {
+      "specie": "charizard",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 46
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 85,
+            "atk": 85,
+            "dfe": 85,
+            "spd": 85,
+            "ats": 85,
+            "dfs": 85
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 0,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "charizardite_x"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "dragon_dance",
+            "dragon_claw",
+            "flare_blitz",
+            "thunder_punch"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Auguste"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "blaze"
+        },
+        {
+          "type": "nature",
+          "value": "jolly"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Champion_Auguste",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "BW 146 Victory! (Gym Leader).ogg",
+      "bgm": "HGSS 204 Battle! (Gym Leader Kanto).ogg"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "gym_leader"
+}

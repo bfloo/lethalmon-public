@@ -1,0 +1,16 @@
+{
+  "id": 131,
+  "dbSymbol": "passe_cascade",
+  "icon": "456",
+  "price": 500,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": false,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "Item"
+}

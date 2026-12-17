@@ -1,0 +1,89 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 26,
+  "dbSymbol": "trainer_26",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 15,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 4,
+  "party": [
+    {
+      "specie": "happiny",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 4
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 1,
+            "atk": 1,
+            "dfe": 1,
+            "spd": 1,
+            "ats": 1,
+            "dfs": 1
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "growl",
+            "pound",
+            "__undef__",
+            "__undef__"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Joëlle"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "nature",
+          "value": "hasty"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Nurse-Joy",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "",
+      "bgm": ""
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "ships_nurse"
+}

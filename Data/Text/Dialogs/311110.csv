@@ -1,0 +1,8 @@
+en,fr,it,de,es,ko,kana,br,nl,zh
+Would you like to save your adventure so far? Previous data will be overwritten.,Souhaitez-vous sauvegarder votre aventure jusqu'à présent ? Les données précédentes seront écrasées.,Vuoi salvare l'avventura fatta finora? I dati precedenti verranno sovrascritti.,,,지금까지의 모험을 저장할까요? 이전 데이터에 덮어씁니다.,,,,要保存至今的冒险进度吗？之前的数据将被覆盖。
+Yes,Oui,Sì,,,예,,,,是
+No,Non,No,,,아니요,,,,否
+\n[1] saved the game.,\n[1] a sauvegardé le jeu !,\n[1] ha salvato la partita.,,,\n[1][VAR 1900(0001)] 리포트를 작성했다.,,,,\n[1]保存了游戏。
+This save is corrupted. You cannot play on it.,Cette sauvegarde est corrompue. Vous ne pouvez pas l'utiliser.,Questo salvataggio è corrotto. Non puoi giocare con questo file.,,,저장 데이터가 손상되어 플레이할 수 없습니다.,,,,该存档已损坏，无法游玩。
+"If you wish to restore the previous save, check for a .bak file. This serves as a backup of your previous save.","Si vous souhaitez restorer votre précédente sauvegarde, les fichiers .bak font office de backup pour votre sauvegarde.","Se desideri ripristinare il salvataggio precedente, cerca un file .bak. Questo funge da backup del tuo salvataggio precedente.",,,이전 저장 데이터를 복원하려면 .bak 파일을 확인해 주세요. 이전 저장 데이터의 백업입니다.,,,,若想恢复之前的存档，请查找.bak文件。它是你之前存档的备份。
+Would you like to start a new game?,Voulez-vous commencer une nouvelle partie ?,Vuoi iniziare una nuova partita?,,,새 게임을 시작할까요?,,,,要开始新游戏吗？

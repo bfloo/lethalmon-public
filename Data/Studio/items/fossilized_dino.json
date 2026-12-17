@@ -1,0 +1,16 @@
+{
+  "klass": "Item",
+  "id": 1141,
+  "dbSymbol": "fossilized_dino",
+  "icon": "fossile_aileron",
+  "price": 1000,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "isBerry": false,
+  "flingPower": 30
+}

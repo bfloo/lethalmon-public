@@ -1,0 +1,829 @@
+{
+  "klass": "Specie",
+  "id": 308,
+  "dbSymbol": "medicham",
+  "forms": [
+    {
+      "form": 0,
+      "formTextId": {
+        "name": 554,
+        "description": 0
+      },
+      "height": 1.3,
+      "weight": 31.5,
+      "type1": "fighting",
+      "type2": "psychic",
+      "baseHp": 60,
+      "baseAtk": 60,
+      "baseDfe": 75,
+      "baseSpd": 80,
+      "baseAts": 60,
+      "baseDfs": 75,
+      "evHp": 0,
+      "evAtk": 0,
+      "evDfe": 0,
+      "evSpd": 2,
+      "evAts": 0,
+      "evDfs": 0,
+      "evolutions": [
+        {
+          "form": 30,
+          "conditions": [
+            {
+              "type": "gemme",
+              "value": "medichamite"
+            }
+          ]
+        }
+      ],
+      "experienceType": 1,
+      "baseExperience": 144,
+      "baseLoyalty": 70,
+      "catchRate": 90,
+      "femaleRate": 50,
+      "breedGroups": [
+        8,
+        8
+      ],
+      "hatchSteps": 5120,
+      "babyDbSymbol": "meditite",
+      "babyForm": 0,
+      "itemHeld": [
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        },
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        }
+      ],
+      "abilities": [
+        "pure_power",
+        "pure_power",
+        "telepathy"
+      ],
+      "frontOffsetY": 0,
+      "resources": {
+        "icon": "308",
+        "iconShiny": "",
+        "front": "308",
+        "frontF": "308f",
+        "frontShiny": "308",
+        "frontShinyF": "308f",
+        "back": "308",
+        "backF": "308f",
+        "backShiny": "308",
+        "backShinyF": "308f",
+        "footprint": "308",
+        "character": "308_0",
+        "characterShiny": "308s_0",
+        "egg": "egg",
+        "iconEgg": "egg",
+        "cry": "308cry.ogg",
+        "hasFemale": true
+      },
+      "moveSet": [
+        {
+          "klass": "LevelLearnableMove",
+          "move": "fire_punch",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "ice_punch",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "thunder_punch",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "confusion",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "meditate",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "bide",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "detect",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "zen_headbutt",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "meditate",
+          "level": 4
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "confusion",
+          "level": 7
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "detect",
+          "level": 9
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "endure",
+          "level": 12
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "feint",
+          "level": 15
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "force_palm",
+          "level": 17
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "hidden_power",
+          "level": 20
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "calm_mind",
+          "level": 23
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "mind_reader",
+          "level": 25
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "high_jump_kick",
+          "level": 28
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "psych_up",
+          "level": 31
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "acupressure",
+          "level": 33
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "power_trick",
+          "level": 36
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "reversal",
+          "level": 42
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "recover",
+          "level": 47
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "counter",
+          "level": 53
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "fire_punch"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "ice_punch"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "thunder_punch"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "low_kick"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "snore"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "pain_split"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "focus_punch"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "helping_hand"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "trick"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "role_play"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "magic_coat"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "recycle"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "signal_beam"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "gravity"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "drain_punch"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "zen_headbutt"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "telekinesis"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "laser_focus"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "hyper_beam"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "giga_impact"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "light_screen"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "reflect"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rest"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rock_slide"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "protect"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "attract"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rain_dance"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "facade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "brick_break"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rock_tomb"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "fling"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "low_sweep"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "round"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psychic"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "substitute"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psyshock"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "shadow_ball"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "bulk_up"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "calm_mind"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "poison_jab"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "focus_blast"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "energy_ball"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "grass_knot"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "work_up"
+        },
+        {
+          "move": "fire_punch",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "ice_punch",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "thunder_punch",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "foresight",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "dynamic_punch",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "baton_pass",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "fake_out",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "secret_power",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "power_swap",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "guard_swap",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "drain_punch",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "bullet_punch",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "psycho_cut",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "quick_guard",
+          "klass": "BreedLearnableMove"
+        }
+      ]
+    },
+    {
+      "form": 30,
+      "formTextId": {
+        "name": 555,
+        "description": 125
+      },
+      "height": 1.3,
+      "weight": 31.5,
+      "type1": "fighting",
+      "type2": "psychic",
+      "baseHp": 60,
+      "baseAtk": 100,
+      "baseDfe": 85,
+      "baseSpd": 100,
+      "baseAts": 80,
+      "baseDfs": 85,
+      "evHp": 0,
+      "evAtk": 0,
+      "evDfe": 0,
+      "evSpd": 2,
+      "evAts": 0,
+      "evDfs": 0,
+      "evolutions": [
+
+      ],
+      "experienceType": 1,
+      "baseExperience": 179,
+      "baseLoyalty": 70,
+      "catchRate": 90,
+      "femaleRate": 50,
+      "breedGroups": [
+        8,
+        8
+      ],
+      "hatchSteps": 5120,
+      "babyDbSymbol": "meditite",
+      "babyForm": 0,
+      "itemHeld": [
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        },
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        }
+      ],
+      "abilities": [
+        "pure_power",
+        "pure_power",
+        "pure_power"
+      ],
+      "frontOffsetY": 0,
+      "resources": {
+        "icon": "308_30",
+        "iconShiny": "",
+        "front": "308_30 copie",
+        "frontF": "308f",
+        "frontShiny": "308_30 copie",
+        "frontShinyF": "308f",
+        "back": "308_30 copie",
+        "backF": "308f",
+        "backShiny": "308_30 copie",
+        "backShinyF": "308f",
+        "footprint": "308",
+        "character": "308_30",
+        "characterShiny": "308s_30",
+        "egg": "egg",
+        "iconEgg": "egg",
+        "cry": "308_30cry.ogg",
+        "hasFemale": false
+      },
+      "moveSet": [
+        {
+          "klass": "LevelLearnableMove",
+          "move": "fire_punch",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "ice_punch",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "thunder_punch",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "confusion",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "meditate",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "bide",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "detect",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "zen_headbutt",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "meditate",
+          "level": 4
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "confusion",
+          "level": 7
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "detect",
+          "level": 9
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "endure",
+          "level": 12
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "feint",
+          "level": 15
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "force_palm",
+          "level": 17
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "hidden_power",
+          "level": 20
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "calm_mind",
+          "level": 23
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "mind_reader",
+          "level": 25
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "high_jump_kick",
+          "level": 28
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "psych_up",
+          "level": 31
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "acupressure",
+          "level": 33
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "power_trick",
+          "level": 36
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "reversal",
+          "level": 42
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "recover",
+          "level": 47
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "counter",
+          "level": 53
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "fire_punch"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "ice_punch"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "thunder_punch"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "hyper_beam"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "low_kick"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psychic"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "light_screen"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "reflect"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rest"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rock_slide"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "substitute"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "snore"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "protect"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "attract"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "pain_split"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rain_dance"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "shadow_ball"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "facade"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "focus_punch"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "helping_hand"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "trick"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "role_play"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "magic_coat"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "recycle"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "brick_break"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rock_tomb"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "signal_beam"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "bulk_up"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "calm_mind"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "gravity"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "fling"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "poison_jab"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "drain_punch"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "focus_blast"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "energy_ball"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "giga_impact"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "zen_headbutt"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "grass_knot"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "psyshock"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "telekinesis"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "low_sweep"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "round"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "work_up"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "laser_focus"
+        }
+      ]
+    }
+  ]
+}

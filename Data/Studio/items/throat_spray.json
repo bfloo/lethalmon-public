@@ -1,0 +1,16 @@
+{
+  "id": 1108,
+  "dbSymbol": "throat_spray",
+  "icon": "throat_spray",
+  "price": 4000,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": true,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "Item"
+}

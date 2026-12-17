@@ -1,0 +1,13 @@
+rules_TECH_trees.tmx
+rules_TECH_buildings.tmx
+rules_TECH_assets.tmx
+rules_TECH_nature.tmx
+rules_FLO_walls.tmx
+rules_FLO_caves.tmx
+rules_FLO_Furnitures.tmx
+rules_FLO_trees.tmx
+rules_FLO_Jungle.tmx
+rules_FLO_Anim.tmx
+DPPt_bld_rules.tmx
+rules_FLO_DJ13.tmx
+rules_FLO_Furniture.tmx

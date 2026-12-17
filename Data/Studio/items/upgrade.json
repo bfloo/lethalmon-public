@@ -1,0 +1,16 @@
+{
+  "id": 252,
+  "dbSymbol": "upgrade",
+  "icon": "252",
+  "price": 2500,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "StoneItem"
+}

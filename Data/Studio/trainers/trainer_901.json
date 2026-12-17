@@ -1,0 +1,432 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 901,
+  "dbSymbol": "trainer_901",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 70,
+  "bagEntries": [
+    {
+      "dbSymbol": "full_restore",
+      "amount": 3
+    },
+    {
+      "dbSymbol": "mega_bracelet",
+      "amount": 1
+    }
+  ],
+  "battleId": 44,
+  "ai": 7,
+  "party": [
+    {
+      "specie": "ferrothorn",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 63
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "iron_barbs"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 100,
+            "atk": 4,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 100
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "stealth_rock",
+            "spikes",
+            "power_whip",
+            "knock_off"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "careful"
+        },
+        {
+          "type": "itemHeld",
+          "value": "leftovers"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "polteageist",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 63
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "weak_armor"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 4,
+            "spd": 152,
+            "ats": 252,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "shell_smash",
+            "shadow_ball",
+            "giga_drain",
+            "stored_power"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "rash"
+        },
+        {
+          "type": "itemHeld",
+          "value": "white_herb"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "blastoise",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 65
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "rain_dish"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 52,
+            "ats": 152,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "shell_smash",
+            "surf",
+            "aura_sphere",
+            "dark_pulse"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "rash"
+        },
+        {
+          "type": "itemHeld",
+          "value": "blastoisinite"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "cinccino",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 62
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "skill_link"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 152,
+            "dfe": 0,
+            "spd": 152,
+            "ats": 0,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "bullet_seed",
+            "tail_slap",
+            "knock_off",
+            "rock_blast"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "lonely"
+        },
+        {
+          "type": "itemHeld",
+          "value": "king_s_rock"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "zygarde",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 62
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 152,
+            "dfe": 0,
+            "spd": 152,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "coil",
+            "thousand_arrows",
+            "outrage",
+            "extreme_speed"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "lonely"
+        },
+        {
+          "type": "itemHeld",
+          "value": "focus_sash"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "cinderace",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 62
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 52,
+            "ats": 0,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "itemHeld",
+          "value": "choice_band"
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "pyro_ball",
+            "u_turn",
+            "gunk_shot",
+            "iron_head"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "Eir"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "ability",
+          "value": "libero"
+        },
+        {
+          "type": "nature",
+          "value": "lonely"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "4",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "BW 146 Victory! (Gym Leader).ogg",
+      "bgm": "Elite Overdrive - 0xStou - from 0xStou.mp3"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "elite_4"
+}

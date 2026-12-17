@@ -1,0 +1,26 @@
+index,en,fr,de,es,it,kana,ko,br,nl,zh
+0,What to do with %<box>s?,Que faire avec la boîte %<box>s ?,,,Cosa fare con %<box>s?,,%<box>s에서 무엇을 할까요?,,,要对 %<box>s 做什么？
+1,What to do with %<name>s?,Que faire avec %<name>s ?,,,Cosa fare con %<name>s?,,%<name>s[VAR 1900(0002)] 어떻게 할까요?,,,要对 %<name>s 做什么？
+2,What to do with %<count>d Pokémon?,Que faire avec ces %<count>d Pokémon ?,,,Cosa fare con %<count>d Pokémon?,,포켓몬 %<count>d마리를 어떻게 할까요?,,,要对这 %<count>d 只宝可梦做什么？
+3,ADD BOX,Ajouter une boîte,,,AGGIUNGI BOX,,박스 추가,,,添加盒子
+4,How to rename %<box>s?,Quel nom donner à la boîte %<box>s ?,,,Come rinominare %<box>s?,,%<box>s의 이름을 무엇으로 바꿀까요?,,,要将 %<box>s 改成什么名字？
+5,Choose the theme for %<box>s.,Choisissez un thème pour la boite %<box>s.,,,Scegli il tema per %<box>s.,,%<box>s의 테마를 골라 주세요.,,,请选择 %<box>s 的主题。
+6,Choose a name for the new box.,Choisissez un nom pour la nouvelle boîte.,,,Scegli un nome per il nuovo box.,,새 박스의 이름을 정해 주세요.,,,请为新盒子取个名字。
+7,Box %<id>d,Boîte %<id>d,,,Box %<id>d,,박스 %<id>d,,,盒子 %<id>d
+8,Remove %<box>s?,Retirer la boîte %<box>s ?,,,Rimuovere %<box>s?,,%<box>s[VAR 1900(0002)] 지울까요?,,,要移除 %<box>s 吗？
+9,Choose where to move %<name>s.,Choisissez où déplacer %<name>s.,,,Scegli dove spostare %<name>s.,,%<name>s[VAR 1900(0002)] 어디로 옮길지 골라 주세요.,,,请选择 %<name>s 的移动位置。
+10,Choose where to move %<count>d Pokemon.,Choisissez où déplacer ces %<count>d Pokémon.,,,Scegli dove spostare questi %<count>d Pokémon.,,포켓몬 %<count>d마리를 어디로 옮길지 골라 주세요.,,,请选择这 %<count>d 只宝可梦\nl要移动到哪里。
+11,Do you want to sell %<name>s?,Souhaitez-vous vendre %<name>s ?,,,Vuoi vendere %<name>s?,,%<name>s[VAR 1900(0002)] 팔까요?,,,要出售 %<name>s 吗？
+12,Do you want to sell %<count>d Pokemon?,Souhaitez-vous vendre ces %<count>d Pokémon ?,,,Vuoi vendere questi %<count>d Pokémon?,,포켓몬 %<count>d마리를 팔까요?,,,要出售这 %<count>d 只宝可梦吗？
+13,Choose a Pokémon to trade.,Choisissez un Pokémon à échanger.,,,Scegli un Pokémon da scambiare.,,교환할 포켓몬을 골라 주세요.,,,请选择要交换的宝可梦。
+14,: Select,: Sélect.,,,: Selez.,,: 선택,,,：选择
+15,: Quit,: Quitter,,,: Esci,,: 종료,,,：退出
+16,: Details,: Résumé,,,: Dettagli,,: 자세히,,,：详情
+17,: Swap,: Échanger,,,: Scambia,,: 교체,,,：交换
+18,: Previous,: Précédent,,,: Precedente,,: 이전,,,：上一个
+19,: Next,: Suivant,,,: Successivo,,: 다음,,,：下一个
+20,: Clear,: Effacer,,,: Cancella,,: 해제,,,：清空
+21,: Options,: Options,,,: Opzioni,,: 설정,,,：设置
+22,: Cancel,: Retour,,,: Indietro,,: 취소,,,：取消
+23,: Move,: Déplacer,,,: Sposta,,: 이동,,,：移动
+24,Choose where to move %<count>d item(s).,Choisissez où déplacer ces %<count>d objets.,,,Scegli dove spostare questi %<count>d oggetti.,,도구 %<count>d개를 어디로 옮길지 골라 주세요.,,,请选择这 %<count>d 个道具\nl要移动到哪里。

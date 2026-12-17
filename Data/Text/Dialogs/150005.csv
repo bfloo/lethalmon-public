@@ -1,0 +1,15 @@
+en,fr,it,de,es,ko,kana,br,nl,zh
+Title Screen,Écran titre,Title Screen,,,타이틀 화면,,,,标题画面
+Extraction,Extraction,Extraction,,,추출,,,,撤离
+Status,Statut,Status,,,상태,,,,状态
+Variable,Variable,Variable,,,변수,,,,变量
+INGREDIENTS,INGREDIENTS,INGREDIENTS,,,재료,,,,材料
+Pokédex,Pokédex,Pokédex,,,포켓몬 도감,,,,宝可梦图鉴
+Pokedex,Pokedex,Pokedex,,,포켓몬 도감,,,,宝可梦图鉴
+Credits,Credits,Credits,,,제작진,,,,制作人员
++1 Fragment,+1 Fragment,+1 Fragment,,,조각 +1,,,,+1 碎片
+EXP,EXP,EXP,,,경험치,,,,经验值
+Explo %<count>d/3,Explo %<count>d/3,Explo %<count>d/3,,,탐사 %<count>d/3,,,,探索 %<count>d/3
+%<sec>d s,%<sec>d s,%<sec>d s,,,%<sec>d초,,,,%<sec>d秒
+%<min>d min,%<min>d min,%<min>d min,,,%<min>d분,,,,%<min>d分
+%<min>d min %<sec>02d,%<min>d min %<sec>02d,%<min>d min %<sec>02d,,,%<min>d분 %<sec>02d초,,,,%<min>d分%<sec>02d秒

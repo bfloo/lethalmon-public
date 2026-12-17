@@ -1,0 +1,13 @@
+en,fr,it,de,es,ko,kana,br,nl,zh
+Confirm,Confirmer,Conferma,,,확인,,,,确认
+Quit,Quitter,Esci,,,나가기,,,,退出
+Return Ticket,Ticket Retour,Biglietto di ritorno,,,귀환 티켓,,,,返回票
+Would you like to explore %s once more?,Souhaitez-vous explorer à nouveau %s ?,Vuoi esplorare di nuovo %s?,,,%s[VAR 1900(0002)] 다시 탐사할까?,,,,要再探索一次%s吗？
+No planets available for this environment.,Aucune planete disponible pour cet environnement.,Nessun pianeta disponibile per questo ambiente.,,,이 환경에 해당하는 행성이 없다.,,,,该环境没有可用的星球。
+Forest,Foret,Foresta,,,숲,,,,森林
+Rocky,Rocheux,Roccioso,,,바위 지대,,,,岩石
+Icy,Glacial,Glaciale,,,빙설 지대,,,,冰雪
+Dry,Aride,Arido,,,건조 지대,,,,干燥
+Water,Aquatique,Acquatico,,,수중,,,,水域
+Mountain,Montagneux,Montano,,,산악,,,,山地
+Unknown,Inconnu,Sconosciuto,,,미지,,,,未知

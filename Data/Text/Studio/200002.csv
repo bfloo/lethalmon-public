@@ -1,0 +1,132 @@
+en,fr,it,es
+---,---,---,---
+Opening Cutscene,Opening Cutscene,Opening Cutscene,Opening Cutscene
+Start,Start,Start,Start
+Hub,Hub,Hub,Hub
+Elevator (env),Elevator (env),Elevator (env),Elevator (env)
+River,River,River,River
+Beach,Beach,Beach,Beach
+Cave,Cave,Cave,Cave
+Marsh,Marsh,Marsh,Marsh
+Tundra,Tundra,Tundra,Tundra
+Cycling Road,Cycling Road,Cycling Road,Cycling Road
+Rocket HQ,Rocket HQ,Rocket HQ,Rocket HQ
+Elevator (sys),Elevator (sys),Elevator (sys),Elevator (sys)
+Laboratory,Laboratory,Laboratory,Laboratory
+Library,Library,Library,Library
+Studio,Studio,Studio,Studio
+Game Corner,Game Corner,Game Corner,Game Corner
+Battle Arena,Battle Arena,Battle Arena,Battle Arena
+Wifi,Wifi,Wifi,Wifi
+Exterior,Exterior,Exterior,Exterior
+Route,Route,Route,Route
+Basement,Basement,Basement,Basement
+invartest,Test Tuto Inva,invartest,invartest
+Lethalmon Test,1 - Forêt,Lethalmon Test,Lethalmon Test
+The Ship,Le Vaisseau,Lethal Hub,Lethal Hub
+2  Donjons,2 - Fond Marin,2  Donjons,2  Donjons
+3  Donjons,3 - Grotte,3  Donjons,3  Donjons
+Dossier Démo,Dossier Démo,Dossier Démo,Dossier Démo
+Dossier Donjon,Dossier Donjons,Dossier Donjon,Dossier Donjon
+Première Arène,Première Arène,Première Arène,Première Arène
+4 - Forêt 2,4 - Forêt 2,4 - Forêt 2,4 - Forêt 2
+5 - Montagne,5 - Montagne,5 - Montagne,5 - Montagne
+Debug Map,Debug Map,Debug Map,Debug Map
+6 - Electrolithe,6 - Electrolithe,6 - Electrolithe,6 - Electrolithe
+7 - Tour,7 - Tour,7 - Tour,7 - Tour
+6b - Electrolithe,6b - Electrolithe,6b - Electrolithe,6b - Electrolithe
+8 - Jungle,8 - Jungle,8 - Jungle,8 - Jungle
+8b - Jungle,8b - Jungle,8b - Jungle,8b - Jungle
+Arène Plante,Arène Plante,Arène Plante,Arène Plante
+Arène Eau,Arène Eau,Arène Eau,Arène Eau
+Dossier Arene,Dossier Arene,Dossier Arene,Dossier Arene
+Arène Feu,Arène Feu,Arène Feu,Arène Feu
+Arène Normal,Arène Normal,Arène Normal,Arène Normal
+Arène Combat,Arène Combat,Arène Combat,Arène Combat
+Intro,Intro,Intro,Intro
+9 - Temple de la Jungle,9 - Temple de la Jungle,9 - Temple de la Jungle,9 - Temple de la Jungle
+9b - Intérieur du Temple,9b - Intérieur du Temple,9b - Intérieur du Temple,9b - Intérieur du Temple
+10 - Montagne Volcanique,10 - Montagne Volcanique,10 - Montagne Volcanique,10 - Montagne Volcanique
+10b - Grottes de la Montagne,10b - Grottes de la Montagne,10b - Grottes de la Montagne,10b - Grottes de la Montagne
+Forêt Mystique,11 - Forêt Mystique,Forêt Mystique,Forêt Mystique
+12 - Egoûts,12 - Egoûts,12 - Egoûts,12 - Egoûts
+12b - Egoûts Eau,12b - Egoûts Eau,12b - Egoûts Eau,12b - Egoûts Eau
+12c - Ext. Egouts,12c - Égouts Ext.,12c - Ext. Egouts,12c - Ext. Egouts
+13 - Forêt Cimetière,13 - Forêt Cimetière,13 - Forêt Cimetière,13 - Forêt Cimetière
+13b - Forêt Cimetière Int.,13b - Forêt Cimetière Int.,13b - Forêt Cimetière Int.,13b - Forêt Cimetière Int.
+14 - Grotte Glace,14 - Grotte Glace,14 - Grotte Glace,14 - Grotte Glace
+14b - Grotte Glace ,14b - Grotte Glace RDC,14b - Grotte Glace ,14b - Grotte Glace 
+14c - Grotte Glace RDC2,14c - Grotte Glace RDC2,14c - Grotte Glace RDC2,14c - Grotte Glace RDC2
+14d - Grotte Glace ,14d - Grotte Glace -1,14d - Grotte Glace ,14d - Grotte Glace 
+14e - Grotte Glace +1,14e - Grotte Glace +1,14e - Grotte Glace +1,14e - Grotte Glace +1
+15 - Désert,15 - Désert,15 - Désert,15 - Désert
+15b - Désert (Grotte),15b - Désert (Grotte),15b - Désert (Grotte),15b - Désert (Grotte)
+16 - Test,16 - Plaine Verdoyante,16 - Test,16 - Test
+16 - Plaine Ravagé,16b - Plaine Gelé,16 - Plaine Ravagé,16 - Plaine Ravagé
+Salle Orbe Légendaire,Salle Orbe Légendaire,Salle Orbe Légendaire,Salle Orbe Légendaire
+Tutoriel,Tutoriel,Tutoriel,Tutoriel
+Game Over Room,Game Over Room,Game Over Room,Game Over Room
+Arene Holographique,Arene Holographique,Arene Holographique,Arene Holographique
+Arène Electrik,Arène Electrik,Arène Electrik,Arène Electrik
+Arène Fée,Arène Fée,Arène Fée,Arène Fée
+Arène Roche,Arène Roche,Arène Roche,Arène Roche
+Arène Insecte,Arène Insecte,Arène Insecte,Arène Insecte
+Arène Psy,Arène Psy,Arène Psy,Arène Psy
+Arène Poison,Arène Poison,Arène Poison,Arène Poison
+Dev,Dev,Dev,Dev
+17 - Zone Sombre,17 - Zone Sombre,17 - Zone Sombre,17 - Zone Sombre
+18 - Zone Assécher,18 - Zone Assécher,18 - Zone Assécher,18 - Zone Assécher
+18b - Zone Assécher (Grotte),18b - Zone Assécher (Grotte),18b - Zone Assécher (Grotte),18b - Zone Assécher (Grotte)
+19 - Mont Enneigée,19 - Mont Enneigée,19 - Mont Enneigée,19 - Mont Enneigée
+19b - Mont Enneigée,19b - Mont Enneigée,19b - Mont Enneigée,19b - Mont Enneigée
+20 - Les Mines aux Milles et Un Défis,20 - Les Mines aux Milles et Un Défis,20 - Les Mines aux Milles et Un Défis,20 - Les Mines aux Milles et Un Défis
+Ultra Dimension 1,Ultra Dimension 1,Ultra Dimension 1,Ultra Dimension 1
+Ultra Dimension 2,Ultra Dimension 2,Ultra Dimension 2,Ultra Dimension 2
+Ultra Dimension 3,Ultra Dimension 3,Ultra Dimension 3,Ultra Dimension 3
+21 - Îles,21 - Îles,21 - Îles,21 - Îles
+21b - Îles Grotte,21b - Îles Grotte,21b - Îles Grotte,21b - Îles Grotte
+22 - 10 Cellules Z,22 - 10 Cellules Z,22 - 10 Cellules Z,22 - 10 Cellules Z
+Regigigas Room,Regigigas Room,Regigigas Room,Regigigas Room
+23 - Fond Marin 2,23 - Fond Marin 2,23 - Fond Marin 2,23 - Fond Marin 2
+Salle des Archives,Salle des Archives,Salle des Archives,Salle des Archives
+24 - Forêt Enneigé,24 - Forêt Enneigé,24 - Forêt Enneigé,24 - Forêt Enneigé
+24 - Grotte,24 - Grotte,24 - Grotte,24 - Grotte
+Reward Room,Reward Room,Reward Room,Reward Room
+Elite4 Room1 Eir,Elite4 Room1 Eir,Elite4 Room1 Eir,Elite4 Room1 Eir
+Elite4 Room2 Silas,Elite4 Room3 Silas,Elite4 Room2 Silas,Elite4 Room2 Silas
+Elite4 Room3 Pendral,Elite4 Room4 Pendral,Elite4 Room3 Pendral,Elite4 Room3 Pendral
+Elite4 Room4 Judith,Elite4 Room2 Judith,Elite4 Room4 Judith,Elite4 Room4 Judith
+Champion Room Vaelis,Champion Room Vaelis,Champion Room Vaelis,Champion Room Vaelis
+Room Finale,Room Finale,Room Finale,Room Finale
+Chambre,Chambre,Chambre,Chambre
+Berry Room,Berry Room,Berry Room,Berry Room
+Mewtwo Room,Mewtwo Room,Mewtwo Room,Mewtwo Room
+2 - Fond Marin Part 2,2 - Fond Marin Part 2,2 - Fond Marin Part 2,2 - Fond Marin Part 2
+Arène Vol,Arène Vol,Arène Vol,Arène Vol
+25 - Volcan Ext,25 - Volcan Ext,25 - Volcan Ext,25 - Volcan Ext
+25 - Int.,25 - Int. Volcan 1,25 - Int.,25 - Int.
+25 - Int. Volcan 2,25 - Int. Volcan 2,25 - Int. Volcan 2,25 - Int. Volcan 2
+25 - Int. Volcan 3,25 - Int. Volcan 3,25 - Int. Volcan 3,25 - Int. Volcan 3
+25 - Int. Volcan 4,25 - Int. Volcan 4,25 - Int. Volcan 4,25 - Int. Volcan 4
+1 - Forêt 2,1 - Forêt 2,1 - Forêt 2,1 - Forêt 2
+14f - Ext Haut,14f - Ext Haut,14f - Ext Haut,14f - Ext Haut
+14g - Ext Gauche,14g - Ext Gauche,14g - Ext Gauche,14g - Ext Gauche
+Intro Bordure Gauche,Intro Bordure Gauche,Intro Bordure Gauche,Intro Bordure Gauche
+Arène Acier,Arène Acier,Arène Acier,Arène Acier
+Arène Sol,Arène Sol,Arène Sol,Arène Sol
+Arène Spectre,Arène Spectre,Arène Spectre,Arène Spectre
+Ultra Dimension Postgame,Ultra Dimension Postgame,Ultra Dimension Postgame,Ultra Dimension Postgame
+26 - Slide,26 - Slide,26 - Slide,26 - Slide
+12b - Slide Border Left,26b - Slide Border Left,12b - Slide Border Left,12b - Slide Border Left
+27 - Mirage Tower,27 - Mirage Tower,27 - Mirage Tower,27 - Mirage Tower
+27 - RDC,27 - RDC,27 - RDC,27 - RDC
+27 - Etage -1,27 - Etage -1,27 - Etage -1,27 - Etage -1
+27 - Etage -2,27 - Etage -2,27 - Etage -2,27 - Etage -2
+27 - Etage -3,27 - Etage -3,27 - Etage -3,27 - Etage -3
+24 - Etage +1,27 - Etage +1,24 - Etage +1,24 - Etage +1
+27 - Rayquaza,27 - Rayquaza,27 - Rayquaza,27 - Rayquaza
+28 - Timer,28 - Timer,28 - Timer,28 - Timer
+Mining,Mining,Mining,Mining
+Arène Dragon,Arène Dragon,Arène Dragon,Arène Dragon
+Arène Glace,Arène Glace,Arène Glace,Arène Glace
+Arène Ténèbres,Arène Ténèbres,Arène Ténèbres,Arène Ténèbres

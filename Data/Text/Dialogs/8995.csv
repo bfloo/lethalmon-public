@@ -1,0 +1,20 @@
+Index,en,fr,es,it,br,nl,zh,ko
+0,L,L,L,L,,,L,L
+1,R,R,R,R,,,R,R
+2,L2,L2,L2,L2,,,L2,L2
+3,R2,R2,R2,R2,,,R2,R2
+4,START,START,START,START,,,开始,START
+5,SELECT,SELECT,SELECT,SELECT,,,选择,SELECT
+6,HOME,HOME,HOME,HOME,,,主页,HOME
+7,,,,,,,,
+8,Shoulder Left,Gâchette Gauche,Gatillo Izquierdo,Grilletto Sinistro,,,左肩键,왼쪽 숄더 버튼
+9,Shoulder Right,Gâchette Droite,Gatillo Derecho,Grilletto Destro,,,右肩键,오른쪽 숄더 버튼
+10,Left Trigger,Gâchette Gauche 2,Gatillo Izquierdo 2,Grilletto Sinistro 2,,,左扳机,왼쪽 트리거
+11,Right Trigger,Gâchette Droite 2,Gatillo Derecho 2,Grilletto Destro 2,,,右扳机,오른쪽 트리거
+12,Start button,Bouton Start,Botón Start,Pulsante Start,,,开始键,시작 버튼
+13,Select button,Bouton Select,Botón Select,Pulsante Select,,,选择键,선택 버튼
+14,Home button,Bouton Home,Botón Home,Pulsante Home,,,主页键,홈 버튼
+15,Page %<cur>d/%<total>d,Page %<cur>d/%<total>d,Página %<cur>d/%<total>d,Pagina %<cur>d/%<total>d,,,第%<cur>d/%<total>d页,%<cur>d/%<total>d쪽
+16,Reset,Réinitialiser,Restablecer,Ripristina,,,重置,초기화
+17,Reset this binding to its default?,Réinitialiser cette touche par défaut ?,¿Restablecer este control a su valor por defecto?,Ripristinare questo tasto al valore predefinito?,,,要将此按键恢复默认吗？,이 조작 키를 기본값으로 되돌릴까요?
+18,Reset,Réinitialiser,Restablecer,Ripristina,,,重置,초기화

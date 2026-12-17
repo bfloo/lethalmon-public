@@ -1,0 +1,16 @@
+{
+  "id": 130,
+  "dbSymbol": "passe_eclateroc",
+  "icon": "743",
+  "price": 2000,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": false,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "Item"
+}

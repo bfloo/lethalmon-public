@@ -1,0 +1,16 @@
+{
+  "klass": "Item",
+  "id": 1110,
+  "dbSymbol": "ticket_retour",
+  "icon": "ticket_retour",
+  "price": 0,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "isBerry": false,
+  "flingPower": 30
+}

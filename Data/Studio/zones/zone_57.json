@@ -1,0 +1,22 @@
+{
+  "klass": "Zone",
+  "id": 57,
+  "dbSymbol": "zone_57",
+  "maps": [
+    126
+  ],
+  "worldmaps": [],
+  "panelId": 9,
+  "warp": {
+    "x": null,
+    "y": null
+  },
+  "position": {
+    "x": null,
+    "y": null
+  },
+  "isFlyAllowed": false,
+  "isWarpDisallowed": false,
+  "forcedWeather": null,
+  "wildGroups": []
+}

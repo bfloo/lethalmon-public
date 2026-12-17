@@ -1,0 +1,72 @@
+en,fr,it,de,es,ko,kana,br,nl,zh
+Options,OPTIONS,Opzioni,Optionen,Opciones,설정,せっていを　かえる,,,设置
+Confirm,OK,OK,O.K.,Aceptar,결정,けってい,,,确定
+Quit,Retour,Indietro,Zurück,Salir,그만둔다,やめる,,,退出
+Text speed,Vitesse du texte,Velocità testo,Text-Tempo,Velocidad del texto,이야기의 속도,はなしの　はやさ,,,语速
+Slow,Lente,Lenta,1,Lenta,느리게,おそい,,,慢
+Normal,Normale,Normale,2,Media,노말,ふつう,,,一般
+Fast,Rapide,Rapida,3,Rápida,빠르게,はやい,,,快
+You can choose from three different text-scrolling speeds to control how quickly messages appear.,Permet de choisir parmi trois vitesses de défilement du texte.,Puoi scegliere tra tre diverse velocità di scorrimento per controllare quanto velocemente appaiono i messaggi.,Wähle eine von drei Textgeschwindigkeiten.,Elige entre los tres niveles de velocidad del texto.,메시지의 표시 속도를 3종류 중에서 선택할 수 있습니다,メッセージの　はやさを 3しゅるいから　えらべます,,,可以选择３种不同的消息显示速度。
+Battle Effects,Animations,Animazioni,Animationen,Animaciones combate,배틀 애니메이션,せんとうアニメ,,,对战动画
+ON,Avec,Sì,An,Ver,본다,みる,,,开启
+OFF,Sans,No,Aus,No ver,안 본다,みない,,,关闭
+You can choose whether you wish to see move animations during battles or not.,Permet d’afficher ou de sauter les animations de combat.,Puoi scegliere se vedere o meno le animazioni delle mosse durante le lotte.,"Wähle, ob in den Kämpfen Animationen für die Attacken angezeigt werden sollen.",Activa o desactiva las animaciones durante los combates.,배틀할 때 포켓몬 기술의 애니메이션을 볼 것인지 선택할 수 있습니다,せんとうのとき　すべての アニメを　みるかどうか　えらべます,,,可以选择要不要看对战时的所有动画。
+Battle Style,Style de combat,Stile lotta,Kampfstil,Tipo de combate,시합 룰,しあいのルール,,,比赛规则
+Switch,Choix,Cambio,Wechseln,Con cambios,교체,いれかえ,,,替换
+Set,Défini,Fisso,Nicht wechseln,Fijo,토너먼트,かちぬき,,,连战
+You can choose whether to be asked about switching Pokémon when an opposing Pokémon faints.,Permet de se voir proposer un changement de Pokémon quand le Pokémon adverse est mis K.O.,Puoi scegliere se ti verrà chiesto di cambiare Pokémon quando il Pokémon avversario va K.O.,Wähle zwischen zwei verschiedenen Kampfstilen.,Configura las reglas que se aplican en los combates.,승부의 룰을 선택할 수 있습니다,しょうぶの　ルールを えらぶことが　できます,,,可以选择比赛规则。
+[~ 16],[~ 16],[~ 16],[~ 16],[~ 16],"",[~ 16],,,
+[~ 17],[~ 17],[~ 17],[~ 17],[~ 17],"",[~ 17],,,
+[~ 18],[~ 18],[~ 18],[~ 18],[~ 18],"",[~ 18],,,
+[~ 19],[~ 19],[~ 19],[~ 19],[~ 19],"",[~ 19],,,
+[~ 20],[~ 20],[~ 20],[~ 20],[~ 20],"",[~ 20],,,
+Characters,Caractères,Caratteri,Textmodus,Caracteres,글자 모드,もじモード,,,文字模式
+Hiragana,Hiragana,Hiragana,Hiragana,Hiragana,히라가나,ひらがな,,,平假名
+Kanji,Kanji,Kanji,Kanji,Kanji,한자,漢字,,,汉字
+Switch JP characters.,Changer de système de caractères.,Cambia il sistema di caratteri.,"Wähle, wie der japanische Text dargestellt werden soll.",Elige cómo quieres que aparezca el texto japonés en pantalla.,글자 표시를 전환할 수 있습니다,もじの　ひょうじを きりかえることが　できます,,,可以切换文字显示。
+Battle BG,Fond combat,Sfondo lotta,Kampfhintergrund,Fondo de combate,배틀벽지,せんとうかべがみ,,,对战背景
+Default,Par défaut,Predefinito,Standard,Estándar,노말,デフォルト,,,默认
+[~ 27],[~ 27],[~ 27],[~ 27],[~ 27],"",[~ 27],,,
+[~ 28],[~ 28],[~ 28],[~ 28],[~ 28],"",[~ 28],,,
+[~ 29],[~ 29],[~ 29],[~ 29],[~ 29],"",[~ 29],,,
+[~ 30],[~ 30],[~ 30],[~ 30],[~ 30],"",[~ 30],,,
+[~ 31],[~ 31],[~ 31],[~ 31],[~ 31],"",[~ 31],,,
+[~ 32],[~ 32],[~ 32],[~ 32],[~ 32],"",[~ 32],,,
+[~ 33],[~ 33],[~ 33],[~ 33],[~ 33],"",[~ 33],,,
+[~ 34],[~ 34],[~ 34],[~ 34],[~ 34],"",[~ 34],,,
+[~ 35],[~ 35],[~ 35],[~ 35],[~ 35],"",[~ 35],,,
+[~ 36],[~ 36],[~ 36],[~ 36],[~ 36],"",[~ 36],,,
+[~ 37],[~ 37],[~ 37],[~ 37],[~ 37],"",[~ 37],,,
+[~ 38],[~ 38],[~ 38],[~ 38],[~ 38],"",[~ 38],,,
+[~ 39],[~ 39],[~ 39],[~ 39],[~ 39],"",[~ 39],,,
+[~ 40],[~ 40],[~ 40],[~ 40],[~ 40],"",[~ 40],,,
+You can select a different wallpaper to be used on the lower screen during battles.,Permet de changer le fond de l’écran tactile lors des combats.,Puoi selezionare uno sfondo diverso da usare sullo schermo inferiore durante le lotte.,"Wähle, was für ein Hintergrundmotiv während des Kampfes auf dem Touchscreen angezeigt werden soll.",Elige el fondo que quieres que aparezca en la pantalla táctil durante los combates.,배틀 아래 화면의 벽지를 바꿀 수 있습니다,せんとう　したがめんの　かべがみを かえることが　できます,,,可以选择对战时下屏使用的其他壁纸。
+Button Mode,Commandes,Comandi,Knopfbelegung,Configuración botones,버튼모드,ボタンモード,,,按键模式
+Default,Par défaut,Predefinito,Normal,Normal,노말,ノーマル,,,默认
+L=A,Bouton L = Bouton A,L=A,L-Knopf = A-Knopf,Botón L = Botón A,L=A,L=A,,,L键＝A键
+No L/R Button,Boutons L/R inactifs,Pulsanti L/R disattivati,L-/R-Knopf inaktiv,Sin botones L y R,LR 버튼 금지,LRボタン　きんし,,,禁用L/R键
+"You can disable the L and R Buttons, or set the L Button to function as the A Button. This also disables the R Button.","Permet de désactiver le bouton L ou lui donner la fonction du bouton A, en désactivant le bouton R dans les deux cas.","Puoi disattivare i pulsanti L e R, oppure impostare il pulsante L perché funzioni come il pulsante A. Questo disattiva anche il pulsante R.","Deaktiviere den L-/R-Knopf oder gib dem L-Knopf die Funktion des A-Knopfes, was auch den R-Knopf deaktiviert.","Puedes elegir que el botón L funcione como el botón A, lo que desactivará el botón R, o desactivar los botones L y R.",L 버튼=A 버튼이나 LR 버튼을 사용하지 않게 설정할 수 있습니다,Lボタン=Aボタンや　LRボタンを　つかわないに せってい　することが　できます,,,可以禁用L/R键，\nl或让L键代替A键使用。\nl此时R键也会被禁用。
+Forced save,Sauvegarde forcée,Salvataggio forzato,Konnex-Sicherung,Guardado obligatorio,통신 리포트,つうしんレポート,,,强制保存
+Save,Active,Attivo,An,Sí,리포트,かく,,,记录
+Don’t save,Inactive,Inattivo,Aus,No,저장하지 않는다,かかない,,,不保存
+You can choose whether or not you must save before PSS battles and other communication features.,Permet de choisir si vous devez sauvegarder ou pas avant d’utiliser le PSS pour effectuer un combat ou autre.,Puoi scegliere se è necessario salvare prima delle lotte PSS e di altre funzioni di comunicazione.,"Wähle, ob du speichern möchtest, bevor du eine Funktion des PSS wie z. B. den Link-Kampf ausführst.",Puedes elegir si debes guardar siempre antes de los combates en conexión y otras funciones del PSS.,PSS에서 통신대전 등을 하기 전에 리포트를 작성할지 안 할지 선택할 수 있습니다,PSSで　つうしんたいせんなどを　するまえに レポートを　かくかどうか　えらべます,,,可以选择在使用玩家搜索系统对战\nl及其他通信功能前，是否必须保存。
+Would you like to make these changes?,Voulez-vous appliquer les changements ?,Vuoi applicare questi cambiamenti?,Änderungen vornehmen?,¿Cambiar las opciones seleccionadas?,선택한 설정으로 변경하겠습니까?,えらんだ　せっていに　かえますか？,,,要更改所选的设置吗？
+Yes,Oui,Sì,Ja,Sí,예,はい,,,是
+No,Non,No,Nein,No,아니요,いいえ,,,否
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+Autorun,Course Auto,Auto Corsa,,,자동 달리기,,,,自动奔跑
+Sprinting will be permanently enabled. The sprint button will become the walk button.,Le sprint sera activé en permanence. Le bouton de sprint deviendra le bouton pour marcher.,Lo sprint sarà attivato in modo permanente. Il pulsante di sprint diventerà il pulsante per camminare.,,,항상 달립니다. 달리기 버튼을 누르면 걸을 수 있습니다.,,,,奔跑将永久开启。\nl奔跑键会变为行走键。
+Automatic save,Sauvegarde Auto,Salvataggio Automatico,,,자동 저장,,,,自动保存
+An automatic save will be made each time you return to the Ship.,Une sauvegarde automatique sera effectué à chaque retour au Vaisseau.,Verrà effettuato un salvataggio automatico ogni volta che torni alla Nave.,,,우주선으로 돌아올 때마다 자동으로 저장합니다.,,,,每次返回方舟号时都会自动保存。
+Key,Touches,Tasti,,,열쇠,,,,按键

@@ -1,0 +1,16 @@
+{
+  "id": 648,
+  "dbSymbol": "luminous_moss",
+  "icon": "648",
+  "price": 600,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "Item"
+}

@@ -1,0 +1,342 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 723,
+  "dbSymbol": "trainer_723",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 100,
+  "bagEntries": [
+    {
+      "dbSymbol": "mega_bracelet",
+      "amount": 1
+    }
+  ],
+  "battleId": 0,
+  "ai": 7,
+  "party": [
+    {
+      "specie": "pikachu",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 42
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 75,
+            "atk": 150,
+            "dfe": 75,
+            "spd": 150,
+            "ats": 150,
+            "dfs": 75
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "iron_tail",
+            "quick_attack",
+            "discharge",
+            "__remove__"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "??"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "light_ball"
+        }
+      ]
+    },
+    {
+      "specie": "blastoise",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 40
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 150,
+            "atk": 150,
+            "dfe": 75,
+            "spd": 150,
+            "ats": 75,
+            "dfs": 75
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "water_pulse",
+            "dig",
+            "bite",
+            "flash_cannon"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "??"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "sitrus_berry"
+        }
+      ]
+    },
+    {
+      "specie": "charizard",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 41
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 75,
+            "atk": 150,
+            "dfe": 75,
+            "spd": 150,
+            "ats": 150,
+            "dfs": 75
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "dragon_claw",
+            "flamethrower",
+            "slash",
+            "brick_break"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "???"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "charizardite_x"
+        }
+      ]
+    },
+    {
+      "specie": "pidgeot",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 40
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 75,
+            "atk": 150,
+            "dfe": 75,
+            "spd": 150,
+            "ats": 150,
+            "dfs": 75
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 240
+        },
+        {
+          "type": "moves",
+          "value": [
+            "return",
+            "quick_attack",
+            "hurricane",
+            "steel_wing"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "???"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "sharp_beak"
+        }
+      ]
+    },
+    {
+      "specie": "venusaur",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 40
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "evs",
+          "value": {
+            "hp": 150,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 150,
+            "ats": 150,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 20,
+            "spd": 20,
+            "ats": 20,
+            "dfs": 20
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "moves",
+          "value": [
+            "giga_drain",
+            "earth_power",
+            "sludge_bomb",
+            "sleep_powder"
+          ]
+        },
+        {
+          "type": "originalTrainerName",
+          "value": "???"
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        },
+        {
+          "type": "itemHeld",
+          "value": "black_sludge"
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "Red",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "Undertale - Empty Ruins.ogg",
+      "bgm": "Undertale - Anticipation.mp3"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "trainer_class_58"
+}

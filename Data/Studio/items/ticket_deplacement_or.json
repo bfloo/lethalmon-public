@@ -1,0 +1,16 @@
+{
+  "id": 1088,
+  "dbSymbol": "ticket_deplacement_or",
+  "icon": "ticket_deplacement_or",
+  "price": 0,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "klass": "Item",
+  "isBerry": false
+}

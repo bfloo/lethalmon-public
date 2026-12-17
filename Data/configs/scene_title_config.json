@@ -1,0 +1,9 @@
+{
+  "klass": "Configs::Project::SceneTitle",
+  "introMovieMapId": 0,
+  "bgmName": "audio/bgm/DPPT 002 Title Screen (Platinum).ogg",
+  "bgmDuration": 741747,
+  "isLanguageSelectionEnabled": true,
+  "additionalSplashes": [],
+  "controlWaitTime": 0.5
+}

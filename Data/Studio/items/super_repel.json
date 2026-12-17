@@ -1,0 +1,17 @@
+{
+  "id": 76,
+  "dbSymbol": "super_repel",
+  "icon": "appat_super",
+  "price": 800,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "flingPower": 0,
+  "isBerry": false,
+  "klass": "RepelItem",
+  "repelCount": 100
+}

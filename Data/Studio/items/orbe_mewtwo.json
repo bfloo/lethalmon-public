@@ -1,0 +1,16 @@
+{
+  "klass": "Item",
+  "id": 1120,
+  "dbSymbol": "orbe_mewtwo",
+  "icon": "orbe_mewtwo",
+  "price": 0,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": false,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "isBerry": false,
+  "flingPower": 30
+}

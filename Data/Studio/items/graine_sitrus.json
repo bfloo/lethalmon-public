@@ -1,0 +1,36 @@
+{
+  "klass": "Item",
+  "id": 1118,
+  "dbSymbol": "graine_sitrus",
+  "icon": "graines_sitrus",
+  "price": 0,
+  "socket": 4,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "isBerry": true,
+  "flingPower": 30,
+  "berryData": {
+    "size": 5,
+    "firmness": "hard",
+    "minYield": 1,
+    "maxYield": 5,
+    "growth": 8,
+    "drainRate": 6,
+    "naturalGiftType": "normal",
+    "naturalGiftPower": 80
+  },
+  "cookingData": {
+    "pokeblockColor": "red",
+    "betterPokeblockChance": 10,
+    "smoothness": 10,
+    "spicyFlavor": 0,
+    "dryFlavor": 0,
+    "sweetFlavor": 0,
+    "bitterFlavor": 0,
+    "sourFlavor": 0
+  }
+}

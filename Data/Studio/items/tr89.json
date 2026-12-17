@@ -1,0 +1,18 @@
+{
+  "id": 1049,
+  "dbSymbol": "tr89",
+  "icon": "vol_dt",
+  "price": 9000,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "hurricane"
+}

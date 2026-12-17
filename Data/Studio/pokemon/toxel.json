@@ -1,0 +1,187 @@
+{
+  "klass": "Specie",
+  "id": 819,
+  "dbSymbol": "toxel",
+  "forms": [
+    {
+      "form": 0,
+      "formTextId": {
+        "name": 954,
+        "description": 0
+      },
+      "height": 0.4,
+      "weight": 11,
+      "type1": "electric",
+      "type2": "poison",
+      "baseHp": 40,
+      "baseAtk": 38,
+      "baseDfe": 35,
+      "baseSpd": 40,
+      "baseAts": 54,
+      "baseDfs": 35,
+      "evHp": 0,
+      "evAtk": 0,
+      "evDfe": 0,
+      "evSpd": 0,
+      "evAts": 1,
+      "evDfs": 0,
+      "evolutions": [
+        {
+          "dbSymbol": "toxtricity",
+          "form": 0,
+          "conditions": [
+            {
+              "type": "func",
+              "value": "elv_toxtricity_amped"
+            },
+            {
+              "type": "minLevel",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "dbSymbol": "toxtricity",
+          "form": 1,
+          "conditions": [
+            {
+              "type": "func",
+              "value": "elv_toxtricity_low_key"
+            },
+            {
+              "type": "minLevel",
+              "value": 30
+            }
+          ]
+        }
+      ],
+      "experienceType": 3,
+      "baseExperience": 48,
+      "baseLoyalty": 70,
+      "catchRate": 75,
+      "femaleRate": 50,
+      "breedGroups": [
+        15,
+        15
+      ],
+      "hatchSteps": 6400,
+      "babyDbSymbol": "toxel",
+      "babyForm": 0,
+      "itemHeld": [
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        },
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        }
+      ],
+      "abilities": [
+        "rattled",
+        "static",
+        "klutz"
+      ],
+      "frontOffsetY": 0,
+      "resources": {
+        "icon": "848",
+        "iconShiny": "",
+        "front": "848",
+        "frontShiny": "848",
+        "back": "848",
+        "backShiny": "848",
+        "footprint": "",
+        "character": "848_0",
+        "characterShiny": "848s_0",
+        "cry": "848cry.ogg",
+        "hasFemale": false,
+        "egg": "egg",
+        "iconEgg": "egg"
+      },
+      "moveSet": [
+        {
+          "klass": "LevelLearnableMove",
+          "move": "acid",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "belch",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "growl",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "tearful_look",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "flail",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "nuzzle",
+          "level": 1
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rest"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "protect"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "snore"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "attract"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "facade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "round"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "substitute"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "encore"
+        },
+        {
+          "klass": "TutorLearnableMove",
+          "move": "endure"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "endeavor"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "metal_sound"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "power_up_punch"
+        }
+      ]
+    }
+  ]
+}

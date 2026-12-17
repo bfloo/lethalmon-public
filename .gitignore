@@ -1,0 +1,41 @@
+# Musiques et sons : fournis à part (voir README.md), jamais dans le dépôt
+audio/
+
+# Binaires et fichiers générés par Pokémon Studio / PSDK
+*.html
+*.7z
+*.zip
+*.apk
+*.apk.idsig
+*.log
+.gameopts
+psdk.bat
+lib/
+/pokemonsdk/
+ruby_builtin_dlls/
+ruby.exe
+rubyw.exe
+msvcrt-ruby300.dll
+project.psa
+latest.json
+gallery*
+scripts/psdk_scripts
+Data/Studio/mtimes.dat
+Data/Studio/psdk.dat
+Data/Text/Dialogs/*.dat
+Data/Events/Battle/*.yarbc
+
+# Données propres à chaque joueur
+Saves/*
+/GlobalPokedex.dat*
+/.GlobalPokedex.dat
+/GlobalHallOfFame.dat*
+/battle.dat
+
+# Jeu compilé (bouton Compiler de Studio)
+/Release/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,16 @@
+{
+  "id": 1091,
+  "dbSymbol": "ticket_planete",
+  "icon": "ticket_planete",
+  "price": 0,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "klass": "Item",
+  "isBerry": false
+}

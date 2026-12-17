@@ -1,0 +1,39 @@
+{
+  "title": "Lethalmon",
+  "studioVersion": "2.12.0",
+  "iconPath": "icone_discord1.png",
+  "languagesTranslation": [
+    {
+      "code": "fr",
+      "name": "French"
+    },
+    {
+      "code": "en",
+      "name": "English"
+    },
+    {
+      "code": "it",
+      "name": "Italian"
+    },
+    {
+      "code": "de",
+      "name": "German"
+    },
+    {
+      "code": "es",
+      "name": "Spanish"
+    },
+    {
+      "code": "ko",
+      "name": "Korean"
+    },
+    {
+      "code": "kana",
+      "name": "Japanese"
+    },
+    {
+      "code": "zh",
+      "name": "Chinese"
+    }
+  ]
+}

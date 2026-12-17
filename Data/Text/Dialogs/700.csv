@@ -1,0 +1,31 @@
+en,fr,it,de,es,ko,kana,zh
+This save is affected by the Randomizer. The GTS is therefore disabled.,"Cette sauvegarde est affectée par le Randomizer, par conséquent il est impossible d'accéder à la GTS.","Questo salvataggio è influenzato dal Randomizer, pertanto la GTS è disattivata.",,,이 저장 데이터에는 무작위 설정이 적용되어 GTS를 이용할 수 없습니다.,,此存档受随机化影响，因此全球交易系统已停用。
+Enabled,Actif,Attivo,,,켜기,,开启
+Disabled,Inactif,Inattivo,,,끄기,,关闭
+Full random,Full random,Full random,,,매번 무작위,,完全随机
+Seeded,Seedé,Con seed,,,고정 무작위,,固定种子
+Wild Pkmn,Pokémon sauvages,Pokémon selvatici,,,야생 포켓몬,,野生宝可梦
+"Encounters in grass, caves, and water.","Les rencontres dans les hautes herbes, les grottes ou dans l'eau.","Incontri nell'erba alta, nelle grotte o in acqua.",,,"풀숲, 동굴, 물에서 만나는 포켓몬입니다.",,草丛、洞窟和水中的遭遇。
+Trainers,Dresseur,Allenatori,,,트레이너,,训练家
+"Pokémon of trainers in battle, both allies and opponents.","Pokémon des dresseurs en combat, alliés comme adversaires.","Pokémon degli allenatori in lotta, sia alleati che avversari.",,,배틀에 참가하는 아군과 상대 트레이너의 포켓몬입니다.,,对战中训练家的宝可梦，同伴与对手皆包含。
+Given Pkmn,Pokémon donnés,Pokémon ricevuti,,,받는 포켓몬,,赠送宝可梦
+"Pokémon given to the player: starters, fossils, gifts from characters.","Pokémon offerts au joueur : starters, fossiles, cadeaux des personnages.","Pokémon donati al giocatore: starter, fossili, regali dei personaggi.",,,"처음 받는 포켓몬, 화석에서 복원한 포켓몬, 다른 인물에게 선물로 받는 포켓몬입니다.",,赠予玩家的宝可梦：初始宝可梦、化石、角色赠礼。
+Evolutions,Évolutions,Evoluzioni,,,진화,,进化
+Evolutions of Pokémon.,Évolutions de Pokémon.,Evoluzioni dei Pokémon.,,,포켓몬의 진화를 바꿉니다.,,宝可梦的进化。
+Abilities,Talents,Abilità,,,특성,,特性
+Abilities of Pokémon.,Talents de Pokémon.,Abilità dei Pokémon.,,,포켓몬의 특성을 바꿉니다.,,宝可梦的特性。
+Moves,Capacités,Mosse,,,기술,,招式
+Moves of Pokémon. Does not affect TM/Move Tutor compatibility.,Capacités de Pokémon. N'influe pas sur les compatibilités de CT/Donneurs de capacités.,Mosse dei Pokémon. Non influisce sulla compatibilità di MT e Insegnamosse.,,,포켓몬의 기술을 바꿉니다. 기술머신이나 기술 가르침으로 배울 수 있는 기술은 그대로입니다.,,宝可梦的招式。不影响招式学习器／招式教学的兼容性。
+BST differential,Différence de BST,Differenza di BST,,,종족값 합계 차이,,种族值差
+The maximum difference in base stat total between the original Pokémon and the new one. Choose -1 to disable.,La différence maximale de total de statistiques de base entre le Pokémon originel et le nouveau. Choisissez -1 pour désactiver.,Differenza massima del totale delle statistiche base tra il Pokémon originale e quello nuovo. Scegli -1 per disattivare.,,,기존 포켓몬과 새 포켓몬의 종족값 합계가 얼마나 차이 날 수 있는지 설정합니다. -1을 고르면 제한을 해제합니다.,,原始宝可梦与新宝可梦之间种族值总和的最大差值。\nl选择-1以关闭此项。
+Keep Megas,Méga conservées,Mega mantenute,,,메가진화 유지,,保留超级进化
+Allows to choose wether a Trainer gets to have a Mega after randomization if they had one in the first place.,Permet de choisir si un Dresseur possédant une Méga aura nécessairement une Méga après Randomisation.,Permette di scegliere se un Allenatore che possedeva una Mega ne avrà ancora una dopo la randomizzazione.,,,메가진화 포켓몬이 있던 트레이너가 무작위 설정 적용 후에도 메가진화 포켓몬을 보유할지 고릅니다.,,可决定原本拥有超级进化的训练家，\nl在随机化后是否仍保有超级进化。
+Randomizer,Randomizer,Randomizer,,,무작위 설정,,随机化
+"Randomized Pokémon, abilities and moves, set up after confirming. Save-local Pokédex.","Pokémon, talents et capacités au hasard, réglés après validation. Pokédex propre à la sauvegarde.","Pokémon, abilità e mosse casuali, da impostare dopo la conferma. Pokédex legato al salvataggio.",,,"확인하면 포켓몬, 특성, 기술에 무작위 설정이 적용됩니다. 도감은 저장 데이터마다 따로 기록됩니다.",,随机化宝可梦、特性和招式，确认后生效。\nl图鉴仅限本存档。
+Full random: a new draw every time.,Full random : un nouveau tirage à chaque fois.,Full random: una nuova estrazione ogni volta.,,,매번 무작위: 만날 때마다 새로 뽑습니다.,,完全随机：每次都重新抽取。
+"Seeded: always the same replacement, all game long.","Seedé : toujours le même remplacement, pour toute la partie.","Con seed: sempre la stessa sostituzione, per tutta la partita.",,,고정 무작위: 한 번 정한 결과가 게임 내내 유지됩니다.,,固定种子：整局游戏的替换始终相同。
+: help,: aide,: aiuto,,,: 도움말,,：帮助
+Help,Aide,Aiuto,,,도움말,,帮助
+"A new draw every time: two Pokémon of the same species can turn out different, and a trainer met again has a new team.","Nouveau tirage à chaque fois : deux Pokémon de même espèce peuvent devenir différents, et un dresseur revu change d'équipe.","Nuova estrazione ogni volta: due Pokémon della stessa specie possono diventare diversi, e un allenatore rivisto cambia squadra.",,,"만날 때마다 새로 뽑습니다. 같은 종의 포켓몬도 서로 다르게 바뀔 수 있고, 트레이너를 다시 만나면 다른 포켓몬을 사용합니다.",,每次重新抽取：同种宝可梦也会不同，\nl再次遇到的训练家将换上全新队伍。
+"Replacement set for the whole game: a species always becomes the same one, everywhere in the game. Same for abilities.","Remplacement fixe pour toute la partie : une espèce devient toujours la même, partout dans le jeu. Idem pour les talents.","Sostituzione fissa per tutta la partita: una specie diventa sempre la stessa, ovunque nel gioco. Lo stesso vale per le abilità.",,,게임 내내 같은 결과가 적용됩니다. 같은 종은 어디에서든 정해진 한 종으로 바뀝니다. 특성도 같은 방식으로 바뀝니다.,,整局固定替换：同一物种在任何地方都会\n变成同一种，特性同理。
+Disabled: nothing changes. Moves and Keep Megas: simply Enabled or Disabled.,Inactif : rien ne change. Capacités et Méga conservées : simplement Actif ou Inactif.,Inattivo: non cambia nulla. Mosse e Mega mantenute: semplicemente Attivo o Inattivo.,,,끄면 그대로 유지됩니다. 기술과 메가진화 유지는 켜기와 끄기만 고를 수 있습니다.,,关闭：什么都不变。招式与保留超级进化\n只有开启和关闭两种。

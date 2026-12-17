@@ -1,0 +1,18 @@
+{
+  "id": 345,
+  "dbSymbol": "tm18",
+  "icon": "psy_ct",
+  "price": 3000,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 0,
+  "isBerry": false,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "reflect"
+}

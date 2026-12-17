@@ -1,0 +1,16 @@
+{
+  "id": 1062,
+  "dbSymbol": "sea_shell",
+  "icon": "071",
+  "price": 1850,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "Item"
+}

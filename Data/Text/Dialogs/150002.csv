@@ -1,0 +1,16 @@
+en,fr,it,de,es,ko,kana,br,nl,zh
+Fossil machine,Machine à fossiles,Macchina dei fossili,,,화석 복원기,,,,化石机器
+Select,Choisir,Scegli,,,선택,,,,选择
+Revive,Ressusciter,Rianima,,,복원,,,,复活
+Back,Retour,Indietro,,,뒤로,,,,返回
+Quit,Quitter,Esci,,,나가기,,,,退出
+Put a fossil in the machine.,Place un fossile dans la machine.,Inserisci un fossile nella macchina.,,,기계에 화석을 넣어 주세요.,,,,把化石放进机器。
+Add a second fossil to complete the Pokémon.,Ajoute un second fossile pour compléter le Pokémon.,Aggiungi un secondo fossile per completare il Pokémon.,,,포켓몬을 완성할 두 번째 화석을 넣어 주세요.,,,,再加入一块化石，组成完整的宝可梦。
+Lv. %<level>d,Nv. %<level>d,Liv. %<level>d,,,Lv. %<level>d,,,,等级 %<level>d
+Sale price: $%<price>s,Prix de vente : %<price>s $,Prezzo di vendita: %<price>s $,,,판매가: %<price>s원,,,,售价：%<price>s元
+Your fossils,Tes fossiles,I tuoi fossili,,,가진 화석,,,,你的化石
+You don't have any fossil that fits with this one.,Tu n'as aucun fossile qui s'assemble avec celui-ci.,Non hai nessun fossile che si abbini a questo.,,,이 화석과 맞는 화석이 없다.,,,,你没有能与这块化石组合的化石。
+You don't have any fossil.,Tu n'as aucun fossile.,Non hai nessun fossile.,,,가진 화석이 없다.,,,,你没有任何化石。
+Revive %<name>s? The fossil will be used.,Ressusciter %<name>s ? Le fossile sera utilisé.,Rianimare %<name>s? Il fossile verrà usato.,,,%<name>s[VAR 1900(0002)] 복원할까? 화석이 소모된다.,,,,要复活%<name>s吗？化石将被消耗。
+Combine these two fossils to revive %<name>s?,Assembler ces deux fossiles pour ressusciter %<name>s ?,Unire questi due fossili per rianimare %<name>s?,,,이 화석 두 개를 합쳐 %<name>s[VAR 1900(0002)] 복원할까?,,,,要组合这两块化石来复活%<name>s吗？
+Empty,Vide,Vuoto,,,비어 있음,,,,空

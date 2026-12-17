@@ -1,0 +1,19 @@
+{
+  "klass": "Quest",
+  "id": 7,
+  "dbSymbol": "quest_7",
+  "isPrimary": true,
+  "resolution": "default",
+  "objectives": [
+    {
+      "objectiveMethodName": "objective_custom",
+      "objectiveMethodArgs": [
+        0,
+        10
+      ],
+      "textFormatMethodName": "text_custom",
+      "hiddenByDefault": false
+    }
+  ],
+  "earnings": []
+}

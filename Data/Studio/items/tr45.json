@@ -1,0 +1,18 @@
+{
+  "id": 1005,
+  "dbSymbol": "tr45",
+  "icon": "eau_dt",
+  "price": 7500,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "muddy_water"
+}

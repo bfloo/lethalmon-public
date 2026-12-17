@@ -1,0 +1,16 @@
+{
+  "id": 937,
+  "dbSymbol": "red_petal",
+  "icon": "937",
+  "price": 800,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 0,
+  "isBerry": false,
+  "klass": "Item"
+}

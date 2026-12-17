@@ -1,0 +1,155 @@
+en,fr,it,de,es,ko,kana,zh
+FIGHT,ATTAQUE !,LOTTA,Kampf,LUCHAR,파이팅!,たたかう FIGHT,加油！
+BAG,SAC,BORSA,Beutel,BOLSA,가방,バッグ BAG,包包
+POKÉMON,POKÉMON,POKÉMON,Pokémon,POKÉMON,포켓몬,ポケモン POKÉMON,宝可梦
+RUN,FUITE,FUGA,Flucht,HUIR,도망간다,にげる RUN,逃走
+SHIFT,DÉPLACER,SPOSTA,Bewegen,MOVER,이동 MOVE,いどう MOVE,移动
+MEGA EVOLUTION,MÉGA ÉVOLUTION,MEGAEVOLUZIONE,MEGA- ENTWICKLUNG,MEGAEVOLUCIÓN,메가진화,メガシンカ MEGA EVOLUTION,超级进化
+CAPS,MAJ.,ABC,GROSS,MAYÚS,가,かな,大写
+lower,min.,abc,klein,minús,ABC,カナ,小写
+Sym.,Autres,♥♪★,mehr,Otros,기호,1/♪,其他
+NEW,!!!,Nuovo,NEU,Nuevo,신규,NEW,新
+NEW,!!!,Nuovo,NEU,Nuevo,신규,NEW,新
+[~ 11],[~ 11],[~ 11],[~ 11],[~ 11],"",[~ 11],
+HP,PV,PS,KP,PS,HP,HP,HP
+ATTACK,ATTAQUE,ATTACCO,Angriff,Ataque,공격,コウゲキ,攻击
+DEFENSE,DÉFENSE,DIFESA,Vert.,Defensa,방어,ボウギョ,防御
+SP. ATK,ATQ. SPÉ.,ATT. SP.,Sp.-Ang.,At. Esp.,특수공격,トクコウ,特攻
+SP. DEF,DÉF. SPÉ.,DIF. SP.,Sp.-Vert.,Def. Esp.,특수방어,トクボウ,特防
+SPEED,VITESSE,VELOCITÀ,Initiative,Velocidad,스피드,スバヤサ,速度
+CLEARED,FINI !,OK!,Geschafft,SUPERADO,완료,CLEARED,已通关
+Try Again...,ÉCHEC,Prova fallita...,Schade...,¡SE ACABÓ EL TIEMPO!,트레이닝 실패!,トレーニング　失敗！,再试一次……
+Success!,CHALLENGE RÉUSSI !,COMPLIMENTI!,Geschafft!,¡BIEN HECHO!,트레이닝 종료!,トレーニング　終了！,太好了！
+Start,C’EST PARTI !!!,VIA!,Los geht’s!,¡ADELANTE!,START!,トレーニング　スタート！,开始
+[~ 22],[~ 22],[~ 22],[~ 22],[~ 22],"",[~ 22],
+[~ 23],[~ 23],[~ 23],[~ 23],[~ 23],"",[~ 23],
+[~ 24],[~ 24],[~ 24],[~ 24],[~ 24],"",[~ 24],
+[~ 25],[~ 25],[~ 25],[~ 25],[~ 25],"",[~ 25],
+[~ 26],[~ 26],[~ 26],[~ 26],[~ 26],"",[~ 26],
+[~ 27],[~ 27],[~ 27],[~ 27],[~ 27],"",[~ 27],
+JPN,JAP.,GPN,JAP,JAP,JPN,JPN,日文
+ENG,ANGL.,ING,ENG,ING,ENG,ENG,英文
+FRE,FRA.,FRA,FRA,FRA,FRE,FRA,法文
+GER,ALL.,TED,DEU,ALE,GER,GER,德文
+ITA,ITA.,ITA,ITA,ITA,ITA,ITA,意文
+KOR,CORÉ.,COR,KOR,COR,KOR,KOR,韩文
+SPA,ESP.,SPA,SPA,ESP,SPA,SPA,西文
+POKÉDEX,POKÉDEX,POKÉDEX,POKÉDEX,POKÉDEX,포켓몬 도감,ポケモンずかん POKÉDEX,宝可梦图鉴
+[~ 36],[~ 36],[~ 36],[~ 36],[~ 36],"",[~ 36],
+[~ 37],[~ 37],[~ 37],[~ 37],[~ 37],"",[~ 37],
+[~ 38],[~ 38],[~ 38],[~ 38],[~ 38],"",[~ 38],
+[~ 39],[~ 39],[~ 39],[~ 39],[~ 39],"",[~ 39],
+[~ 40],[~ 40],[~ 40],[~ 40],[~ 40],"",[~ 40],
+[~ 41],[~ 41],[~ 41],[~ 41],[~ 41],"",[~ 41],
+[~ 42],[~ 42],[~ 42],[~ 42],[~ 42],"",[~ 42],
+JPN,JAP.,GPN,JAP,JAP,JPN,JPN,日文
+ENG,ANGL.,ING,ENG,ING,ENG,ENG,英文
+FRE,FRA.,FRA,FRA,FRA,FRE,FRA,法文
+GER,ALL.,TED,DEU,ALE,GER,GER,德文
+ITA,ITA.,ITA,ITA,ITA,ITA,ITA,意文
+KOR,CORÉ.,COR,KOR,COR,KOR,KOR,韩文
+SPA,ESP.,SPA,SPA,ESP,SPA,SPA,西文
+PARALYSIS,PARALYSIE,PARALIZZATO,Paralysiert,PARALIZADO,마비,まひ,麻痹
+ASLEEP,SOMMEIL,ADDORMENTATO,Schläft,DORMIDO,잠듦,ねむり,睡眠
+FROZEN,GEL,CONGELATO,Gefroren,CONGELADO,얼음,こおり,冰冻
+BURNED,BRÛLURE,SCOTTATO,Verbrennung,QUEMADO,화상,やけど,灼伤
+POISONED,POISON,AVVELENATO,Vergiftet,ENVENENADO,독,どく,中毒
+FAINTED,K.O.,KO,Besiegt,DEBILITADO,기절,ひんし,濒死
+POKÉRUS,POKÉRUS,POKÉRUS,Pokérus,POKÉRUS,포켓러스,ポケルス,宝可病毒
+NORMAL,NORMAL,NORMALE,Normal,NORMAL,노말,ノーマル,一般
+FIGHTING,COMBAT,LOTTA,Kampf,LUCHA,격투,かくとう,格斗
+FLYING,VOL,VOLANTE,Flug,VOLADOR,비행,ひこう,飞行
+POISON,POISON,VELENO,Gift,VENENO,독,どく,毒
+GROUND,SOL,TERRA,Boden,TIERRA,땅,じめん,地面
+ROCK,ROCHE,ROCCIA,Gestein,ROCA,바위,いわ,岩石
+BUG,INSECTE,COLEOTT,Käfer,BICHO,벌레,むし,虫
+GHOST,SPECTRE,SPETTRO,Geist,FANTASMA,고스트,ゴースト,幽灵
+STEEL,ACIER,ACCIAIO,Stahl,ACERO,강철,はがね,钢
+FIRE,FEU,FUOCO,Feuer,FUEGO,불꽃,ほのお,火
+WATER,EAU,ACQUA,Wasser,AGUA,물,みず,水
+GRASS,PLANTE,ERBA,Pflanze,PLANTA,풀,くさ,草
+ELECTRIC,ÉLECTRIK,ELETTRO,Elektro,ELÉCTRICO,전기,でんき,电
+PSYCHIC,PSY,PSICO,Psycho,PSÍQUICO,에스퍼,エスパー,超能力
+ICE,GLACE,GHIACCIO,Eis,HIELO,얼음,こおり,冰
+DRAGON,DRAGON,DRAGO,Drache,DRAGÓN,드래곤,ドラゴン,龙
+DARK,TÉNÈBRES,BUIO,Unlicht,SINIESTRO,악,あく,恶
+FAIRY,FÉE,FOLLETTO,Fee,HADA,페어리,フェアリー,妖精
+RESULTS,RÉSULTATS,RISULTATI,Auswertung,RESULTADOS,결과 발표,けっかはっぴょう,本次的分数
+[~ 76],[~ 76],[~ 76],[~ 76],[~ 76],"",[~ 76],
+PLAY,JOUER,Gioca,Spielen,Jugar,게임 시작,あそぶ,玩
+DECORATE,DÉCOR,Decora,Deko,Decorar,데코레이션,もようがえ,装饰
+SWITCH,CHANGER,Cambia,Wechseln,Cambiar,교체,いれかえ,替换
+VS,VS,VS,VS.,VS.,VS,VS,对战
+LOSE,PERDU,PERDE,Verloren!,PIERDE,패배,LOSE,败
+WIN,GAGNÉ,VINCE,Gewonnen!,GANA,승리,WIN,胜
+DRAW,ÉGALITÉ,PAREGGIO,Unentschieden!,EMPATE,무승부,DRAW,平
+Super Training,Système de Perfectionnement Virtuel,SUPER ALLENAMENTO VIRTUALE,Supertraining,SUPERENTRENAMIENTO,슈퍼트레,スーパートレーニング,超级特训
+Player Search System,Player Search System,Player Search System,Player Search System,Player Search System,플레이어 서치 시스템,Player Search System,玩家搜寻系统
+Pokémon-Amie,POKÉ RÉCRÉ,Poké io&te,PokéMonAmi,Poké Recreo,포켓파를레,ポケパルレ,宝可梦同乐
+HP,PV,PS,KP,PS,HP,HP,HP
+EXP,EXP,ESP,Erf.,EXP.,경험치,EXP,经验值
+HP,PV,PS,KP,PS,HP,HP,HP
+Lv.,N.,L. ,Lv.,Nv.,Lv.,Lv.,等级
+THE END,Fin,FINE,Ende,FIN,끝,THE END,完
+VS,VS,VS,VS.,VS,VS,ＶＳ,对战
+Sidney,Damien,Fosco,Ulrich,Sixto,혁진,カゲツ,花月
+Phoebe,Spectra,Ester,Antonia,Fátima,회연,フヨウ,芙蓉
+Glacia,Glacia,Frida,Frosina,Nívea,미혜,プリム,冰冰
+Drake,Aragon,Drake,Dragan,Dracón,권수,ゲンジ,源治
+VS,VS,VS,VS.,VS,VS,ＶＳ,对战
+Steven,Pierre,Rocco,Troy,Máximo,성호,ダイゴ,大吾
+POKÉMON LEAGUE CHAMPION,Maître de la Ligue,Campione della Lega Pokémon,Champ der Pokémon Liga,Campeón de la Liga Pokémon,포켓몬리그 챔피언,POKÉMON LEAGUE CHAMPION,宝可梦联盟冠军
+VS,VS,VS,VS.,VS,VS,ＶＳ,对战
+Roxanne,Roxanne,Petra,Felizia,Petra,원규,ツツジ,杜娟
+Brawly,Bastien,Rudi,Kamillo,Marcial,철구,トウキ,藤树
+Wattson,Voltère,Walter,Walter,Erico,암페어,テッセン,铁旋
+Flannery,Adriane,Fiammetta,Flavia,Candela,민지,アスナ,亚莎
+Norman,Norman,Norman,Norman,Norman,종길,センリ,千里
+Winona,Alizée,Alice,Wibke,Alana,은송,ナギ,娜琪
+Liza and Tate,Lévy & Tatia,Tell e Pat,Ben & Svenja,Vito y Leti,풍&란,フウとラン,南和枫
+Wallace,Marc,Adriano,Wassili,Plubio,윤진,ミクリ,米可利
+Well done for your dedication!,Bravo pour ta dévotion !,Eccoti nella Sala d’Onore!,Glückwunsch zum Einzug in die Ruhmeshalle!,¡Enhorabuena por entrar en el Hall de la Fama!,열심히 해 주셔서 감사합니다!,でんどういり　おめでとう！,你的坚持值得敬佩！
+Congratulations!,Bravo !,Congratulazioni!,Glückwunsch!,¡Felicidades!,축하해!,おめでとう！,恭喜！
+Congratulations!,Félicitations !,Campione della Lega Pokémon! Congratulazioni!,Glückwunsch! Du bist der Champ der Pokémon Liga!,¡Enhorabuena por convertirte en Campeón de la Liga Pokémon!,축하해!,ポケモンリーグ　チャンピオン　おめでとう！,恭喜！
+Congratulations!,Félicitations !,Campione della Lega Pokémon! Congratulazioni!,Glückwunsch! Du bist der Champ der Pokémon Liga!,¡Enhorabuena por convertirte en Campeón de la Liga Pokémon!,축하해!,ポケモンリーグ　チャンピオン　おめでとう！,恭喜！
+PRESS START,APPUYEZ SUR START,PREMI START,DRÜCKE START,PULSA START,START 버튼을 누르세요,PUSH START BUTTON,按开始键
+Battle Time:,Combat :,Tempo lotta:,Zeitlimit:,T. combate:,배틀 시간:,Game Set,对战时间：
+Command Time:,Commande :,Tempo turno:,Eingabezeit:,T. turno:,행동 선택 시간:,Command Time,指令时间：
+Talent Round: Start!,Jury des Démonstrations : C’est parti !,Valutazione esibizione... Via!,Kunststücksrunde: Los geht’s!,Inicio de la Valoración de la Exhibición,어필심사 시작,アピールしんさ　かいし,才艺回合：开始！
+Talent Round: Complete!,Jury des Démonstrations : C’est fini…,Valutazione esibizione... Fine!,Kunststücksrunde: Das war’s!,Fin de la Valoración de la Exhibición,어필심사 종료,アピールしんさ　おわり,才艺回合：结束！
+Normal Rank,Niveau Normal,Livello Normale,Normal-Rang,Nivel Normal,노말랭크,ノーマルランク,普通级别
+Super Rank,Niveau Super,Livello Super,Super-Rang,Nivel Alto,슈퍼랭크,スーパーランク,超级级别
+Hyper Rank,Niveau Hyper,Livello Iper,Hyper-Rang,Nivel Avanzado,하이퍼랭크,ハイパーランク,高级级别
+Master Rank,Niveau Master,Livello Master,Meister-Rang,Nivel Maestro,마스터랭크,マスターランク,大师级别
+[~ 122],[~ 122],[~ 122],[~ 122],[~ 122],"",[~ 122],
+[~ 123],[~ 123],[~ 123],[~ 123],[~ 123],"",[~ 123],
+[~ 124],[~ 124],[~ 124],[~ 124],[~ 124],"",[~ 124],
+[~ 125],[~ 125],[~ 125],[~ 125],[~ 125],"",[~ 125],
+[~ 126],[~ 126],[~ 126],[~ 126],[~ 126],"",[~ 126],
+CONGRATULATIONS!,Bravo !!!,Congratulazioni!,Glückwunsch!,¡Bien hecho!,축하해!,おめでとう!!,恭喜！
+RESULTS,Résultats,RISULTATI,Auswertung,Resultados,결과 발표,けっかはっぴょう,本次的分数
+COOL,S.-froid,CLASSE,Coolness,Carisma,멋져요~~!,かっこよさ,太酷了——！
+BEAUTIFUL,Beauté,BELLEZZA,Schönh.,Belleza,좋아!,うつくしさ,很好呢！
+CUTE,Grâce,GRAZIA,Putzigk.,Dulzura,귀여워요♪,かわいさ,可爱♪
+CLEVER,Intell.,ACUME,Klugheit,Ingenio,슬기로움,かしこさ,聪明
+TOUGH,Robust.,GRINTA,Stärke,Dureza,강인함,たくましさ,坚强
+[~ 134],[~ 134],[~ 134],[~ 134],[~ 134],"",[~ 134],
+[~ 135],[~ 135],[~ 135],[~ 135],[~ 135],"",[~ 135],
+[~ 136],[~ 136],[~ 136],[~ 136],[~ 136],"",[~ 136],
+[~ 137],[~ 137],[~ 137],[~ 137],[~ 137],"",[~ 137],
+[~ 138],[~ 138],[~ 138],[~ 138],[~ 138],"",[~ 138],
+AreaNav,Navi-Map,NaviMappa,Karten-Navi,CartoNav,맵 내비,マップナビ,区域导航
+PlayNav,Navi-Fun,NaviSvago,Spiel-Navi,DiverNav,플레이내비,プレイナビ,玩乐导航
+BuzzNav,Navi-Show,NaviTalk,Video-Navi,VideoNav,TV 내비,テレビナビ,热点导航
+DexNav,Navi-Dex,NaviDex,Pokédex-Navi,DexNav,도감 내비,ずかんナビ,图鉴导航
+Places,Carte,Mappa,Karte,Mapa,타운맵,マップ,地点
+Pokémon,Biotopes,Pokémon,Pokémon,Pokémon,포켓몬,ぶんぷ,宝可梦
+Trainers,Registre,Allenatori,Trainer,Entren.,트레이너 아이,トレーナーアイ,训练家
+Bases,Bases,Basi,Basen,Bases,비밀기지,ひみつきち,基地
+Berries,Baies,Bacche,Beeren,Cultivos,나무열매,きのみ,树果
+Elite Four,Conseil 4,Superquattro,Top Vier,Alto Mando,사천왕,the big four,四天王
+COOLNESS CONTEST,Concours Sang-froid,Gara di Classe,Coolnesswettbewerb,Concurso de Carisma,근사함콘테스트,かっこよさ コンテスト,帅气华丽大赛
+BEAUTY CONTEST,Concours Beauté,Gara di Bellezza,Schönheitswettbewerb,Concurso de Belleza,아름다움콘테스트,うつくしさ コンテスト,美丽华丽大赛
+CUTENESS CONTEST,Concours Grâce,Gara di Grazia,Putzigkeitswettbewerb,Concurso de Dulzura,귀여움콘테스트,かわいさ コンテスト,可爱华丽大赛
+CLEVERNESS CONTEST,Concours Intelligence,Gara di Acume,Klugheitswettbewerb,Concurso de Ingenio,슬기로움콘테스트,かしこさ コンテスト,聪明华丽大赛
+TOUGHNESS CONTEST,Concours Robustesse,Gara di Grinta,Stärkewettbewerb,Concurso de Dureza,강인함콘테스트,たくましさ コンテスト,强壮华丽大赛

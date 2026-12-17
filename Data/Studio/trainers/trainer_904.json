@@ -1,0 +1,432 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 904,
+  "dbSymbol": "trainer_904",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 90,
+  "bagEntries": [
+    {
+      "dbSymbol": "full_restore",
+      "amount": 2
+    },
+    {
+      "dbSymbol": "mega_bracelet",
+      "amount": 1
+    }
+  ],
+  "battleId": 43,
+  "ai": 7,
+  "party": [
+    {
+      "specie": "decidueye",
+      "form": 1,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 67
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "scrappy"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 152,
+            "atk": 200,
+            "dfe": 32,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 32
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "swords_dance",
+            "close_combat",
+            "seed_bomb",
+            "knock_off"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "quiet"
+        },
+        {
+          "type": "itemHeld",
+          "value": "sitrus_berry"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 31,
+            "spd": 0,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "dragalge",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 68
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "adaptability"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 100,
+            "atk": 0,
+            "dfe": 24,
+            "spd": 0,
+            "ats": 200,
+            "dfs": 24
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "draco_meteor",
+            "sludge_wave",
+            "scald",
+            "thunderbolt"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "brave"
+        },
+        {
+          "type": "itemHeld",
+          "value": "choice_specs"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 0,
+            "ats": 20,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "scrafty",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 66
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "moxie"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 152,
+            "atk": 200,
+            "dfe": 32,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 32
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "close_combat",
+            "knock_off",
+            "thunder_punch",
+            "rock_slide"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "quiet"
+        },
+        {
+          "type": "itemHeld",
+          "value": "expert_belt"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 31,
+            "spd": 0,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "mudsdale",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 66
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "stamina"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 100,
+            "atk": 152,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "body_press",
+            "earthquake",
+            "iron_head",
+            "rock_slide"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "quiet"
+        },
+        {
+          "type": "itemHeld",
+          "value": "assault_vest"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 20,
+            "dfe": 31,
+            "spd": 0,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "abomasnow",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 68
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "snow_warning"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 252,
+            "atk": 0,
+            "dfe": 6,
+            "spd": 0,
+            "ats": 252,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "aurora_veil",
+            "blizzard",
+            "leech_seed",
+            "giga_drain"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "brave"
+        },
+        {
+          "type": "itemHeld",
+          "value": "abomasite"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 0,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "carracosta",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 68
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "solid_rock"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 200,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 0,
+            "ats": 0,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "curse",
+            "liquidation",
+            "rock_slide",
+            "earthquake"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "brave"
+        },
+        {
+          "type": "itemHeld",
+          "value": "rindo_berry"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 20,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 0,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "3_2",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "BW 146 Victory! (Gym Leader).ogg",
+      "bgm": "Elite Overdrive - 0xStou - from 0xStou.mp3"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "elite_4"
+}

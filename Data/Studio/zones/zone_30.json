@@ -1,0 +1,35 @@
+{
+  "klass": "Zone",
+  "id": 30,
+  "dbSymbol": "zone_30",
+  "maps": [
+    48
+  ],
+  "worldmaps": [],
+  "panelId": 9,
+  "warp": {
+    "x": null,
+    "y": null
+  },
+  "position": {
+    "x": null,
+    "y": null
+  },
+  "isFlyAllowed": false,
+  "isWarpDisallowed": false,
+  "forcedWeather": 0,
+  "wildGroups": [
+    "group_178",
+    "group_179",
+    "group_180",
+    "group_465",
+    "group_181",
+    "group_182",
+    "group_183",
+    "group_466",
+    "group_815",
+    "group_816",
+    "group_817",
+    "group_818"
+  ]
+}

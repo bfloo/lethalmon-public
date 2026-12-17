@@ -1,0 +1,18 @@
+{
+  "id": 378,
+  "dbSymbol": "tm51",
+  "icon": "glace_ct",
+  "price": 4000,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 0,
+  "isBerry": false,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "icicle_spear"
+}

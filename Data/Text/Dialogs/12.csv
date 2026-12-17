@@ -1,0 +1,21 @@
+fr,en,it,br,nl,zh,ko
+\c[18]À quel étage voulez-vous aller ?,\c[18]lWhich floor may I take you to?,\c[18]A quale piano desidera andare?,,,\c[18]您要前往哪一层？,\c[18]몇 층으로 모실까요?
+\c[18]Nous sommes déjà à cet étage.,\c[18]We are already on that floor.,\c[18]Siamo già a quel piano.,,,\c[18]我们已经在这一层了。,\c[18]이미 이 층에 와 있습니다.
+\c[18]Certainement.\nlNous descendons.,\c[18]Certainly.\nlElevator going down.,\c[18]Certamente.\nlAscensore in discesa.,,,\c[18]好的。\nl正在下行。,\c[18]알겠습니다.\nl엘리베이터가 내려갑니다.
+\c[18]Certainement.\nlNous montons.,\c[18]Certainly.\nlElevator going up.,\c[18]Certamente.\nlAscensore in salita.,,,\c[18]好的。\nl正在上行。,\c[18]알겠습니다.\nl엘리베이터가 올라갑니다.
+Premier étage : Hall de la Tour.,The first floor has the Main Hall.,Al primo piano c'è il Salone Principale.,,,,
+Deuxième étage : Laboratoire.,The second floor has the Laboratory.,no need to translate this,,,,
+Troisième étage : Bibliothèque.,The third floor has the Library.,no need to translate this,,,,
+Quatrième étage : Studio photo.,The fourth floor has the Photo Studio.,no need to translate this,,,,
+Cinquième étage : Casino.,The fifth floor has the Game Corner.,no need to translate this,,,,
+Premier étage : Hall de la Tour.,The first floor has the Main Hall.,no need to translate this,,,,
+Deuxième étage : Laboratoire.,The second floor has the Laboratory.,no need to translate this,,,,
+Troisième étage : Bibliothèque.,The third floor has the Library.,no need to translate this,,,,
+Quatrième étage : Studio photo.,The fourth floor has the Photo Studio.,no need to translate this,,,,
+Cinquième étage : Casino.,The fifth floor has the Game Corner.,no need to translate this,,,,
+1: Hall de la Tour,1: Tower Hall,no need to translate this,,,,
+2: Laboratoire,2: Laboratory,no need to translate this,,,,
+3: Bibliothèque,3: Library,no need to translate this,,,,
+4: Studio photo,4: Photo Studio,no need to translate this,,,,
+5: Casino,5: Game Corner,no need to translate this,,,,
+Retour,Return,Ritorna,,,,

@@ -1,0 +1,18 @@
+{
+  "id": 970,
+  "dbSymbol": "tr10",
+  "icon": "sol_dt",
+  "price": 10000,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "earthquake"
+}

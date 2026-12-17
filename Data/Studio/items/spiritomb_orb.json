@@ -1,0 +1,16 @@
+{
+  "klass": "Item",
+  "id": 1136,
+  "dbSymbol": "spiritomb_orb",
+  "icon": "spiritomb_orb",
+  "price": 0,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "isBerry": false,
+  "flingPower": 30
+}

@@ -1,0 +1,76 @@
+en,fr,it,de,es,ko,kana,br,nl,zh
+Evolutions,Évolutions,Evoluzioni,,,진화,,,,进化
+This Pokémon does not evolve.,Ce Pokémon n'évolue pas.,Questo Pokémon non si evolve.,,,이 포켓몬은 진화하지 않는다.,,,,这只宝可梦不会进化。
+Pre-evolution,Pré-évolution,Pre-evoluzione,,,진화 전,,,,进化前
+Mega Evolution,Méga-Évolution,Megaevoluzione,,,메가진화,,,,超级进化
+Unknown location,Lieu inconnu,Luogo sconosciuto,,,장소 불명,,,,未知地点
+Level %<current>d / %<required>d,Niveau %<current>d / %<required>d,Livello %<current>d / %<required>d,,,레벨 %<current>d / %<required>d,,,,等级 %<current>d / %<required>d
+Happiness %<current>d / %<required>d,Bonheur %<current>d / %<required>d,Felicità %<current>d / %<required>d,,,친밀도 %<current>d / %<required>d,,,,亲密度 %<current>d / %<required>d
+Holding: %<item>s,Tient : %<item>s,Tiene: %<item>s,,,지닌 도구: %<item>s,,,,持有：%<item>s
+Not holding an item,Ne tient aucun objet,Non tiene alcun oggetto,,,지닌 도구 없음,,,,未持有道具
+In the bag: %<count>d,Dans le sac : %<count>d,Nella borsa: %<count>d,,,가방에 %<count>d개,,,,背包内有：%<count>d
+Level up to level %<level>d.,Monte au niveau %<level>d.,Sale al livello %<level>d.,,,레벨을 %<level>d까지 올린다.,,,,升到等级%<level>d。
+Use %<item>s.,Utilise %<item>s.,Usa %<item>s.,,,%<item>s[VAR 1900(0002)] 사용한다.,,,,使用%<item>s。
+Level up with a happiness of at least %<loyalty>d.,Monte de niveau avec un bonheur d'au moins %<loyalty>d.,Sale di livello con una felicità di almeno %<loyalty>d.,,,친밀도가 %<loyalty>d 이상일 때 레벨을 올린다.,,,,亲密度达到%<loyalty>d以上时升级。
+Level up to level %<level>d as a %<gender>s.,Monte au niveau %<level>d en étant %<gender>s.,Sale al livello %<level>d essendo %<gender>s.,,,%<gender>s의 레벨을 %<level>d까지 올린다.,,,,以%<gender>s之身升到等级%<level>d。
+Level up while knowing %<move>s.,Monte de niveau en connaissant %<move>s.,Sale di livello conoscendo %<move>s.,,,%<move>s[VAR 1900(0002)] 배운 상태에서 레벨을 올린다.,,,,学会%<move>s时升级。
+Level up to level %<level>d %<extra>s.,Monte au niveau %<level>d %<extra>s.,Sale al livello %<level>d %<extra>s.,,,%<extra>s 레벨을 %<level>d까지 올린다.,,,,在%<extra>s升到等级%<level>d。
+Level up to level %<level>d holding %<item>s.,Monte au niveau %<level>d en tenant %<item>s.,Sale al livello %<level>d tenendo %<item>s.,,,%<item>s[VAR 1900(0002)] 지니고 레벨을 %<level>d까지 올린다.,,,,携带%<item>s升到等级%<level>d。
+Trade this Pokémon.,Échange ce Pokémon.,Scambia questo Pokémon.,,,이 포켓몬을 통신 교환한다.,,,,交换这只宝可梦。
+Level up %<extra>s.,Monte de niveau %<extra>s.,Sale di livello %<extra>s.,,,%<extra>s 레벨을 올린다.,,,,在%<extra>s升级。
+Use %<item>s from level %<level>d.,Utilise %<item>s à partir du niveau %<level>d.,Usa %<item>s dal livello %<level>d.,,,레벨 %<level>d 이상일 때 %<item>s[VAR 1900(0002)] 사용한다.,,,,从等级%<level>d起使用%<item>s。
+Use %<item>s on a %<gender>s Pokémon.,Utilise %<item>s sur un Pokémon %<gender>s.,Usa %<item>s su un Pokémon %<gender>s.,,,%<gender>s 포켓몬에게 %<item>s[VAR 1900(0002)] 사용한다.,,,,对%<gender>s的宝可梦使用%<item>s。
+Use %<item>s at %<place>s.,Utilise %<item>s à %<place>s.,Usa %<item>s a %<place>s.,,,%<place>s에서 %<item>s[VAR 1900(0002)] 사용한다.,,,,在%<place>s使用%<item>s。
+"Level up with a happiness of at least %<loyalty>d, %<moment>s.","Monte de niveau avec un bonheur d'au moins %<loyalty>d, %<moment>s.","Sale di livello con una felicità di almeno %<loyalty>d, %<moment>s.",,,친밀도가 %<loyalty>d 이상일 때 %<moment>s 레벨을 올린다.,,,,亲密度达到%<loyalty>d以上，并在%<moment>s升级。
+Mega Evolves with %<item>s.,Méga-Évolue grâce à %<item>s.,Megaevolve grazie a %<item>s.,,,%<item>s[VAR 1900(0005)]로 메가진화한다.,,,,使用%<item>s进行超级进化。
+None in the bag.,Aucun exemplaire dans le sac.,Nessuno nella borsa.,,,가방에 없다.,,,,背包内没有。
+Special condition.,Condition spéciale.,Condizione speciale.,,,특수 조건.,,,,特殊条件。
+form %<form>d,forme %<form>d,forma %<form>d,,,모습 %<form>d,,,,形态%<form>d
+★,★,★,,,,,,,
+×,×,×,,,,,,,
+→,→,→,,,,,,,
+male,mâle,maschio,,,수컷,,,,雄性
+female,femelle,femmina,,,암컷,,,,雌性
+at night,la nuit,di notte,,,밤에,,,,在夜晚
+at dusk,au crépuscule,al crepuscolo,,,해 질 무렵에,,,,在黄昏
+in the morning,le matin,al mattino,,,아침에,,,,在早晨
+during the day,le jour,di giorno,,,낮에,,,,在白天
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+with Attack higher than Defense,en ayant l'Attaque supérieure à la Défense,con l'Attacco superiore alla Difesa,,,공격이 방어보다 높을 때,,,,攻击高于防御时
+with Defense higher than Attack,en ayant la Défense supérieure à l'Attaque,con la Difesa superiore all'Attacco,,,방어가 공격보다 높을 때,,,,防御高于攻击时
+with Attack equal to Defense,en ayant l'Attaque égale à la Défense,con l'Attacco pari alla Difesa,,,공격과 방어가 같은 상태에서,,,,攻击与防御相等时
+depending on its personal value (about one chance in two),selon son code personnel (environ une chance sur deux),secondo il suo codice personale (circa una possibilità su due),,,성격값에 따라 (약 2분의 1 확률),,,,取决于它的个人值（约有一半概率）
+depending on its personal value (about one chance in two),selon son code personnel (environ une chance sur deux),secondo il suo codice personale (circa una possibilità su due),,,성격값에 따라 (약 2분의 1 확률),,,,取决于它的个人值（约有一半概率）
+with a Remoraid in the party,avec un Rémoraid dans l'équipe,con un Remoraid in squadra,,,지닌 포켓몬에 총어가 있으면,,,,队伍中有铁炮鱼时
+with a Dark-type Pokémon in the party,avec un Pokémon de type Ténèbres dans l'équipe,con un Pokémon di tipo Buio in squadra,,,지닌 포켓몬에 악타입 포켓몬이 있으면,,,,队伍中有恶属性宝可梦时
+with a Shelmet in the party,avec un Escargaume dans l'équipe,con uno Shelmet in squadra,,,지닌 포켓몬에 쪼마리가 있으면,,,,队伍中有小嘴蜗时
+with a Karrablast in the party,avec un Carabing dans l'équipe,con un Karrablast in squadra,,,지닌 포켓몬에 딱정곤이 있으면,,,,队伍中有盖盖虫时
+with an Amped nature,avec une nature dynamique,con una natura dinamica,,,하이한 모습이 되는 성격일 때,,,,性格为高调时
+with a Low Key nature,avec une nature posée,con una natura pacata,,,로우한 모습이 되는 성격일 때,,,,性格为低调时
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+Lv.%<level>d,N.%<level>d,Lv.%<level>d,,,Lv.%<level>d,,,,等级%<level>d
+Happiness,Bonheur,Felicità,,,친밀도,,,,亲密度
+Trade,Échange,Scambio,,,교환,,,,交换
+Special,Spécial,Speciale,,,특수,,,,特殊
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+Conditions met.,Conditions remplies.,Condizioni soddisfatte.,,,조건 충족,,,,已满足条件。
+Conditions not met yet.,Conditions pas encore remplies.,Condizioni non ancora soddisfatte.,,,아직 조건을 충족하지 않았다.,,,,尚未满足条件。
+← Evolutions →,← Évolutions →,← Evoluzioni →,,,← 진화 →,,,,← 进化 →
+← Info →,← Fiche →,← Scheda →,,,← 정보 →,,,,← 资料 →
+▶,▶,▶,,,,,,,

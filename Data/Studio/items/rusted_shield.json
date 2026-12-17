@@ -1,0 +1,16 @@
+{
+  "id": 1132,
+  "dbSymbol": "rusted_shield",
+  "icon": "rusted_shield",
+  "price": 0,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "Item"
+}

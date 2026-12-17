@@ -1,0 +1,18 @@
+{
+  "id": 416,
+  "dbSymbol": "tm89",
+  "icon": "fee_ct",
+  "price": 1000,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 0,
+  "isBerry": false,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "misty_terrain"
+}

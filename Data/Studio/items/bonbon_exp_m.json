@@ -1,0 +1,18 @@
+{
+  "id": 1068,
+  "dbSymbol": "bonbon_exp_m",
+  "icon": "exp_candy_m",
+  "price": 5520,
+  "socket": 6,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "ExpGiveItem",
+  "loyaltyMalus": 0,
+  "expCount": 3000
+}

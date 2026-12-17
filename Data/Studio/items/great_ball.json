@@ -1,0 +1,24 @@
+{
+  "id": 3,
+  "dbSymbol": "great_ball",
+  "icon": "003",
+  "price": 400,
+  "socket": 2,
+  "position": 2,
+  "isBattleUsable": true,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "flingPower": 0,
+  "isBerry": false,
+  "klass": "BallItem",
+  "spriteFilename": "ball_2",
+  "catchRate": 2,
+  "color": {
+    "red": 255,
+    "green": 0,
+    "blue": 0,
+    "alpha": 255
+  }
+}

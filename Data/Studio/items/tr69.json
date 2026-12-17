@@ -1,0 +1,18 @@
+{
+  "id": 1029,
+  "dbSymbol": "tr69",
+  "icon": "psy_dt",
+  "price": 7500,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "zen_headbutt"
+}

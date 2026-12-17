@@ -1,0 +1,23 @@
+fr,en,it,de,es,ko,kana,zh
+PV,HP,PS,,,HP,,HP
+Attaque,Attack,Attacco,,,공격,,攻击
+Défense,Defense,Difesa,,,방어,,防御
+Att. Spé.,Sp. Atk.,Att. Speciale,,,특수공격,,特攻
+Déf. Spé.,Sp. Def.,Dif. Speciale,,,특수방어,,特防
+Vitesse,Speed,Velocità,,,스피드,,速度
+Sélect. Poké.,Select Poké.,Seleziona Poké.,,,포켓몬 선택,,选择宝可梦
+Retirer Poké.,Remove Poké.,Rimuovi Poké.,,,선택 해제,,移除宝可梦
+Pokémon gardé,Pokémon kept,Pokémon conservato,,,남길 포켓몬,,保留的宝可梦
+Pokémon sacrifié,Pokémon sacrificed,Pokémon sacrificato,,,소모할 포켓몬,,牺牲的宝可梦
+Affichage : IV (activer pour EV),Display: IV (activate for EV),Visualizza: IV (attiva per EV),,,개체값 표시 (노력치 전환),,显示：个体值（开启显示努力值）
+Affichage : EV (activer pour IV),Display: EV (activate for IV),Visualizza: EV (attiva per IV),,,노력치 표시 (개체값 전환),,显示：努力值（开启显示个体值）
+Choisissez les deux Pokémon à fusionner,Choose the two Pokémon to fuse,Scegli i due Pokémon da fondere,,,융합할 포켓몬 두 마리를 골라 주세요.,,选择两只宝可梦进行融合
+Fusion impossible (groupes d'œufs incompatibles),Cannot be fused (incompatible egg groups),Fusione impossibile (gruppi Uova incompatibili),,,융합할 수 없습니다. 알그룹이 서로 맞지 않습니다.,,无法融合（蛋组不相容）
+Sélectionnez au moins une attaque,Select at least one move,Seleziona almeno una mossa,,,기술을 하나 이상 골라 주세요.,,至少选择一个招式
+Prêt à fusionner,Ready to fuse,Pronto per la fusione,,,융합 가능,,可以融合了
+Valider,Validate,Convalida,,,확인,,确定
+Quitter,Quit,Esci,,,나가기,,退出
+Les deux emplacements sont déjà remplis.,Both slots are already filled.,Entrambi gli slot sono già occupati.,,,두 칸이 모두 찼습니다.,,两个位置都已填满。
+Ce Pokémon est déjà sélectionné.,This Pokémon is already selected.,Questo Pokémon è già selezionato.,,,이미 고른 포켓몬입니다.,,这只宝可梦已被选。
+%{name} est né(e) de la fusion !,%{name} was born from the fusion!,%{name} è nato dalla fusione!,,,융합으로 %{name}[VAR 1900(0003)] 태어났다!,,%{name}从融合中诞生了！
+Test,,,,,테스트,,测试

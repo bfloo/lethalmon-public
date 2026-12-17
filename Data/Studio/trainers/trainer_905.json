@@ -1,0 +1,440 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 905,
+  "dbSymbol": "trainer_905",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 70,
+  "bagEntries": [
+    {
+      "dbSymbol": "full_restore",
+      "amount": 3
+    },
+    {
+      "dbSymbol": "mega_bracelet",
+      "amount": 1
+    }
+  ],
+  "battleId": 44,
+  "ai": 7,
+  "party": [
+    {
+      "specie": "slurpuff",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 65
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "unburden"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 4,
+            "atk": 152,
+            "dfe": 0,
+            "spd": 152,
+            "ats": 0,
+            "dfs": 0
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "belly_drum",
+            "drain_punch",
+            "play_rough",
+            "return"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "naughty"
+        },
+        {
+          "type": "itemHeld",
+          "value": "sitrus_berry"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "nidoking",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 63
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "sheer_force"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 152,
+            "ats": 152,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "gender",
+          "value": 1
+        },
+        {
+          "type": "moves",
+          "value": [
+            "ice_beam",
+            "earth_power",
+            "sludge_wave",
+            "dragon_pulse"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "rash"
+        },
+        {
+          "type": "itemHeld",
+          "value": "assault_vest"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "salamence",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 65
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "intimidate"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 100,
+            "ats": 0,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "dragon_dance",
+            "earthquake",
+            "roost",
+            "return"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "hasty"
+        },
+        {
+          "type": "itemHeld",
+          "value": "salamencite"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 200
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "chandelure",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 63
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "infiltrator"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 100,
+            "ats": 252,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "flamethrower",
+            "energy_ball",
+            "shadow_ball",
+            "psychic"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "rash"
+        },
+        {
+          "type": "itemHeld",
+          "value": "choice_specs"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "thundurus",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 63
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "defiant"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 252,
+            "dfe": 0,
+            "spd": 100,
+            "ats": 0,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "gender",
+          "value": 1
+        },
+        {
+          "type": "moves",
+          "value": [
+            "bulk_up",
+            "wild_charge",
+            "fly",
+            "knock_off"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "rash"
+        },
+        {
+          "type": "itemHeld",
+          "value": "sitrus_berry"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 31,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "specie": "vanilluxe",
+      "form": 0,
+      "shinySetup": {
+        "kind": "automatic",
+        "rate": -1
+      },
+      "levelSetup": {
+        "kind": "fixed",
+        "level": 64
+      },
+      "randomEncounterChance": 1,
+      "expandPokemonSetup": [
+        {
+          "type": "ability",
+          "value": "weak_armor"
+        },
+        {
+          "type": "evs",
+          "value": {
+            "hp": 0,
+            "atk": 0,
+            "dfe": 0,
+            "spd": 100,
+            "ats": 252,
+            "dfs": 4
+          }
+        },
+        {
+          "type": "moves",
+          "value": [
+            "freeze_dry",
+            "hyper_voice",
+            "flash_cannon",
+            "weather_ball"
+          ]
+        },
+        {
+          "type": "nature",
+          "value": "rash"
+        },
+        {
+          "type": "itemHeld",
+          "value": "life_orb"
+        },
+        {
+          "type": "ivs",
+          "value": {
+            "hp": 31,
+            "atk": 0,
+            "dfe": 31,
+            "spd": 31,
+            "ats": 31,
+            "dfs": 31
+          }
+        },
+        {
+          "type": "loyalty",
+          "value": 70
+        },
+        {
+          "type": "originalTrainerId",
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "sprite": "4",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "",
+      "victory": "",
+      "defeat": "BW 146 Victory! (Gym Leader).ogg",
+      "bgm": "Elite Overdrive - 0xStou - from 0xStou.mp3"
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "elite_4"
+}

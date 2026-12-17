@@ -1,0 +1,20 @@
+{
+  "klass": "MapLink",
+  "id": 109,
+  "dbSymbol": "maplink_109",
+  "mapId": 110,
+  "northMaps": [],
+  "eastMaps": [],
+  "southMaps": [
+    {
+      "mapId": 55,
+      "offset": 0
+    }
+  ],
+  "westMaps": [
+    {
+      "mapId": 111,
+      "offset": 0
+    }
+  ]
+}

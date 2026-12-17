@@ -1,0 +1,17 @@
+{
+  "id": 1093,
+  "dbSymbol": "replay_pass",
+  "icon": "replay_pass",
+  "price": 0,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "EventItem",
+  "eventId": 64
+}

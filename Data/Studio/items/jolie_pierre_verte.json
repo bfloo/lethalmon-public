@@ -1,0 +1,16 @@
+{
+  "id": 1061,
+  "dbSymbol": "jolie_pierre_verte",
+  "icon": "jolie_pierre_verte",
+  "price": 900,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "Item"
+}

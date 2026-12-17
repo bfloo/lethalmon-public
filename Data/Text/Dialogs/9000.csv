@@ -1,0 +1,176 @@
+en,fr,de,es,it,kana,ko,br,nl,zh
+New game,Nouvelle partie,Neues Spiel,Nueva partida,Nuova partita,New game,새 게임,,,新游戏
+,,,,,,,,,
+Palbolsky,Palbolsky,Palbolsky,Palbolsky,Palbolsky,パルボルスキ,팔볼스키,,,帕尔博斯基
+Yuri,Yuri,Yuri,Yuri,Yuri,ゆり,유리,,,尤里
+,,,,,,,,,
+,,,,,,,,,
+: infos,: infos,: infos,: inform.,: info,: infos,: 정보,,,：信息
+: search,: rechercher,: suche,: búsqueda,: cerca,: search,: 검색,,,：搜索
+: alt. list,: alt. liste,: alt. liste,: alt. list,: lista alt.,: alt. list,: 다른 목록,,,：切换列表
+: cancel,: retour,: zurück,: cancelar,: annulla,: cancel,: 취소,,,：取消
+: habitat,: habitat,: habitate,: hábitat,: habitat,: habitat,: 서식지,,,：栖息地
+: forms,: formes,: formen,: formas,: forme,: forms,: 모습,,,：形态
+: cry,: cri,: ruf,: grito,: verso,: cry,: 울음소리,,,：叫声
+: cancel,: retour,: zurück,: cancelar,: annulla,: cancel,: 취소,,,：取消
+: infos,: infos,: infos,: infos,: info,: infos,: 정보,,,：信息
+: sw. Pkmn,: éch. Pkmn,: tau. Pkmn,: cmb. Pkmn,: cambia Pkmn,: sw. Pkmn,: 포켓몬 전환,,,：切换宝可梦
+: sw. item,: éch. objet,: tau. item,: cmb. obj.,: cambia ogget.,: sw. item,: 도구 전환,,,：切换道具
+: cancel,: retour,: zurück,: cancelar,: annulla,: cancel,: 취소,,,：取消
+,,,,,,,,,
+Place,Lieu,Ort,Lugar,Luogo,Place,장소,,,地点
+SEEN:,VUS :,GESEHEN:,VISTOS:,VISTI:,SEEN:,발견:,,,已遇见：
+OBTAINED:,PRIS :,ERHALTEN:,OBTEN.:,CATTURATI:,OBTAINED:,획득:,,,已捕捉：
+Erase,Effacer,Löschen,Borrar,Cancella,Erase,지우기,,,删除
+Space,Espace,Space,Espacio,Spazio,Space,띄우기,,,空格
+Caps,Maj,Caps,Mayúsculas,Maiusc,Caps,대문자,,,大写
+Confirm,Valider,Confirm,Confirmar,Conferma,Confirm,확인,,,确认
+Exit,Quitter,Exit,Salir,Esci,Exit,나가기,,,离开
+Screen Size,Taille de l'écran,Screen Size,Tamaño de Pantalla,Dimensioni schermo,Screen Size,화면 크기,,,画面尺寸
+Change the game screen resolution.,Modifier la résolution de l'écran de jeu.,Change the game screen resolution.,Cambia la resolución de Pantalla.,Cambia la risoluzione dello schermo di gioco.,Change the game screen resolution.,게임 화면의 해상도를 바꿉니다.,,,更改游戏画面的分辨率。
+Volume,Volume,Volume,Volumen,Volume,Volume,음량,,,音量
+Set the volume of the music and sound effects.,Modifie le volume sonore des musiques et effets sonores.,Set the volume of the music and sound effects.,Cambia el volumen del audio.,Imposta il volume della musica e degli effetti sonori.,Set the volume of the music and sound effects.,배경 음악과 효과음의 크기를 조절합니다.,,,调整音乐与音效的音量。
+Unknown Zone,Zone Inconnue,Unknown Zone,Zona Desconocida,Zona Sconosciuta,Unknown Zone,알 수 없는 구역,,,未知区域
+Next map,Carte suivante,Next map,Siguiente mapa,Mappa successiva,Next map,다음 지도,,,下一张地图
+Zoom +/-,Zoom +/-,Zoom +/-,Aumentar +/-,Zoom +/-,Zoom +/-,확대/축소,,,缩放 +/-
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+Trainer Memo,Mémo Dresseur,Trainer Memo,Ficha de Entrenador,Memo Allenatore,Trainer Memo,트레이너 메모,,,训练家记录
+Infos,Info Pokémon,Infos,Info,Info,Infos,정보,,,信息
+Skills,Aptitudes,Skills,Habilidades,Abilità,Skills,기술,,,能力
+Moves,Capacités Combat,Moves,Movimientos,Mosse,Moves,기술,,,招式
+Ability,Cap. Spé.,Ability,Habilidad,Abilità,Ability,특성,,,特性
+Contests,Concours,Contests,Concursos,Concorsi,Contests,콘테스트,,,华丽大赛
+Ribbons,Rubans,Ribbons,Cintas,Nastri,Ribbons,리본,,,奖章
+,,,,,,,,,
+Main quests,Quêtes principales,Main quests,Misiones principales,Missioni principali,Main quests,메인 퀘스트,,,主线任务
+Side quests,Quêtes secondaires,Secondary quests,Misiones secundarias,Missioni secondarie,Secondary quests,서브 퀘스트,,,支线任务
+Failed quests,Quêtes échouées,Failed quests,Misiones fallidas,Missioni fallite,Failed quests,실패한 퀘스트,,,失败任务
+Cancel,Retour,Cancel,Cancelar,Annulla,Cancel,취소,,,取消
+Find %{amount} %{item_name} (%{found}),Trouver %{amount} %{item_name} (%{found}),Find %{amount} %{item_name} (%{found}),Encuentra %{amount} %{item_name} (%{found}),Trova %{amount} %{item_name} (%{found}),Find %{amount} %{item_name} (%{found}),%{item_name} %{amount}개 찾기 (%{found}),,,找到 %{amount} 个%{item_name}（%{found}）
+Speak to %{name},Parler à %{name},Speak to %{name},Hablarle a %{name},Parla con %{name},Speak to %{name},%{name}에게 말 걸기,,,与%{name}对话
+See a %{name},Voir un %{name},See a %{name},Ver un %{name},Incontra un %{name},See a %{name},%{name} 만나기,,,见到一只%{name}
+Fight %{amount} %{name} (%{found}),Battre %{amount} %{name} (%{found}),Fight %{amount} %{name} (%{found}),Pelea %{amount} %{name} (%{found}),Combatti %{amount} %{name} (%{found}),Fight %{amount} %{name} (%{found}),%{name} %{amount}마리와 배틀하기 (%{found}),,,与%{name}战斗%{amount}次（%{found}）
+Catch %{amount} %{name} (%{found}),Capturer %{amount} %{name} (%{found}),Obtain %{amount} %{name} (%{found}),Captura %{amount} %{name} (%{found}),Cattura %{amount} %{name} (%{found}),Obtain %{amount} %{name} (%{found}),%{name} %{amount}마리 잡기 (%{found}),,,捕捉%{amount}只%{name}（%{found}）
+Beat %{name} %{amount} times (%{found}),Battre %{name} %{amount} fois (%{found}),Beat %{name} %{amount} times (%{found}),Derrota a %{name} %{amount} veces (%{found}),Sconfiggi %{name} %{amount} volte (%{found}),Beat %{name} %{amount} times (%{found}),%{name}에게 %{amount}번 승리하기 (%{found}),,,击败%{name}%{amount}次（%{found}）
+Beat %{name},Battre %{name},Beat %{name},Derrota a %{name},Sconfiggi %{name},Beat %{name},%{name}에게 승리하기,,,击败%{name}
+Find %{amount} eggs (%{found}),Trouver %{amount}  œufs (%{found}),Find %{amount} eggs (%{found}),Encuentra %{amount} huevos (%{found}),Trova %{amount} uova (%{found}),Find %{amount} eggs (%{found}),알 %{amount}개 찾기 (%{found}),,,找到%{amount}个蛋（%{found}）
+Find an egg,Trouver un œuf,Find an egg,Encuentra un huevo,Trova un uovo,Find an egg,알 찾기,,,找到一颗蛋
+Hatch %{amount} eggs (%{found}),Faire éclore %{amount}  œufs (%{found}),Hatch %{amount} eggs (%{found}),Eclosiona %{amount} huevos (%{found}),Schiudi %{amount} uova (%{found}),Hatch %{amount} eggs (%{found}),알 %{amount}개 부화시키기 (%{found}),,,孵化%{amount}个蛋（%{found}）
+Hatch an egg,Faire éclore un œuf,Hatch an egg,Eclosiona un huevo,Schiudi un uovo,Hatch an egg,알 부화시키기,,,孵化一颗蛋
+ type %s, de type %s, type %s, de tipo %s,tipo %s, type %s,%s타입,,,%s属性
+ nature %s, ayant la nature %s, nature %s, con la naturaleza %s,natura %s, nature %s,%s 성격,,,%s性格
+ level %d, au niveau %d, level %d, nivel %d,livello %d, level %d,레벨 %d,,,等级%d
+ having minimum level %d, d'un niveau minimal de %d, having minimum level %d, con un nivel mínimo de %d,con livello minimo %d, having minimum level %d,레벨 %d 이상,,,最低等级%d
+ to maximum level %d, à un niveau maximal de %d, to maximum level %d, hasta un nivel máximo de %d,fino al livello massimo %d, to maximum level %d,레벨 %d 이하까지,,,最高等级%d
+ having maximum level %d, d'un niveau maximal de %d, having maximum level %d, teniendo un máximo de %d,con livello massimo %d, having maximum level %d,레벨 %d 이하,,,最高等级%d
+,,,,,,,,,
+Weight: %.2f kg,Poids : %.2f kg,Weight: %.2f kg,Peso: %.2f kg,Peso: %.2f kg,Weight: %.2f kg,몸무게: %.2f kg,,,体重：%.2f 千克
+Height: %.2f m,Taille : %.2f m,Height: %.2f m,Altura: %.2f m,Altezza: %.2f m,Height: %.2f m,키: %.2f m,,,身高：%.2f 米
+,,,,,,,,,
+Palbolsky's PC,PC de Palbolsky,Palbolsky's PC,PC de Palbolsky,PC di Palbolsky,Palbolsky's PC,팔볼스키의 PC,,,帕尔博斯基的电脑
+Professor's PC,PC du Professeur,Professor's PC,PC del Profesor,PC del Professore,Professor's PC,박사의 PC,,,博士的电脑
+Turn off,Déconnexion,Turn off,Apagar,Disconnetti,Turn off,전원 끄기,,,关闭电源
+,,,,,,,,,
+Organize Boxes,Ranger les Boîtes,Organize Boxes,Organizar Cajas,Organizza Box,Organize Boxes,박스 정리,,,整理盒子
+Withdraw Pokémon,Retirer des Pokémon,Withdraw Pokémon,Sacar Pokémon,Preleva Pokémon,Withdraw Pokémon,포켓몬 꺼내기,,,取出宝可梦
+Deposit Pokémon,Déposer des Pokémon,Deposit Pokémon,Depositar Pokémon,Deposita Pokémon,Deposit Pokémon,포켓몬 맡기기,,,存入宝可梦
+Manage items,Gérer les objets,Manage items,Administrar objetos,Gestisci oggetti,Manage items,도구 정리,,,管理道具
+See ya!,Quitter,See ya!,Salir,Arrivederci!,See ya!,또 봐!,,,再见！
+,,,,,,,,,
+%s booted up the PC.,%s allume le PC.,%s booted up the PC.,%s encendió el PC.,%s ha acceso il PC.,%s booted up the PC.,%s[VAR 1900(0001)] PC를 켰다.,,,%s启动了电脑。
+Which PC to access ?,A quel PC souhaitez-vous accéder ?,Which PC to access ?,¿A qué PC quieres acceder?,A quale PC vuoi accedere?,Which PC to access ?,어느 PC에 접속할까?,,,要使用哪台电脑？
+What to do ?,Que voulez-vous faire ?,What to do ?,¿Qué quieres hacer?,Cosa vuoi fare?,What to do ?,어떻게 할까?,,,要做什么？
+Professor seems afk...,Le professeur semble absent pour le moment...,Professor seems afk...,Parece que el Profesor está ausente...,Il professore sembra assente...,Professor seems afk...,박사님은 자리를 비운 것 같다…,,,博士好像不在……
+Cancel trade ?,Voulez-vous annuler l'échange ?,Cancel trade ?,¿Cancelar intercambio?,Annullare lo scambio?,Cancel trade ?,교환을 취소할까?,,,取消交换？
+Choose the theme.\nlUse left and right arrow to switch theme.,Choisissez votre thème.\nl(Flèche gauche et droite pour changer de thème.),Choose the theme.\nlUse left and right arrow to switch theme.,Escoge un tema.\nlUsa la tecla izquierda y derecha para cambiar entre temas.,Scegli il tema.\nlUsa le frecce sinistra e destra per cambiare tema.,Choose the theme.\nlUse left and right arrow to switch theme.,테마를 골라 주세요.\nl좌우 방향키로 테마를 바꿀 수 있습니다.,,,选择主题。\nl用左右方向键切换主题。
+The new theme was registered.,Le nouveau thème a été enregistré.,The new theme was registered.,Se ha registrado un nuevo tema.,Il nuovo tema è stato registrato.,The new theme was registered.,새 테마를 적용했습니다.,,,新主题已登记。
+Trade,Échanger,Trade,Intercambiar,Scambia,Trade,교환,,,交换
+%s holds no item.,%s ne tient rien.,%s holds no item.,%s no tiene nigún objeto.,%s non tiene nessun oggetto.,%s holds no item.,%s[VAR 1900(0001)] 도구를 지니고 있지 않다.,,,%s没有携带道具。
+,,,,,,,,,
+,,,,,,,,,
+Do you accept the trade ?,Acceptez-vous l'échange ?,Do you accept the trade ?,¿Quieres aceptar el intercambio?,Accetti lo scambio?,Do you accept the trade ?,교환을 수락할까?,,,你接受交换吗？
+Yes,Oui,Yes,Sí,Sì,Yes,예,,,是
+No,Non,No,No,No,No,아니요,,,否
+You declined the trade[WAIT 40].[WAIT 40].[WAIT 40].,Vous refusez l'échange[WAIT 40].[WAIT 40].[WAIT 40].,You declined the trade[WAIT 40].[WAIT 40].[WAIT 40].,Rechazaste el intercambio[WAIT 40].[WAIT 40].[WAIT 40].,Hai rifiutato lo scambio[WAIT 40].[WAIT 40].[WAIT 40].,You declined the trade[WAIT 40].[WAIT 40].[WAIT 40].,교환을 거절했다[WAIT 40].[WAIT 40].[WAIT 40].,,,你拒绝了交换[WAIT 40]。[WAIT 40]。[WAIT 40]。
+Trade done! (Animation will come later),Echange effectué (l'animation c'est pour plus tard),Trade done! (Animation will come later),¡Intercambio realizado! (La animación vendrá después),Scambio effettuato! (L'animazione arriverà in seguito),Trade done! (Animation will come later),교환 완료! (애니메이션 추후 추가),,,交换完成！（动画之后补上）
+Trade canceled...,L'échange a été annulé...,Trade canceled...,Intercambio cancelado...,Scambio annullato...,Trade canceled...,교환이 취소되었다…,,,交换已取消……
+Give up ?,Voulez-vous abandonner ?,Give up ?,¿Darte por vencido?,Vuoi arrenderti?,Give up ?,그만둘까?,,,放弃吗？
+Your partner declined the trade.,Votre partenaire a refusé l'échange.,Your partner declined the trade.,Tu compañero rechazó el intercambio.,Il tuo partner ha rifiutato lo scambio.,Your partner declined the trade.,상대가 교환을 거절했다.,,,你的伙伴拒绝了交换。
+Do you wanna trade with %s (%05d)?,Voulez-vous échanger avec %s (%05d) ?,Do you wanna trade with %s (%05d)?,¿Quieres intercambiar con %s (%05d)?,Vuoi scambiare con %s (%05d)?,Do you wanna trade with %s (%05d)?,%s (%05d) 님과 교환할까요?,,,想和%s（%05d）交换吗？
+"Your code is \c[2]%s\c[0], give it to your partner...\nlYou can use CTRL+C to copy the code.","Votre code est \c[2]%s\c[0], donnez le à votre partenaire...\nlVous pouvez utiliser CTRL+C pour le copier.","Your code is \c[2]%s\c[0], give it to your partner...\nlYou can use CTRL+C to copy the code.","Your code is \c[2]%s\c[0], give it to your partner...\nlYou can use CTRL+C to copy the code.","Il tuo codice è \c[2]%s\c[0], condividilo con il tuo partner...\nlPuoi usare CTRL+C per copiarlo.","Your code is \c[2]%s\c[0], give it to your partner...\nlYou can use CTRL+C to copy the code.",내 코드는 \c[2]%s\c[0]입니다. 상대에게 알려 주세요.\nlCtrl+C로 코드를 복사할 수 있습니다.,,,你的代码是 \c[2]%s\c[0]，请交给你的伙伴……\nl你可以按 CTRL+C 复制代码。
+PSDK wasn't able to port forward the server...,PSDK n'a pas réussi à ouvrir un port...,PSDK wasn't able to port forward the server...,PSDK wasn't able to port forward the server...,PSDK non è riuscito ad aprire una porta...,PSDK wasn't able to port forward the server...,PSDK에서 서버의 포트 포워딩을 설정하지 못했습니다…,,,引擎没能为服务器开放端口……
+Enter your partner code.\nlYou can use CTRL+V to paste it.,Entrez le code de votre partenaire.\nlVous pouvez utiliser CTRL+V pour le coller.,Enter your partner code.\nlYou can use CTRL+V to paste it.,Enter your partner code.\nlYou can use CTRL+V to paste it.,Inserisci il codice del tuo partner.\nlPuoi usare CTRL+V per incollarlo.,Enter your partner code.\nlYou can use CTRL+V to paste it.,상대 코드를 입력해 주세요.\nlCtrl+V로 붙여넣을 수 있습니다.,,,输入你伙伴的代码。\nl你可以按 CTRL+V 粘贴。
+Invalid code! Try another one ?,"Le code est invalide, désirez-vous réessayer ?",Invalid code! Try another one ?,Invalid code! Try another one ?,Codice non valido! Vuoi riprovare?,Invalid code! Try another one ?,코드가 잘못되었습니다! 다른 코드로 시도할까요?,,,代码无效！要再试一次吗？
+Your partner isn't connected with this code...\nlTry with another one ?,Le partenaire désigné par le code ne répond pas...\nlDésirez vous entrer un autre code ?,Your partner isn't connected with this code...\nlTry with another one ?,Your partner isn't connected with this code...\nlTry with another one ?,Il tuo partner non è connesso con questo codice...\nlVuoi provarne un altro?,Your partner isn't connected with this code...\nlTry with another one ?,이 코드로 접속한 상대가 없습니다…\nl다른 코드로 시도할까요?,,,该代码对应的伙伴没有连接……\nl要换一个代码吗？
+"\c[2]Warning, you're trading on a local network.","\c[2]Attention, votre échange se fait sur le réseau local.","\c[2]Warning, you're trading on a local network.","\c[2]Warning, you're trading on a local network.","\c[2]Attenzione, stai scambiando su una rete locale.","\c[2]Warning, you're trading on a local network.",\c[2]현재 로컬 네트워크에서 교환 중입니다.,,,\c[2]注意，你正在局域网内进行交换。
+Your partner gave up...,Votre partenaire a abandonné l'échange.,Your partner given up...,Tu compañero se dio por vencido...,Il tuo partner ha rinunciato...,Your partner given up...,상대가 교환을 그만두었다…,,,你的伙伴放弃了……
+Connexion reset.,La connexion a été interrompue.,Connexion reset.,Reiniciar conexión.,Connessione interrotta.,Connexion reset.,연결이 끊겼습니다.,,,连接已重置。
+,,,,,,,,,
+: next,: suivant,: next,: siguiente,: successivo,: next,: 다음,,,：下一个
+: moves,: attaques,: attacken,: movimient.,: mosse,: moves,: 기술,,,：招式
+: stats,: stats,: stats,: estadís.,: statistiche,: stats,: 능력치,,,：能力
+: quit,: quitter,: beenden,: salir,: esci,: quit,: 종료,,,：退出
+: memo,: memo,: memo,: informe,: memo,: memo,: 메모,,,：记录
+: select,: choisir,: select,: elegir,: seleziona,: select,: 선택,,,：选择
+: switch,: déplacer,: tausch,: cambiar,: cambia,: switch,: 전환,,,：切换
+: confirm,: confirmer,: bestätigen,: confirmar,: conferma,: confirm,: 확인,,,：确定
+Choose a move,Choisissez une attaque,Choose a move,Escoge un movimiento,Scegli una mossa,Choose a move,기술을 골라 주세요.,,,选择招式
+,,,,,,,,,
+,,,,Voltorb Flip,,,,,
+Voltorb Flip,Voltorbataille,Voltorb Flip,Voltorb Flip,Benvenuto al Voltorb Flip!,Voltorb Flip,찌리리공 뒤집기,,,霹雳电球翻牌
+Welcome to the Voltorb Flip !,Bienvenue au Voltorbataille !,Welcome to the Voltorb Flip !,Welcome to the Voltorb Flip !,Vuoi giocare al Voltorb Flip livello %d?,Welcome to the Voltorb Flip !,찌리리공 뒤집기에 오신 걸 환영합니다!,,,欢迎来到霹雳电球翻牌！
+Play Voltorb Flip level %d ?,Jouer à Voltorbataille niveau %d ?,Play Voltorb Flip level %d ?,Play Voltorb Flip level %d ?,Gioca,Play Voltorb Flip level %d ?,찌리리공 뒤집기 레벨 %d에 도전하시겠어요?,,,要玩霹雳电球翻牌第%d关吗？
+Play,Jouer,Play,Play,Info,Play,도전한다,,,开始
+Infos,Infos,Infos,Infos,Esci,Infos,정보,,,信息
+Leave,Partir,Leave,Leave,Cosa vuoi sapere?,Leave,나간다,,,离开
+What do you want to know ?,Que voulez-vous savoir ?,What do you want to know ?,What do you want to know ?,Regole,What do you want to know ?,무엇을 알려 드릴까요?,,,你想了解什么？
+Rules,Règles,Rules,Rules,Indizi,Rules,규칙,,,规则
+Clue,Indices,Clue,Clue,Il memo,Clue,힌트,,,提示
+The memo,Le mémo,The memo,The memo,Indietro,The memo,메모,,,记录
+Back,Retour,Back,Back,RULES,Back,뒤로,,,返回
+_RULES_,_RULES_,_RULES_,_RULES_,CLUE,_RULES_,_RULES_,,,_RULES_
+_CLUE_,_CLUE_,_CLUE_,_CLUE_,MEMO,_CLUE_,_CLUE_,,,_CLUE_
+_MEMO_,_MEMO_,_MEMO_,_MEMO_,Scegliere 'Esci' ora ti farà guadagnare %d gettoni.\nlEsci ora?,_MEMO_,_MEMO_,,,_MEMO_
+Choose 'Quit' now will make you earn %d coin.\nlQuit now ?,Choisir 'Quitter' maintenant vous permet d'empocher %d jetons.\nlQuitter maintenant ?,Choose 'Quit' now will make you earn %d coin.\nlQuit now ?,Choose 'Quit' now will make you earn %d coin.\nlQuit now ?,Hai ottenuto %d gettoni!,Choose 'Quit' now will make you earn %d coin.\nlQuit now ?,지금 그만두면 코인을 %d개 얻습니다.\nl그만두시겠어요?,,,现在选择「退出」可获得%d枚金币。\nl要现在退出吗？
+You've get %d coins !,Vous empochez %d jetons !,You've get %d coins !,You've get %d coins !,Il livello di gioco è sceso a %d.,You've get %d coins !,코인을 %d개 얻었다!,,,你获得了%d枚金币！
+Game level down to %d.,Le jeu est descendu au niveau %d.,Game level down to %d.,Game level down to %d.,Hai vinto!,Game level down to %d.,게임 레벨이 %d로 떨어졌다.,,,游戏降至第%d关。
+Win !,Gagné !,Win !,Win !,Tutte le carte con 2 o 3 punti vengono rivelate...,Win !,성공!,,,胜利！
+Every cards with 2 or 3 points are revealed...,Toutes les cartes de 2 et ou 3 points ont été retournées...,Every cards with 2 or 3 points are revealed...,Every cards with 2 or 3 points are revealed...,Hai vinto %d gettoni!,Every cards with 2 or 3 points are revealed...,2점이나 3점 카드가 모두 뒤집혔다…,,,所有2分和3分的卡片都被翻开了……
+You won %d jetons !,Vous gagnez %d jetons !,You won %d jetons !,You won %d jetons !,"Il livello di gioco è salito a %d, i guadagni sono più importanti.",You won %d jetons !,코인을 %d개 획득했다!,,,你赢得了%d枚金币！
+"Game level raise to %d, gains are more important.","Le jeu est monté niveau %d, les gains sont plus importants.","Game level raise to %d, gains are more important.","Game level raise to %d, gains are more important.",Perdi tutti i gettoni della partita...,"Game level raise to %d, gains are more important.",게임 레벨이 %d로 올라갔다. 더 많은 코인을 얻을 수 있다.,,,游戏升至第%d关，奖励更丰厚了。
+You loose every coin of the game...,Vous perdez tous les jetons de la manche...,You loose every coin of the game...,You loose every coin of the game...,L%d,You loose every coin of the game...,이번 게임에서 얻은 코인을 모두 잃었다…,,,你输光了本局的所有金币……
+L%d,N%d,L%d,L%d,,L%d,L%d,,,%d关
+,,,,,,,,,
+New,Début de :,Neue,Nueva:,Nuova:,New,신규,,,新增
+Completed,Fin de :,Completed,¡Completada!,Completata!,Completed,완료,,,已完成
+Failed,Échec de :,Failed,Failed,Fallita,Failed,실패,,,已失败
+Letter,Lettres,Brief,Carta,Lettere,Letter,편지,,,信件
+Favorites,Favoris,Favoriten,Favoritos,Preferiti,Favorites,즐겨찾기,,,收藏
+: action,: action,: action,: acción,: azione,: action,: 행동,,,：操作
+: info,: info,: info,: informac.,: info,: info,: 정보,,,：信息
+: sort,: trier,: sort,: ordenar,: ordina,: sort,: 정렬,,,：排序
+: sell,: vendre,: verkaufen,: vender,: vendi,: sell,: 팔기,,,：出售
+: plant,: planter,: pflanzen,: plantar,: pianta,: plant,: 심기,,,：种植
+: give,: donner,: geben,: dar,: dai,: give,: 주기,,,：给予
+: choose,: choisir,: wähle,: escoger,: scegli,: choose,: 선택,,,：选择
+: use,: utiliser,: benutze,: usar,: usa,: use,: 사용,,,：使用
+Searching...,Rechercher...,Sucht...,Buscando...,Ricerca...,Searching...,검색 중…,,,搜索中……
+,,,,,,,,,
+Use your keyboard and press ENTER,Utilisez le clavier pour entrer le nom puis appuyez sur Entrée.,Use your keyboard and press ENTER,Use your keyboard and press ENTER,Usa la tastiera e premi INVIO,Use your keyboard and press ENTER,키보드로 입력한 뒤 Enter를 누르세요.,,,用键盘输入后按回车键
+How would you name %<name>s?,Comment renommer %<name>s ?,How would you name %<name>s?,How would you name %<name>s?,Come vuoi chiamare %<name>s?,How would you name %<name>s?,%<name>s의 별명을 무엇으로 할까?,,,要给%<name>s起什么名字？
+,,,,,,,,,
+Message Frame,Fenêtres,Message Frame,Message Frame,Cornice messaggio,Message Frame,메시지 테두리,,,对话框样式
+Choose the message box frame.\nlPress A to test!,Modifie la fenêtre des messages.\nlAppuyez sur A pour tester !,Choose the message box frame.\nlPress A to test!,Choose the message box frame.\nlPress A to test!,Scegli la cornice della casella messaggi.\nlPremi A per testarla!,Choose the message box frame.\nlPress A to test!,메시지 창의 테두리를 고릅니다.\nlA를 누르면 미리 볼 수 있습니다!,,,选择对话框样式。\nl按A键试试看！
+Language,Langue,Language,Language,Lingua,Language,언어,,,语言
+Choose the language of the game.,Modifie la langue utilisé par le jeu.,Choose the language of the game.,Choose the language of the game.,Scegli la lingua del gioco.,Choose the language of the game.,게임에서 사용할 언어를 선택합니다.,,,选择游戏语言。
+: contest,: concours,: contest,: contest,: concorso,: contest,: 콘테스트,,,：华丽大赛
+No informations found on this Pokémon.,Aucune informations trouvées sur ce Pokémon.,: ribbons,: ribbons,Nessuna informazione trovata su questo Pokémon.,: ribbons,이 포켓몬에 대한 정보가 없습니다.,,,没有找到这只宝可梦的信息。
+: title,: titre,: title,: title,: titolo,: title,: 칭호,,,：标题
+: shiny,: chroma,: schillernd,: variocolor,: cromatico,: いろちがい,색이 다른 모습,,,异色
++%d steps,+%d pas,+%d Schritte,+%d pasos,+%d passi,+%d steps,+%d걸음,,,+%d 步
+Move during the slide,Se déplacer lors de la glissade,Move during the slide,Move during the slide,Muoviti durante lo scivolamento,Move during the slide,미끄러지는 동안 이동,,,滑行中移动

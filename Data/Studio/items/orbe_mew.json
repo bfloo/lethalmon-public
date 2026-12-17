@@ -1,0 +1,16 @@
+{
+  "id": 1073,
+  "dbSymbol": "orbe_mew",
+  "icon": "orbe_mew",
+  "price": 0,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": false,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "klass": "Item",
+  "isBerry": false
+}

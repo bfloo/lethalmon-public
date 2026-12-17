@@ -1,0 +1,59 @@
+en,fr,it,de,es,ko,kana,zh
+[~0],[~0],[~0],[~0],[~0],"",[~0],
+[~1],L'extérieur de la Tour,[~1],[~1],[~1],[~1],[~1],[~1]
+[~2],Une petite route côtière ressemblant étrangement à un sentier lointain.,[~2],[~2],[~2],[~2],[~2],[~2]
+[~3],,[~3],[~3],[~3],"",[~3],
+"La zone centrale de la Tour, où se trouvent toutes les commodités.","La zone centrale de la Tour, où se trouvent toutes les commodités.","La zone centrale de la Tour, où se trouvent toutes les commodités.","La zone centrale de la Tour, où se trouvent toutes les commodités.","La zone centrale de la Tour, où se trouvent toutes les commodités.",편의시설이 모두 모여 있는 타워의 중심 구역.,"La zone centrale de la Tour, où se trouvent toutes les commodités.",高塔的中心区域，各种设施一应俱全。
+,Cette petite vallée verdoyante est traversée par une rivière au courant calme.,,,,푸르른 작은 계곡을 따라 잔잔한 물이 흐른다.,,这座翠绿的小山谷中，流淌着一条水流平缓的河。
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,Jungle,,,,밀림,,丛林
+,,,,,,,
+ ,"Forêt basique, premier donjon que j'ai mappé", , , ,평범한 숲. 처음으로 지도를 만든 던전이다., ,基础森林，我绘制的第一张迷宫地图。
+Fond Marin avec les trois grottes et les puits,Fond Marin avec les trois grottes et les puits,Fond Marin avec les trois grottes et les puits,Fond Marin avec les trois grottes et les puits,Fond Marin avec les trois grottes et les puits,동굴 세 곳과 수직 통로가 있는 바닷속 구역.,Fond Marin avec les trois grottes et les puits,海底地带，分布着三座洞窟和几口深井。
+Grotte de nuit avec pas mal d'embranchements différents,Grotte de nuit avec pas mal d'embranchements différents,Grotte de nuit avec pas mal d'embranchements différents,Grotte de nuit avec pas mal d'embranchements différents,Grotte de nuit avec pas mal d'embranchements différents,여러 갈래 길이 있는 밤의 동굴.,Grotte de nuit avec pas mal d'embranchements différents,夜间的洞窟，有许多不同的岔路。
+"Deuxième forêt, tileset de Magiscarf et avec les pièges au sol qui mène à un sous sol","Deuxième forêt, tileset de Magiscarf et avec les pièges au sol qui mène à un sous sol","Deuxième forêt, tileset de Magiscarf et avec les pièges au sol qui mène à un sous sol","Deuxième forêt, tileset de Magiscarf et avec les pièges au sol qui mène à un sous sol","Deuxième forêt, tileset de Magiscarf et avec les pièges au sol qui mène à un sous sol",마지스카프 타일을 쓴 두 번째 숲. 바닥의 함정을 밟으면 지하로 떨어진다.,"Deuxième forêt, tileset de Magiscarf et avec les pièges au sol qui mène à un sous sol",第二片森林，采用马吉斯卡尔夫的地块素材，\nl地面陷阱通往地下。
+Montagne de nuit avec pas mal de CS différentes d'utilisable,Montagne de nuit avec pas mal de CS différentes d'utilisable,Montagne de nuit avec pas mal de CS différentes d'utilisable,Montagne de nuit avec pas mal de CS différentes d'utilisable,Montagne de nuit avec pas mal de CS différentes d'utilisable,밤의 산. 여러 비전기술을 쓸 수 있다.,Montagne de nuit avec pas mal de CS différentes d'utilisable,夜间的山脉，可使用多种不同的秘传招式。
+Grotte Electrolithe avec des chemins extérieurs et la rencontre de Voltorbe/Electrode d'Hisui,Grotte Electrolithe avec des chemins extérieurs et la rencontre de Voltorbe/Electrode d'Hisui. En deux maps car il y a un sous sol qui est trop grand.   .......DJ6a = RDC(33) et DJ6b = Sous sol(35),Grotte Electrolithe avec des chemins extérieurs et la rencontre de Voltorbe/Electrode d'Hisui,Grotte Electrolithe avec des chemins extérieurs et la rencontre de Voltorbe/Electrode d'Hisui,Grotte Electrolithe avec des chemins extérieurs et la rencontre de Voltorbe/Electrode d'Hisui,바깥으로 통하는 길이 있는 전기돌 동굴. 히스이의 모습인 찌리리공과 붐볼이 나온다.,Grotte Electrolithe avec des chemins extérieurs et la rencontre de Voltorbe/Electrode d'Hisui,电气石洞窟，有通向外部的路径，\nl还能遇到洗翠的霹雳电球与顽皮雷弹。
+,Tour avec plusieurs étages qui ont un thème différent. Zone d'intérieur pour pouvoir TP avec l'anim de 5G dans le sous sol. Pas de terrain_tag 1 car on l'utilise pour afficher les flèches devant les sorties/entrées de batiments,,,,층마다 테마가 다른 타워. 지하에서는 5세대 애니메이션으로 순간이동할 수 있도록 실내 구역으로 설정했다. 건물 출입구 앞 화살표에 쓰는 terrain_tag 1은 여기서 사용하지 않는다.,,多层高塔，各层主题不同。室内区域，便于在地下使用第五世代的传送动画。没有设置 terrain_tag 1，因为它用于显示建筑物出入口前的箭头。
+Jungle marécageuse avec un temple (code secret),Jungle marécageuse avec un temple (code secret),Jungle marécageuse avec un temple (code secret),Jungle marécageuse avec un temple (code secret),Jungle marécageuse avec un temple (code secret),사원이 있는 늪지 밀림. 비밀 번호가 필요하다.,Jungle marécageuse avec un temple (code secret),沼泽丛林，其中坐落着一座神庙（密码）。
+Extérieur montagne volcanique. Coupé en deux parties pour pouvoir forcé la météo ensoleillé à l'extérieur,Extérieur montagne volcanique. Coupé en deux parties pour pouvoir forcé la météo ensoleillé à l'extérieur,Extérieur montagne volcanique. Coupé en deux parties pour pouvoir forcé la météo ensoleillé à l'extérieur,Extérieur montagne volcanique. Coupé en deux parties pour pouvoir forcé la météo ensoleillé à l'extérieur,Extérieur montagne volcanique. Coupé en deux parties pour pouvoir forcé la météo ensoleillé à l'extérieur,화산 바깥 구역. 야외 날씨를 맑게 고정할 수 있도록 두 구역으로 나뉘어 있다.,Extérieur montagne volcanique. Coupé en deux parties pour pouvoir forcé la météo ensoleillé à l'extérieur,火山山体的外部。分为两部分，\nl以便强制室外为晴天天气。
+,,,,,,,
+,,,,,,,
+A noté : la zone d'eau est dans DJ12a et DJ12b. DJ12a = Egout sans Eau et DJ12b = avec de l'eau,A noté : la zone d'eau est dans DJ12a et DJ12b. DJ12a = Egout sans Eau et DJ12b = avec de l'eau,A noté : la zone d'eau est dans DJ12a et DJ12b. DJ12a = Egout sans Eau et DJ12b = avec de l'eau,A noté : la zone d'eau est dans DJ12a et DJ12b. DJ12a = Egout sans Eau et DJ12b = avec de l'eau,A noté : la zone d'eau est dans DJ12a et DJ12b. DJ12a = Egout sans Eau et DJ12b = avec de l'eau,"물 구역은 DJ12a와 DJ12b에 있다. DJ12a는 물이 빠진 하수도, DJ12b는 물이 찬 하수도다.",A noté : la zone d'eau est dans DJ12a et DJ12b. DJ12a = Egout sans Eau et DJ12b = avec de l'eau,注意：水域位于DJ12a与DJ12b。\nDJ12a＝无水下水道，DJ12b＝有水下水道。
+Forêt qui fait peur oulala (avec un cimetière),Forêt qui fait peur oulala (avec un cimetière),Forêt qui fait peur oulala (avec un cimetière),Forêt qui fait peur oulala (avec un cimetière),Forêt qui fait peur oulala (avec un cimetière),"묘지가 딸린 으스스한 숲. 으으, 무서워!",Forêt qui fait peur oulala (avec un cimetière),阴森吓人的森林（带墓园）。
+Permet d'appeler le graphic du panel des donjons,Permet d'appeler le graphic du panel des donjons,Permet d'appeler le graphic du panel des donjons,Permet d'appeler le graphic du panel des donjons,Permet d'appeler le graphic du panel des donjons,던전 패널 그림을 불러오는 구역.,Permet d'appeler le graphic du panel des donjons,用于调出迷宫面板的图像。
+Grotte de Glace,Grotte de Glace,Grotte de Glace,Grotte de Glace,Grotte de Glace,얼음 동굴,Grotte de Glace,冰之洞窟
+,DJ15 ext,,,,DJ15 외부,,DJ15 外部
+,DJ15 grotte,,,,DJ15 동굴,,DJ15 洞穴
+,Version Verte du DJ16,,,,D16의 초록빛 버전.,,DJ16的绿色版本
+Version enneigé du D16,Version enneigé du D16,Version enneigé du D16,Version enneigé du D16,Version enneigé du D16,D16에 눈이 내린 버전.,Version enneigé du D16,D16的雪景版本
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,

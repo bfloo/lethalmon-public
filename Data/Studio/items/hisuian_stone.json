@@ -1,0 +1,16 @@
+{
+  "klass": "StoneItem",
+  "id": 1107,
+  "dbSymbol": "hisuian_stone",
+  "icon": "hisui-stone",
+  "price": 2000,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "isBerry": false,
+  "flingPower": 30
+}

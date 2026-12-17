@@ -1,0 +1,240 @@
+{
+  "klass": "Specie",
+  "id": 285,
+  "dbSymbol": "shroomish",
+  "forms": [
+    {
+      "form": 0,
+      "formTextId": {
+        "name": 820,
+        "description": 0
+      },
+      "height": 0.4,
+      "weight": 4.5,
+      "type1": "grass",
+      "type2": "__undef__",
+      "baseHp": 60,
+      "baseAtk": 40,
+      "baseDfe": 60,
+      "baseSpd": 35,
+      "baseAts": 40,
+      "baseDfs": 60,
+      "evHp": 1,
+      "evAtk": 0,
+      "evDfe": 0,
+      "evSpd": 0,
+      "evAts": 0,
+      "evDfs": 0,
+      "evolutions": [
+        {
+          "dbSymbol": "breloom",
+          "form": 0,
+          "conditions": [
+            {
+              "type": "minLevel",
+              "value": 23
+            }
+          ]
+        }
+      ],
+      "experienceType": 5,
+      "baseExperience": 59,
+      "baseLoyalty": 70,
+      "catchRate": 255,
+      "femaleRate": 50,
+      "breedGroups": [
+        6,
+        7
+      ],
+      "hatchSteps": 3840,
+      "babyDbSymbol": "shroomish",
+      "babyForm": 0,
+      "itemHeld": [
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        },
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        }
+      ],
+      "abilities": [
+        "effect_spore",
+        "poison_heal",
+        "quick_feet"
+      ],
+      "frontOffsetY": 0,
+      "resources": {
+        "icon": "285",
+        "iconShiny": "",
+        "front": "285",
+        "frontShiny": "285",
+        "back": "285",
+        "backShiny": "285",
+        "footprint": "285",
+        "character": "285_0",
+        "characterShiny": "285s_0",
+        "egg": "egg",
+        "iconEgg": "egg",
+        "cry": "285cry.ogg",
+        "hasFemale": false
+      },
+      "moveSet": [
+        {
+          "klass": "LevelLearnableMove",
+          "move": "tackle",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "absorb",
+          "level": 1
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "stun_spore",
+          "level": 5
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "leech_seed",
+          "level": 8
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "mega_drain",
+          "level": 12
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "headbutt",
+          "level": 15
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "poison_powder",
+          "level": 19
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "worry_seed",
+          "level": 22
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "giga_drain",
+          "level": 26
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "growth",
+          "level": 29
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "toxic",
+          "level": 33
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "seed_bomb",
+          "level": 36
+        },
+        {
+          "klass": "LevelLearnableMove",
+          "move": "spore",
+          "level": 40
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "bullet_seed"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sunny_day"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "protect"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "giga_drain"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "safeguard"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "solar_beam"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sludge_bomb"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "facade"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "rest"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "attract"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "energy_ball"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "false_swipe"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "endure"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "drain_punch"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "sleep_talk"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "grass_knot"
+        },
+        {
+          "klass": "TechLearnableMove",
+          "move": "substitute"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "charm"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "fake_tears"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "helping_hand"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "seed_bomb"
+        },
+        {
+          "klass": "BreedLearnableMove",
+          "move": "worry_seed"
+        }
+      ]
+    }
+  ]
+}

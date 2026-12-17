@@ -1,0 +1,16 @@
+{
+  "klass": "Configs::Project::Language",
+  "defaultLanguage": "fr",
+  "choosableLanguageCode": [
+    "fr",
+    "en",
+    "it",
+    "ko"
+  ],
+  "choosableLanguageTexts": [
+    "French",
+    "English",
+    "Italian",
+    "Korean"
+  ]
+}

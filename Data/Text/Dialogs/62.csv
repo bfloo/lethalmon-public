@@ -1,0 +1,46 @@
+fr,en,it,de,es,ko,kana,br,nl,zh
+"Quelque part, un épais brouillard s’est levé.","Somewhere, a heavy fog settles. ",Da qualche parte si è sollevata una fitta nebbia.,,,어딘가에 짙은 안개가 내려앉는다.,,,,某处，浓雾弥漫。
+AFLAMANOIR !,HEATMOR!,HEATMOR!,,,앤티골이다!,,,,熔蚁兽！
+Des relents de brûlé s’échappent des restes du Fermite.,A lingering odor of burning flesh emanates from the carcass of the Durant.,Un persistente odore di bruciato esala dai resti del Durant.,,,아이앤트의 사체에서 살이 타는 냄새가 오래도록 풍긴다.,,,,铁蚁的残骸上飘散着一股挥之不去的焦臭味。
+\s[i]\c[9]Devant toi se dressent deux portes identiques.,\s[i]\c[9]Two identical doors stand in front of you.,\s[i]\c[9]Davanti a te si ergono due porte identiche.,,,\s[i]\c[9]똑같이 생긴 두 문이 눈앞에 서 있다.,,,,\s[i]\c[9]你面前立着两扇一模一样的门。
+"\s[i]\c[9]L'une mène vers le bon chemin, l'autre vers une impasse.","\s[i]\c[9]One of them leads you to the right path, the other to a dead end.","\s[i]\c[9]Una conduce alla strada giusta, l'altra a un vicolo cieco.",,,"\s[i]\c[9]하나는 올바른 길로 이어지고, 다른 하나는 막다른 길로 이어진다.",,,,\s[i]\c[9]一扇通往正确的路，另一扇通往死路。
+\s[i]\c[9]La porte qui conduit au bon chemin est celle qui dira toujours la vérité.,\s[i]\c[9]The door that leads you to the right path is the one that always states the truth.,\s[i]\c[9]La porta che conduce alla strada giusta è quella che dirà sempre la verità.,,,\s[i]\c[9]올바른 길로 이어지는 문은 언제나 진실을 말한다.,,,,\s[i]\c[9]通往正确之路的那扇门，永远只说真话。
+\s[i]\c[9]La porte qui mène à l'impasse mentira toujours.,\s[i]\c[9]The door that leads to a dead end will always lie to you.,\s[i]\c[9]La porta che conduce al vicolo cieco ti mentirà sempre.,,,\s[i]\c[9]막다른 길로 이어지는 문은 언제나 거짓을 말한다.,,,,\s[i]\c[9]通往死路的那扇门，永远都会说谎。
+"\s[i]\c[9]Choisis bien ta question... Car tu ne pourras en poser qu'une, et à qu'une seule porte.",\s[i]\c[9]Choose your question well... Because you will only be able to ask one.,"\s[i]\c[9]Scegli bene la tua domanda... Perché potrai farne solo una, e a una sola porta.",,,\s[i]\c[9]질문을 신중히 고르도록… 한 번밖에 물을 수 없으니.,,,,\s[i]\c[9]好好想你的问题……因为你只能问一次。
+\s[i]\c[9]Quel porte souhaites-tu interroger ?,\s[i]\c[9]Which door do you wish to ask a question to?,\s[i]\c[9]A quale porta desideri fare una domanda?,,,\s[i]\c[9]어느 문에 질문하겠는가?,,,,\s[i]\c[9]你想向哪扇门提问？
+La porte de gauche,The left door.,La porta di sinistra,,,왼쪽 문.,,,,左边的门。
+La porte de droite,The right door.,La porta di destra,,,오른쪽 문.,,,,右边的门。
+\s[i]\c[9]Quelle question souhaites-tu lui poser ?,\s[i]\c[9]What question do you wish to ask it.,\s[i]\c[9]Quale domanda desideri porle?,,,\s[i]\c[9]무엇을 묻겠는가?,,,,\s[i]\c[9]你想问它什么问题？
+"1. Si je demande à l'autre porte quelle porte\nlmène au bon chemin, que me répondrait-elle ?","1. If I ask the other door which door leads\nlyou to the right path, what will it answer?","1. Se chiedessi all'altra porta quale porta\nlconduce alla strada giusta, cosa mi risponderebbe?",,,1. 어느 문이 올바른 길로 이어지는지\nl다른 문에게 물으면 뭐라고 답할까?,,,,1. 我问另一扇门哪条路才对，\nl它会怎么回答？
+2. Est-ce que ta porte mène au bon chemin ?,2. Does your door lead to the right path?,2. La tua porta conduce alla strada giusta?,,,2. 네가 올바른 길로 이어지는 문이니?,,,,2. 你的门通往正确的路吗？
+"3. Si je te demande ""l'autre porte est-elle la mauvaise"",\nlque répondrais-tu ?","3. If I ask you ""Is the other door the wrong door?"",\nlwhat will you answer me?","3. Se ti chiedessi ""l'altra porta è quella sbagliata?"",\nlcosa mi risponderesti?",,,3. 내가 너에게 “다른 문이 틀린 문이니?”라고\nl물으면 뭐라고 답할래?,,,,3. 如果我问你「另一扇门是错的门吗？」，\nl你会怎么回答？
+Question 1,Question 1,Domanda 1,,,질문 1,,,,问题1
+Question 2,Question 2,Domanda 2,,,질문 2,,,,问题2
+Question 3,Question 3,Domanda 3,,,질문 3,,,,问题3
+\s[i]\c[9]La porte de droite.,\s[i]\c[9]The right door.,\s[i]\c[9]La porta di destra.,,,\s[i]\c[9]오른쪽 문이다.,,,,\s[i]\c[9]右边的门。
+\s[i]\c[9]La porte de gauche.,\s[i]\c[9]The left door.,\s[i]\c[9]La porta di sinistra.,,,\s[i]\c[9]왼쪽 문이다.,,,,\s[i]\c[9]左边的门。
+\s[i]\c[9]Oui.,\s[i]\c[9]Yes.,\s[i]\c[9]Sì.,,,\s[i]\c[9]그렇다.,,,,\s[i]\c[9]是。
+"\s[i]\c[9]Oui, l’autre porte est la mauvaise.","\s[i]\c[9]Yes, the other door is the wrong one.","\s[i]\c[9]Sì, l'altra porta è quella sbagliata.",,,\s[i]\c[9]그렇다. 다른 문이 틀린 문이다.,,,,\s[i]\c[9]是，另一扇门才是错的门。
+\s[i]\c[9]La réponse à ta question a été donnée… c’est maintenant à toi de décider quelle porte franchir.,"\s[i]\c[9]The answer has been given to you... Now, you must choose which door to go through.",\s[i]\c[9]La risposta alla tua domanda è stata data... ora sta a te decidere quale porta varcare.,,,\s[i]\c[9]대답을 들었다… 이제 어느 문으로 들어갈지 골라야 한다.,,,,\s[i]\c[9]答案已经告诉你了……现在，你要自己选择走哪扇门。
+Il semblerait que vous vous soyez trompé...,It seems that you have chosen wrong...,Sembra che tu abbia scelto male...,,,잘못된 문을 고른 것 같다…,,,,看来你选错了……
+Dans l'entre-deux... Il y a une pièce dans l'entre-deux.,The room between... There is a room between.,Nel mezzo... C'è una stanza nel mezzo.,,,사이의 방… 그 사이에는 방이 하나 있다.,,,,中间的房间……两扇门之间有一个房间。
+Grik !,Gible!,Gible!,,,딥상어동이다!,,,,圆陆鲨！
+Crrrrr !,Gaaaabiiiite!,Gaaaabiiiite!,,,한바아아이이트!,,,,圆——陆——鲨！
+Draïeul !,Drampa!,Drampa!,,,할비롱이다!,,,,老翁龙！
+Le Draïeul semble s'être enfui dans un endroit inaccessible.,The Drampa seems to have fled to an unaccessible place.,Il Drampa sembra essere fuggito in un luogo inaccessibile.,,,할비롱은 손이 닿지 않는 곳으로 달아난 것 같다.,,,,老翁龙似乎逃到了无法到达的地方。
+Salamèche !,Charmander!,Charmander!,,,파이리다!,,,,小火龙！
+Reptincel !,Charmeleon!,Charmeleon!,,,리자드다!,,,,火恐龙！
+Arcko !,Treecko!,Treecko!,,,나무지기다!,,,,木守宫！
+Massko !,Grovyle!,Grovyle!,,,나무돌이다!,,,,森林蜥蜴！
+Le Salamèche semble s'être enfui dans un endroit inaccessible.,The Charmander seems to have fled to an unaccessible place.,Il Charmander sembra essere fuggito in un luogo inaccessibile.,,,파이리는 손이 닿지 않는 곳으로 달아난 것 같다.,,,,小火龙似乎逃到了无法到达的地方。
+Le Reptincel semble s'être enfui dans un endroit inaccessible.,The Charmeleon seems to have fled to an unaccessible place.,Il Charmeleon sembra essere fuggito in un luogo inaccessibile.,,,리자드는 손이 닿지 않는 곳으로 달아난 것 같다.,,,,火恐龙似乎逃到了无法到达的地方。
+L'Arcko semble s'être enfui dans un endroit inaccessible.,The Treecko seems to have fled to an unaccessible place.,Il Treecko sembra essere fuggito in un luogo inaccessibile.,,,나무지기는 손이 닿지 않는 곳으로 달아난 것 같다.,,,,木守宫似乎逃到了无法到达的地方。
+Le Massko semble s'être enfui dans un endroit inaccessible.,The Grovyle seems to have fled to an unaccessible place.,Il Grovyle sembra essere fuggito in un luogo inaccessibile.,,,나무돌이는 손이 닿지 않는 곳으로 달아난 것 같다.,,,,森林蜥蜴似乎逃到了无法到达的地方。
+Vous récupérez un Cherch'Combat.,You found a Vs. Seeker.,Hai trovato un Cercasfide.,,,배틀서처를 발견했다.,,,,你找到了战斗搜寻器。
+Poison,Poison,Veleno,,,독,,,,毒
+Feu,Fire,Fuoco,,,불꽃,,,,火
+Électrik,Electric,Elettro,,,전기,,,,电
+Fée,Fairy,Folletto,,,페어리,,,,妖精
+Roche,Rock,Roccia,,,바위,,,,岩石
+Spectre,Ghost,Spettro,,,고스트,,,,幽灵
+Répéter,Repeat,Ripeti,,,다시 듣기,,,,重复

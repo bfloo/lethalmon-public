@@ -1,0 +1,17 @@
+{
+  "id": 1092,
+  "dbSymbol": "formation_de_tom",
+  "icon": "430",
+  "price": 0,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": false,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "klass": "EventItem",
+  "eventId": 63,
+  "isBerry": false
+}

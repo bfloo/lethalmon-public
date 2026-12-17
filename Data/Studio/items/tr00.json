@@ -1,0 +1,18 @@
+{
+  "id": 694,
+  "dbSymbol": "tr00",
+  "icon": "normal_dt",
+  "price": 3500,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "swords_dance",
+  "isBerry": false
+}

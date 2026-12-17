@@ -1,0 +1,62 @@
+o:Configs::Project::Recipes:@categories[	{:alli{:	balli	{:medicali
+{:berriesi:
+@data{;:level_ball{
+:ingredients{:poke_balli
+:resultI"level_ball:ET:quantityi:categoryI"	ball;T:unlock_condition{:operatorI"and;T:conditions[{:	typeI"switch;T:idiÊ{;I"switch;T;iÃ:lure_ball{
+;{;i;I"lure_ball;T;i;I"	ball;T;{;I"and;T;[{;I"switch;T;iÊ{;I"switch;T;iÄ:moon_ball{
+;{;i;I"moon_ball;T;i;I"	ball;T;{;I"and;T;[{;I"switch;T;iÊ{;I"switch;T;iÅ:friend_ball{
+;{;i;I"friend_ball;T;i;I"	ball;T;{;I"and;T;[{;I"switch;T;iÊ{;I"switch;T;iÆ:love_ball{
+;{;i
+;I"love_ball;T;i;I"	ball;T;{;I"and;T;[{;I"switch;T;iÊ{;I"switch;T;iÇ:fast_ball{
+;{;i;I"fast_ball;T;i;I"	ball;T;{;I"and;T;[{;I"switch;T;iÊ{;I"switch;T;iÈ:heavy_ball{
+;{;i;I"heavy_ball;T;i;I"	ball;T;{;I"and;T;[{;I"switch;T;iÊ{;I"switch;T;iÉ:absolite{
+;{:mega_stone_fragmenti
+;I"absolite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:slowbronite{
+;{;i
+;I"slowbronite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:cameruptite{
+;{;i;I"cameruptite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:venusaurite{
+;{;i;I"venusaurite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:charizardite_x{
+;{;i;I"charizardite_x;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:charizardite_y{
+;{;i;I"charizardite_y;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:blastoisinite{
+;{;i;I"blastoisinite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:beedrillite{
+;{;i;I"beedrillite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:pidgeotite{
+;{;i;I"pidgeotite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:alakazite{
+;{;i;I"alakazite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:gengarite{
+;{;i;I"gengarite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:kangaskhanite{
+;{;i;I"kangaskhanite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:pinsirite{
+;{;i;I"pinsirite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:gyaradosite{
+;{;i;I"gyaradosite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:aerodactylite{
+;{;i;I"aerodactylite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:mewtwonite_x{
+;{;i;I"mewtwonite_x;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:mewtwonite_y{
+;{;i;I"mewtwonite_y;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:ampharosite{
+;{;i	;I"ampharosite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:steelixite{
+;{;i	;I"steelixite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:scizorite{
+;{;i;I"scizorite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:heracronite{
+;{;i;I"heracronite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:houndoominite{
+;{;i
+;I"houndoominite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:tyranitarite{
+;{;i;I"tyranitarite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:sceptilite{
+;{;i;I"sceptilite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:blazikenite{
+;{;i;I"blazikenite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:swampertite{
+;{;i;I"swampertite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:gardevoirite{
+;{;i;I"gardevoirite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:sablenite{
+;{;i;I"sablenite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:mawilite{
+;{;i;I"mawilite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:aggronite{
+;{;i	;I"aggronite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:medichamite{
+;{;i;I"medichamite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:manectite{
+;{;i;I"manectite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:sharpedonite{
+;{;i;I"sharpedonite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:altarianite{
+;{;i;I"altarianite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:banettite{
+;{;i	;I"banettite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:glalitite{
+;{;i;I"glalitite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:salamencite{
+;{;i;I"salamencite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:metagrossite{
+;{;i;I"metagrossite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:lopunnite{
+;{;i;I"lopunnite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:garchompite{
+;{;i;I"garchompite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:lucarionite{
+;{;i;I"lucarionite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:abomasite{
+;{;i;I"abomasite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:galladite{
+;{;i;I"galladite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:audinite{
+;{;i;I"audinite;T;i;I"medical;T;{;I"and;T;[{;I"switch;T;iÌ{;I"switch;T;iË:graine_mepo{
+;{:aspear_berryi:oran_berryi:cheri_berryi;I"graine_mepo;T;i;I"berries;T;{;I"switch;T;iÍ:graine_sitrus{
+;{;Mi:chesto_berryi:rawst_berryi;I"graine_sitrus;T;i;I"berries;T;{;I"switch;T;iÍ:graine_prine{
+;{;Ni;Qi:pecha_berryi;I"graine_prine;T;i;I"berries;T;{;I"switch;T;iÍ

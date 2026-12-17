@@ -1,0 +1,226 @@
+{
+  "klass": "Specie",
+  "id": 863,
+  "dbSymbol": "milcery",
+  "forms": [
+    {
+      "form": 0,
+      "formTextId": {
+        "name": 646,
+        "description": 0
+      },
+      "height": 0.2,
+      "weight": 0.3,
+      "type1": "fairy",
+      "type2": "__undef__",
+      "baseHp": 45,
+      "baseAtk": 40,
+      "baseDfe": 40,
+      "baseSpd": 34,
+      "baseAts": 50,
+      "baseDfs": 61,
+      "evHp": 0,
+      "evAtk": 0,
+      "evDfe": 0,
+      "evSpd": 0,
+      "evAts": 0,
+      "evDfs": 1,
+      "evolutions": [
+        {
+          "dbSymbol": "alcremie",
+          "form": 0,
+          "conditions": [
+            {
+              "type": "minLevel",
+              "value": 23
+            }
+          ]
+        }
+      ],
+      "experienceType": 1,
+      "baseExperience": 54,
+      "baseLoyalty": 70,
+      "catchRate": 200,
+      "femaleRate": 100,
+      "breedGroups": [
+        6,
+        11
+      ],
+      "hatchSteps": 5120,
+      "babyDbSymbol": "milcery",
+      "babyForm": 0,
+      "itemHeld": [
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        },
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        }
+      ],
+      "abilities": [
+        "sweet_veil",
+        "sweet_veil",
+        "aroma_veil"
+      ],
+      "frontOffsetY": 0,
+      "resources": {
+        "icon": "0868",
+        "iconShiny": "",
+        "front": "868 copie",
+        "frontShiny": "868 copie",
+        "back": "868 copie",
+        "backShiny": "868 copie",
+        "footprint": "",
+        "character": "0868",
+        "characterShiny": "0868s",
+        "egg": "",
+        "iconEgg": "",
+        "cry": "0868.ogg",
+        "hasFemale": true,
+        "frontF": "868 copie",
+        "backF": "868 copie",
+        "frontShinyF": "868 copie",
+        "backShinyF": "868 copie",
+        "iconF": "868",
+        "characterF": "0868",
+        "characterShinyF": "0868s"
+      },
+      "moveSet": [
+        {
+          "move": "tackle",
+          "klass": "LevelLearnableMove",
+          "level": 1
+        },
+        {
+          "move": "aromatic_mist",
+          "klass": "LevelLearnableMove",
+          "level": 1
+        },
+        {
+          "move": "sweet_kiss",
+          "klass": "LevelLearnableMove",
+          "level": 5
+        },
+        {
+          "move": "sweet_scent",
+          "klass": "LevelLearnableMove",
+          "level": 10
+        },
+        {
+          "move": "draining_kiss",
+          "klass": "LevelLearnableMove",
+          "level": 15
+        },
+        {
+          "move": "aromatherapy",
+          "klass": "LevelLearnableMove",
+          "level": 20
+        },
+        {
+          "move": "attract",
+          "klass": "LevelLearnableMove",
+          "level": 25
+        },
+        {
+          "move": "acid_armor",
+          "klass": "LevelLearnableMove",
+          "level": 30
+        },
+        {
+          "move": "dazzling_gleam",
+          "klass": "LevelLearnableMove",
+          "level": 35
+        },
+        {
+          "move": "recover",
+          "klass": "LevelLearnableMove",
+          "level": 40
+        },
+        {
+          "move": "misty_terrain",
+          "klass": "LevelLearnableMove",
+          "level": 45
+        },
+        {
+          "move": "entrainment",
+          "klass": "LevelLearnableMove",
+          "level": 50
+        },
+        {
+          "move": "rest",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "substitute",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "snore",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "protect",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "endure",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "charm",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "attract",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "sleep_talk",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "facade",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "helping_hand",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "fling",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "last_resort",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "round",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "stored_power",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "draining_kiss",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "misty_terrain",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "dazzling_gleam",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "baby_doll_eyes",
+          "klass": "BreedLearnableMove"
+        }
+      ]
+    }
+  ]
+}

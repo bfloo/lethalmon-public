@@ -1,0 +1,18 @@
+{
+  "id": 51,
+  "dbSymbol": "pp_up",
+  "icon": "051",
+  "price": 700,
+  "socket": 6,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "PPIncreaseItem",
+  "loyaltyMalus": 0,
+  "isMax": false
+}

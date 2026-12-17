@@ -1,0 +1,49 @@
+en,fr,it,de,es,ko,kana,br,nl,zh
+CONTINUE,Continuer,Continua,Weiter,Continuar,계속한다,つづきから　はじめる,,,继续
+Badges:,Badges :,Medaglie:,Orden:,Medallas:,배지,バッジ,,,徽章：
+,,,,,"",こ,,,
+Pokédex:,Pokédex :,Pokédex:,Pokédex:,Pokédex:,포켓몬 도감,ずかん,,,宝可梦图鉴
+,,,,,"",ひき,,,
+Time:,Temps :,Tempo:,Spielzeit:,Tiempo jugado:,시간,プレイじかん,,,时间
+:,:,:,:,:,"",:,,,
+[VAR TRNAME(0000)],[VAR TRNAME(0000)],[VAR TRNAME(0000)],[VAR TRNAME(0000)],[VAR TRNAME(0000)],"",[VAR TRNAME(0000)],,,
+[VAR LOCATION(0000)],[VAR LOCATION(0000)],[VAR LOCATION(0000)],[VAR LOCATION(0000)],[VAR LOCATION(0000)],"",[VAR LOCATION(0000)],,,
+[VAR NUM1(0000)],[VAR NUM1(0000)],[VAR NUM1(0000)],[VAR NUM1(0000)],[VAR NUM1(0000)],"",[VAR NUM1(0000)],,,
+[VAR NUM3(0000)],[VAR NUM3(0000)],[VAR NUM3(0000)],[VAR NUM3(0000)],[VAR NUM3(0000)],"",[VAR NUM3(0000)],,,
+[VAR NUM3(0000)],[VAR NUM3(0000)],[VAR NUM3(0000)],[VAR NUM3(0000)],[VAR NUM3(0000)],"",[VAR NUM3(0000)],,,
+[VAR NUM2(0000)],[VAR NUM2(0000)],[VAR NUM2(0000)],[VAR NUM2(0000)],[VAR NUM2(0000)],"",[VAR NUM2(0000)],,,
+POKÉMON LINK,Poké Lien,Pokémon Link,Pokémon-Link,Nexo Pokémon,포켓몬링크,ポケモンリンク,,,宝可梦连接
+MYSTERY GIFT,Cadeau Mystère,Dono Segreto,Geheimgeschehen,Regalo Misterioso,이상한 소포,ふしぎな　おくりもの,,,神秘礼物
+LIVE COMPETITION,Compétitions Live,Gara in Diretta,Hautnahturnier,Torneo en Directo,라이브 대회,ライブたいかい,,,现场大赛
+[~ 16],[~ 16],[~ 16],[~ 16],[~ 16],"",[~ 16],,,
+The saved data was erased!,Le fichier de sauvegarde a été effacé.,I dati di gioco sono stati cancellati.,Der Spielstand wurde gelöscht!,Se ha borrado la partida.,리포트의 내용이 사라져 버렸다!,レポートの　ないようが きえてしまった！,,,记录的内容消失不见了！
+Delete all saved data?,Voulez-vous effacer toutes les données sauvegardées ?,Vuoi cancellare tutti i dati salvati?,Sollen alle gespeicherten Daten gelöscht werden?,¿Quieres borrar todos los datos guardados?,모든 저장 데이터를 삭제하겠습니까?,すべての　セーブデータエリアを しょうきょ　しますか？,,,要删除所有的保存数据吗？
+"Once the data has been deleted, there is no way to recover it. Is it really OK to delete this saved data?",Les données effacées ne pourront pas être récupérées. Voulez-vous continuer ?,I dati cancellati non potranno essere recuperati. Vuoi cancellare lo stesso tutti i dati salvati?,"Sobald die Daten gelöscht wurden, können sie nicht mehr wiederhergestellt werden. Den Löschvorgang trotzdem fortsetzen?","Una vez borrados, los datos no se pueden recuperar. ¿Seguro que quieres borrarlos?",삭제한 데이터는 복구할 수 없습니다 그래도 저장 데이터를 삭제하겠습니까?,しょうきょした　データは もとに　もどせません それでも　セーブデータエリアを しょうきょ　しますか？,,,删除的数据无法复原。仍要删除保存数据吗？
+Yes,Oui,Sì,Ja,Sí,예,はい,,,是
+No,Non,No,Nein,No,아니요,いいえ,,,否
+Gamemode :,Mode :,Modalità:,,,게임 모드:,,,,游戏模式：
+Classic,Classique,Classica,,,클래식,,,,经典
+Hard,Difficile,Difficile,,,어려움,,,,困难
+Normal,Moyen,Normale,,,보통,,,,普通
+Easy,Facile,Facile,,,쉬움,,,,简单
+Discovery,Découverte,Esplorazione,,,자유 탐사,,,,探索
+\spd[1]You are about to permanently delete your save file. This action cannot be undone. Do you wish to proceed?,\spd[1]Vous êtes sur le point de supprimer définitivement votre sauvegarde. Cette action est irréversible. Souhaitez-vous continuer ?,\spd[1]Stai per eliminare definitivamente il tuo file di salvataggio. Questa azione non può essere annullata. Vuoi procedere?,,,\spd[1]저장 데이터를 영구 삭제합니다. 삭제한 데이터는 복구할 수 없습니다. 계속할까요?,,,,\spd[1]你即将永久删除存档，\nl此操作无法撤销。要继续吗？
+\spd[1]Save file successfully deleted.,\spd[1]Sauvegarde supprimée avec succès.,\spd[1]File di salvataggio eliminato con successo.,,,\spd[1]저장 데이터를 삭제했습니다.,,,,\spd[1]存档已成功删除。
+Delete,Supprimer,Elimina,,,삭제,,,,删除
+Save,Sauvegarde,Salva,,,저장,,,,保存
+Exit,Quitter,Esci,,,나가기,,,,离开
+LOAD,CHARGEMENT,CARICA,,,불러오기,,,,读取
+SAVE,SAUVEGARDER,SALVA,,,저장,,,,保存
+Explorations:,Explorations :,Esplorazioni:,,,탐사 횟수:,,,,探索：
+Lifes left:,Vies :,Vite:,,,남은 목숨:,,,,剩余生命：
+N/A,N/A,N/A,,,해당 없음,,,,无
+Pokémon sold:,Vente Poké. :,Poké. venduti:,,,판매한 포켓몬:,,,,出售宝可梦：
+Pokédex:,Pokédex :,Pokédex:,,,포켓몬 도감:,,,,宝可梦图鉴：
+Steps done:,Pas totaux :,Passi percorsi:,,,걸음 수:,,,,累计步数：
+Ball thrown:,Ball lancées :,Palline lanciate:,,,던진 볼:,,,,投出精灵球：
+Poké. Caught:,Poké. Capt. :,Pokémon catt.:,,,잡은 포켓몬:,,,,捕捉宝可梦：
+Items bought:,Obj. Achetés :,Ogg. acquistati:,,,구매한 도구:,,,,购买道具：
+\spd[1]Are you sure?,\spd[1]Êtes-vous sûr ?,\spd[1]Sei sicuro?,,,\spd[1]정말로 할까요?,,,,\spd[1]确定吗？
+Speedrun,Speedrun,Speedrun,,,스피드런,,,,速通
+Hardcore,Hardcore,Hardcore,,,하드코어,,,,硬核
+Randomizer,Randomizer,Randomizer,,,무작위 설정,,,,随机化

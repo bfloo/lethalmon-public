@@ -1,0 +1,18 @@
+{
+  "id": 1052,
+  "dbSymbol": "tr92",
+  "icon": "fee_dt",
+  "price": 7000,
+  "socket": 3,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "TechItem",
+  "isHm": false,
+  "move": "dazzling_gleam"
+}

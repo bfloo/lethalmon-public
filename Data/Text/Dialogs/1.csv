@@ -1,0 +1,46 @@
+fr,en,it,de,es,ko,kana,br,nl,zh
+Le Pokémon s'est enfuit !,The Pokémon ran away !,Il Pokémon è fuggito!,,,포켓몬이 도망쳤다!,,,,宝可梦逃走了！
+":[name=Helia ,35]:\c[35]""La somme des chiffres est [SOMME].""",":[name=Helia ,35]:\c[35]""The sum of the digits is [SOMME].""",":[name=Helia ,35]:\c[35]""La somma delle cifre è [SOMME].""",,,":[name=헬리아 ,35]:\c[35]""각 자리 숫자를 더하면 [SOMME][VAR 1900(0006)]야.""",,,,":[name=赫利亚 ,35]:\c[35]「各位数字之和为[SOMME]。」"
+":[name=Helia ,35]:\c[35]""Le premier chiffre est",":[name=Helia ,35]:\c[35]""The first digit is",":[name=Helia ,35]:\c[35]""La prima cifra è",,,":[name=헬리아 ,35]:\c[35]""첫째 자리 숫자는",,,,":[name=赫利亚 ,35]:\c[35]「第一位数字是"
+":[name=Helia ,35]:\c[35]""Le deuxième chiffre est",":[name=Helia ,35]:\c[35]""The second digit is",":[name=Helia ,35]:\c[35]""La seconda cifra è",,,":[name=헬리아 ,35]:\c[35]""둘째 자리 숫자는",,,,":[name=赫利亚 ,35]:\c[35]「第二位数字是"
+":[name=Helia ,35]:\c[35]""Le troisième chiffre est",":[name=Helia ,35]:\c[35]""The third digit is",":[name=Helia ,35]:\c[35]""La terza cifra è",,,":[name=헬리아 ,35]:\c[35]""셋째 자리 숫자는",,,,":[name=赫利亚 ,35]:\c[35]「第三位数字是"
+":[name=Helia ,35]:\c[35]pair.""",":[name=Helia ,35]:\c[35]even.""",":[name=Helia ,35]:\c[35]pari.""",,,":[name=헬리아 ,35]:\c[35]짝수야.""",,,,":[name=赫利亚 ,35]:\c[35]偶数。」"
+":[name=Helia ,35]:\c[35]impair.""",":[name=Helia ,35]:\c[35]odd.""",":[name=Helia ,35]:\c[35]dispari.""",,,":[name=헬리아 ,35]:\c[35]홀수야.""",,,,":[name=赫利亚 ,35]:\c[35]奇数。」"
+Le premier chiffre est,The first digit is,La prima cifra è,,,첫째 자리 숫자는,,,,第一位数字是
+Le deuxième chiffre est,The second digit is,La seconda cifra è,,,둘째 자리 숫자는,,,,第二位数字是
+Le troisième chiffre est,The third digit is,La terza cifra è,,,셋째 자리 숫자는,,,,第三位数字是
+Pair,Even,Pari,,,짝수,,,,偶数
+Impair,Odd,Dispari,,,홀수,,,,奇数
+Somme des chiffres :,Sum of the digits :,Somma delle cifre:,,,각 자리 숫자의 합:,,,,各位数字之和：
+Ce Pokémon est trop puissant pour être capturé !,This Pokémon is too powerful to be caught !,Questo Pokémon è troppo potente per essere catturato!,,,이 포켓몬은 너무 강해서 잡을 수 없다!,,,,这只宝可梦太强大了，无法捕捉！
+Le Pokémon détourne la Pokéball !,The Pokémon blocked the Pokéball !,Il Pokémon devia la Poké Ball!,,,포켓몬이 몬스터볼을 쳐냈다!,,,,宝可梦挡开了精灵球！
+L'aura du Pokémon repousse la Ball !,The aura's Pokémon blocked the Ball !,L'aura del Pokémon respinge la Ball!,,,오라를 두른 포켓몬이 볼을 쳐냈다!,,,,宝可梦的气场把球挡了下来！
+N.,Lv.,Lv.,,,Lv.,,,,等级
+Souhaitez-vous vraiment stopper votre expédition prématurément ?,Do you really want to end your expedition earlier ?,Vuoi davvero terminare la tua spedizione in anticipo?,,,정말 탐사를 중단할까?,,,,你真的想提前结束这次远征吗？
+Quitter la partie.,Quit the game.,Esci dal gioco.,,,게임을 종료한다.,,,,退出游戏。
+Vies restantes :,Lifes left :,Vite rimaste:,,,남은 목숨:,,,,剩余生命：
+Nombre de pas :,Number of steps :,Numero di passi:,,,걸음 수:,,,,步数：
+Nombre de rencontres :,Number of encounters :,Numero di incontri:,,,조우 횟수:,,,,遭遇次数：
+Pokémon capturés :,Caught Pokémon :,Pokémon catturati:,,,잡은 포켓몬:,,,,捕捉的宝可梦：
+Objets ramassés :,Picked Items :,Oggetti raccolti:,,,주운 도구:,,,,拾取的道具：
+Sauvegarder,Save,Salva,,,저장,,,,保存
+Retour Vaisseau,Return Ship,Torna alla Nave,,,우주선으로 귀환,,,,返回方舟号
+Souhaitez-vous prendre l'œuf de %s ?,Do you wish to take %s's egg?,Vuoi prendere l'uovo di %s?,,,%s의 알을 받을까?,,,,你想收下%s的蛋吗？
+L'œuf de %s réagit à votre contact et se met à éclore !,%s's egg reacts to your touch and begins to hatch!,L'uovo di %s reagisce al tuo contatto e inizia a schiudersi!,,,"%s의 알에 손을 대자, 부화하기 시작했다!",,,,%s的蛋回应了你的触碰，开始孵化！
+Survivez 3 tours !,Survive 3 turns!,Sopravvivi 3 turni!,,,3턴 동안 버텨라!,,,,撑过3回合！
+C'est votre moment ! Il est l'heure de riposter !,Now's your turn to fight back!,È il tuo momento! È ora di reagire!,,,이제 반격할 차례야!,,,,现在轮到你反击了！
+[POKEMON] subit une mutation génétique ! Ses stats changent !,[POKEMON] undergoes a genetic mutation! [POKEMON]'s stats change!,[POKEMON] subisce una mutazione genetica! Le sue statistiche cambiano!,,,[POKEMON]에게 유전자 변이가 일어났다! [POKEMON]의 능력치가 바뀌었다!,,,,[POKEMON]发生了基因突变！[POKEMON]的能力值改变了！
+                                                         Absent du Dex,                                                         Not in Dex,                                                         Assente dal Dex,,,도감 미등록,,,,不在图鉴中
+Aucun Pokémon trouvable dans cette zone.,No Pokémon can be ffound in this area.,Nessun Pokémon trovabile in questa zona.,,,이 구역에서는 포켓몬을 찾을 수 없다.,,,,这片区域找不到任何宝可梦。
+Lancement du Poké Radar !,Activating the Poké Radar!,Attivazione del Poké Radar!,,,포켓트레를 작동시켰다!,,,,启动宝可梦雷达！
+Souhaitez-vous vraiment revenir au menu principal ? Toute progression non sauvegardée sera perdue.,Do you really want to go back to the Title Screen? Any unsaved progress will be lost.,Vuoi davvero tornare al menu principale? Ogni progresso non salvato andrà perso.,,,타이틀 화면으로 돌아갈까? 저장하지 않은 진행 상황은 사라진다.,,,,真的要返回标题画面吗？\nl未保存的进度将会丢失。
+Quêtes,Quests,Missioni,,,퀘스트,,,,任务
+Passer les statistiques,Skip statistics,Salta le statistiche,,,통계 건너뛰기,,,,跳过统计
+Niv.,Lv.,Lv.,,,Lv.,,,,等级
+\spd[1]Êtes-vous sûr de vouloir quitter votre partie ?[WAIT 80],\spd[1]Are you sure you want to leave the game?[WAIT 80],\spd[1]Sei sicuro di voler abbandonare la partita?[WAIT 80],,,\spd[1]정말 게임을 종료할까?[WAIT 80],,,,\spd[1]你确定要退出游戏吗？[WAIT 80]
+PC,Storage,PC,,,보관함,,,,电脑
+Vous ne pouvez pas utiliser d'objets en combat !,You cannot use items in battle!,Non puoi usare oggetti in combattimento!,,,배틀 중에는 도구를 쓸 수 없다!,,,,对战中不能使用道具！
+[POKEMON] a été vendu pour [PRICE]$ !,[POKEMON] was sold for $[PRICE]!,[POKEMON] è stato venduto per [PRICE]$ !,,,[POKEMON][VAR 1900(0002)] [PRICE]원에 팔았다!,,,,[POKEMON]以[PRICE]$的价格卖掉了！
+L'air se déforme et se tord... l'efficacité de chaque type est totalement inversée !,The air twists and warps... every type's effectiveness has been turned upside down!,L'aria si contorce e si deforma... l'efficacia di ogni tipo è completamente invertita!,,,공기가 뒤틀리더니… 타입 상성이 전부 뒤집혔다!,,,,空气扭曲翻涌……\nl所有属性的相性都彻底颠倒过来了！
+Un combat intense vous attends... Êtes-vous prêt ?,An intense battle awaits you... Are you ready?,Ti aspetta una battaglia intensa... Sei pronto?,,,치열한 배틀이 기다리고 있다… 준비됐어?,,,,一场激战正在等着你……准备好了吗？
+"Un lien indéfectible unit Zacian et Zamazenta : à l'instant où l'un des deux frappe, l'autre agit aussitôt après !","An unbreakable bond ties Zacian and Zamazenta together: the instant one of them strikes, the other acts right after!","Un legame indissolubile unisce Zacian e Zamazenta: nell'istante in cui uno dei due colpisce, l'altro agisce subito dopo!",,,자시안과 자마젠타는 끊을 수 없는 유대로 맺어져 있다. 한쪽이 공격하면 곧바로 다른 쪽이 뒤따라 공격한다!,,,,苍响与藏玛然特之间有着牢不可破的羁绊：\nl一方出手的瞬间，另一方立刻紧随其后！

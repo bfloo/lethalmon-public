@@ -1,0 +1,18 @@
+{
+  "hpRate": 1,
+  "loyaltyMalus": 0,
+  "klass": "RateHealItem",
+  "id": 24,
+  "dbSymbol": "max_potion",
+  "icon": "024",
+  "price": 1400,
+  "socket": 6,
+  "position": 4,
+  "isBattleUsable": true,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "isBerry": false,
+  "flingPower": 30
+}

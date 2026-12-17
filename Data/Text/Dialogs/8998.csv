@@ -1,0 +1,35 @@
+Index,en,fr,es,it,br,nl,zh,ko
+0,Key PSDK,Tch. PSDK,Tecla PSDK,Tasto PSDK,,,引擎按键,PSDK 키
+1,Description,Description,Descripción,Descrizione,,,说明,설명
+2,Binding,Association,Asociada,Associazione,,,绑定,지정 키
+3,,,,,,,,
+4,A,A,A,A,,,A,A
+5,B,B,B,B,,,B,B
+6,X,X,X,X,,,X,X
+7,Y,Y,Y,Y,,,Y,Y
+8,UP,HAUT,ARRIBA,SU,,,上,위
+9,DOWN,BAS,ABAJO,GIÙ,,,下,아래
+10,RIGHT,DROITE,DERECHA,DESTRA,,,右,오른쪽
+11,LEFT,GAUCHE,IZQUIERDA,SINISTRA,,,左,왼쪽
+12,,,,,,,,
+13,"Validate, Speak, Action","Valider, Parler, Agir","Validar, Hablar, Acción","Convalida, Parla, Azione",,,确认、对话、行动,"확인, 대화, 행동"
+14,"Cancel, Run, Quit","Annuler, Courir, Quitter","Cancelar, Correr, Salir","Annulla, Corri, Esci",,,取消、奔跑、退出,"취소, 달리기, 종료"
+15,Open menu,Ouvrir le menu,Abrir el menú,Apri menu,,,打开菜单,메뉴 열기
+16,Shortcut,Raccourcis,Atajo,Scorciatoia,,,快捷键,단축키
+17,Move Up,Déplacement haut,Mover Arriba,Movimento su,,,向上移动,위로 이동
+18,Move Down,Déplacement bas,Mover Abajo,Movimento giù,,,向下移动,아래로 이동
+19,Move Right,Déplacement droite,Mover Derecha,Movimento destra,,,向右移动,오른쪽으로 이동
+20,Move Left,Déplacement gauche,Mover Izquierda,Movimento sinistra,,,向左移动,왼쪽으로 이동
+21,,,,,,,,
+22,: Sel. key,: Ch. touche,: Tecla Select,: Sel. tasto,,,：选择键,: 키 선택
+23,: JoyPad k.,: t. manette,: Tecla JoyPad,: Tasto JoyPad,,,：手柄键,: 패드 키
+24,: Reset,: R. à Zéro,: Reiniciar,: Reset,,,：重置,: 초기화
+25,: Quit,: Quitter,: Salir,: Esci,,,：退出,: 종료
+26,: Chg. key,: Chg. Touche,: Cmb Tecla,: Camb. tasto,,,：更改按键,: 키 변경
+27,,,,,,,,
+28,No joypad connected.,Aucune manette connectée.,No hay un mando conectado.,Nessun joypad connesso.,,,未连接手柄。,연결된 게임패드가 없습니다.
+29,Press a key,Appuyez sur une touche,Pulsar una tecla,Premi un tasto,,,请按键,키를 눌러 주세요.
+30,Invalid key,Touche invalide,Tecla no válida,Tasto non valido,,,按键无效,지정할 수 없는 키입니다.
+31,Do you want to cancel or use this key ?,Voulez-vous annuler ou utiliser cette touche ?,¿Quieres cancelar o usar esta tecla?,Vuoi annullare o usare questo tasto?,,,要取消还是使用这个按键？,이 키를 사용할까요?
+32,Cancel,Annuler,Cancelar,Annulla,,,取消,취소
+33,Use key,Utiliser la touche,Usar la tecla,Usa tasto,,,使用此键,이 키 사용

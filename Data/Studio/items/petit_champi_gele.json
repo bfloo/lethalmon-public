@@ -1,0 +1,16 @@
+{
+  "id": 1082,
+  "dbSymbol": "petit_champi_gele",
+  "icon": "petit_champi_gel",
+  "price": 900,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "Item"
+}

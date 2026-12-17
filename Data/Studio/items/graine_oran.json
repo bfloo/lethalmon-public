@@ -1,0 +1,36 @@
+{
+  "id": 1115,
+  "dbSymbol": "graine_oran",
+  "icon": "graines_oran",
+  "price": 400,
+  "socket": 4,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": true,
+  "berryData": {
+    "size": 5,
+    "firmness": "hard",
+    "minYield": 1,
+    "maxYield": 5,
+    "growth": 8,
+    "drainRate": 6,
+    "naturalGiftPower": 80,
+    "naturalGiftType": "normal"
+  },
+  "cookingData": {
+    "pokeblockColor": "red",
+    "betterPokeblockChance": 10,
+    "smoothness": 10,
+    "spicyFlavor": 0,
+    "dryFlavor": 0,
+    "sweetFlavor": 0,
+    "bitterFlavor": 0,
+    "sourFlavor": 0
+  },
+  "klass": "Item"
+}

@@ -1,0 +1,16 @@
+{
+  "id": 756,
+  "dbSymbol": "galladite",
+  "icon": "756",
+  "price": 7000,
+  "socket": 1,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "flingPower": 80,
+  "isBerry": false,
+  "klass": "Item"
+}

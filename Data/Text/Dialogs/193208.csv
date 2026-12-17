@@ -1,0 +1,8 @@
+en,fr,it,de,es,ko,kana,br,nl,zh
+ATK,ATT,ATT,,,공격,,,,攻击
+DEF,DEF,DIF,,,방어,,,,防御
+SPE,VIT,VEL,,,스피드,,,,速度
+SPA,ASP,ATS,,,특공,,,,特攻
+SPD,DSP,DIS,,,특방,,,,特防
+ACC,PRE,PRE,,,명중률,,,,命中
+EVA,ESQ,ELU,,,회피율,,,,闪避

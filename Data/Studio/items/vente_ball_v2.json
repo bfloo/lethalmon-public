@@ -1,0 +1,24 @@
+{
+  "id": 1133,
+  "dbSymbol": "vente_ball_v2",
+  "icon": "sell_ball_v2",
+  "price": 1000,
+  "socket": 2,
+  "position": 0,
+  "isBattleUsable": true,
+  "isMapUsable": true,
+  "isLimited": true,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "BallItem",
+  "spriteFilename": "ball_30",
+  "catchRate": 4.5,
+  "color": {
+    "red": 255,
+    "green": 0,
+    "blue": 0,
+    "alpha": 255
+  }
+}

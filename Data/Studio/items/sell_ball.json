@@ -1,0 +1,24 @@
+{
+  "id": 1130,
+  "dbSymbol": "sell_ball",
+  "icon": "sell_ball",
+  "price": 800,
+  "socket": 2,
+  "position": 0,
+  "isBattleUsable": true,
+  "isMapUsable": false,
+  "isLimited": true,
+  "isHoldable": true,
+  "isAllowingMega": false,
+  "flingPower": 30,
+  "isBerry": false,
+  "klass": "BallItem",
+  "spriteFilename": "ball_29",
+  "catchRate": 1.5,
+  "color": {
+    "red": 255,
+    "green": 0,
+    "blue": 0,
+    "alpha": 255
+  }
+}

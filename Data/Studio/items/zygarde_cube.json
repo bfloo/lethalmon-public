@@ -1,0 +1,17 @@
+{
+  "eventId": 75,
+  "klass": "EventItem",
+  "id": 847,
+  "dbSymbol": "zygarde_cube",
+  "icon": "847",
+  "price": 0,
+  "socket": 5,
+  "position": 0,
+  "isBattleUsable": false,
+  "isMapUsable": true,
+  "isLimited": false,
+  "isHoldable": false,
+  "isAllowingMega": false,
+  "isBerry": false,
+  "flingPower": 0
+}

@@ -1,0 +1,26 @@
+{
+  "klass": "TrainerBattleSetup",
+  "id": 484,
+  "dbSymbol": "trainer_484",
+  "vsType": 1,
+  "isCouple": false,
+  "baseMoney": 10,
+  "bagEntries": [],
+  "battleId": 0,
+  "ai": 1,
+  "party": [],
+  "resources": {
+    "sprite": "",
+    "artworkFull": "",
+    "artworkSmall": "",
+    "character": "",
+    "musics": {
+      "encounter": "DPPT 086 Trainers_ Eyes Meet (Black Belt).ogg",
+      "victory": "",
+      "defeat": "",
+      "bgm": ""
+    }
+  },
+  "additionalDialogs": [],
+  "classSymbol": "black_belt_1"
+}

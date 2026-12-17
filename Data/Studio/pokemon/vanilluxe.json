@@ -1,0 +1,303 @@
+{
+  "klass": "Specie",
+  "id": 584,
+  "dbSymbol": "vanilluxe",
+  "forms": [
+    {
+      "form": 0,
+      "formTextId": {
+        "name": 1011,
+        "description": 0
+      },
+      "height": 1.3,
+      "weight": 57.5,
+      "type1": "ice",
+      "type2": "__undef__",
+      "baseHp": 71,
+      "baseAtk": 95,
+      "baseDfe": 85,
+      "baseSpd": 79,
+      "baseAts": 110,
+      "baseDfs": 95,
+      "evHp": 0,
+      "evAtk": 0,
+      "evDfe": 0,
+      "evSpd": 0,
+      "evAts": 3,
+      "evDfs": 0,
+      "evolutions": [
+
+      ],
+      "experienceType": 2,
+      "baseExperience": 241,
+      "baseLoyalty": 70,
+      "catchRate": 45,
+      "femaleRate": 50,
+      "breedGroups": [
+        10,
+        10
+      ],
+      "hatchSteps": 5120,
+      "babyDbSymbol": "vanillite",
+      "babyForm": 0,
+      "itemHeld": [
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        },
+        {
+          "dbSymbol": "none",
+          "chance": 0
+        }
+      ],
+      "abilities": [
+        "ice_body",
+        "snow_warning",
+        "weak_armor"
+      ],
+      "frontOffsetY": 0,
+      "resources": {
+        "icon": "584",
+        "iconShiny": "",
+        "front": "584",
+        "frontShiny": "584",
+        "back": "584",
+        "backShiny": "584",
+        "footprint": "584",
+        "character": "584_0",
+        "characterShiny": "584s_0",
+        "cry": "584cry.ogg",
+        "hasFemale": false,
+        "egg": "egg",
+        "iconEgg": "egg"
+      },
+      "moveSet": [
+        {
+          "move": "mist",
+          "klass": "LevelLearnableMove",
+          "level": 1
+        },
+        {
+          "move": "harden",
+          "klass": "LevelLearnableMove",
+          "level": 1
+        },
+        {
+          "move": "taunt",
+          "klass": "LevelLearnableMove",
+          "level": 1
+        },
+        {
+          "move": "astonish",
+          "klass": "LevelLearnableMove",
+          "level": 1
+        },
+        {
+          "move": "weather_ball",
+          "klass": "LevelLearnableMove",
+          "level": 1
+        },
+        {
+          "move": "icicle_crash",
+          "klass": "LevelLearnableMove",
+          "level": 1
+        },
+        {
+          "move": "freeze_dry",
+          "klass": "LevelLearnableMove",
+          "level": 1
+        },
+        {
+          "move": "icy_wind",
+          "klass": "LevelLearnableMove",
+          "level": 12
+        },
+        {
+          "move": "avalanche",
+          "klass": "LevelLearnableMove",
+          "level": 16
+        },
+        {
+          "move": "hail",
+          "klass": "LevelLearnableMove",
+          "level": 20
+        },
+        {
+          "move": "icicle_spear",
+          "klass": "LevelLearnableMove",
+          "level": 24
+        },
+        {
+          "move": "uproar",
+          "klass": "LevelLearnableMove",
+          "level": 28
+        },
+        {
+          "move": "acid_armor",
+          "klass": "LevelLearnableMove",
+          "level": 32
+        },
+        {
+          "move": "mirror_coat",
+          "klass": "LevelLearnableMove",
+          "level": 38
+        },
+        {
+          "move": "ice_beam",
+          "klass": "LevelLearnableMove",
+          "level": 44
+        },
+        {
+          "move": "blizzard",
+          "klass": "LevelLearnableMove",
+          "level": 52
+        },
+        {
+          "move": "sheer_cold",
+          "klass": "LevelLearnableMove",
+          "level": 60
+        },
+        {
+          "move": "ice_beam",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "blizzard",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "hyper_beam",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "light_screen",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "self_destruct",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "rest",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "substitute",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "snore",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "protect",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "icy_wind",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "endure",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "attract",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "sleep_talk",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "rain_dance",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "beat_up",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "uproar",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "hail",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "facade",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "taunt",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "imprison",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "hyper_voice",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "weather_ball",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "icicle_spear",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "iron_defense",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "giga_impact",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "avalanche",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "flash_cannon",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "round",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "ally_switch",
+          "klass": "TechLearnableMove"
+        },
+        {
+          "move": "explosion",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "magnet_rise",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "ice_shard",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "autotomize",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "icicle_crash",
+          "klass": "BreedLearnableMove"
+        },
+        {
+          "move": "aurora_veil",
+          "klass": "BreedLearnableMove"
+        }
+      ]
+    }
+  ]
+}
